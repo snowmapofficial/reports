@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ObsCollection xmlns="http://caaml.org/Schemas/V5.0/Profiles/BulletinEAWS" xmlns:gml="http://www.opengis.net/gml" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="de" xsi:schemaLocation="http://caaml.org/Schemas/V5.0/Profiles/BulletinEAWS http://caaml.org/Schemas/V5.0/Profiles/BulletinEAWS/CAAMLv5_BulletinEAWS.xsd">
+  <metaDataProperty>
+    <MetaData>
+      <dateTimeReport>2026-12-11T16:00:00Z</dateTimeReport>
+      <srcRef>
+        <Operation>
+          <name>Lawinen.report</name>
+        </Operation>
+      </srcRef>
+    </MetaData>
+  </metaDataProperty>
+  <observations>
+    <Bulletin gml:id="f1427cb6-a957-4290-972d-ad20609aab2a" xml:lang="de">
+      <metaDataProperty>
+        <MetaData>
+          <dateTimeReport>2026-12-11T16:00:00Z</dateTimeReport>
+          <srcRef>
+            <Operation>
+              <name>Lawinen.report</name>
+            </Operation>
+          </srcRef>
+        </MetaData>
+      </metaDataProperty>
+      <validTime>
+        <TimePeriod>
+          <beginPosition>2026-12-11T23:00:00Z</beginPosition>
+          <endPosition>2026-12-12T23:00:00Z</endPosition>
+        </TimePeriod>
+      </validTime>
+      <srcRef>
+        <Operation>
+          <name>Avalanche.report</name>
+        </Operation>
+      </srcRef>
+      <locRef xlink:href="IT-25-SO-03"/>
+      <locRef xlink:href="IT-25-SO-04"/>
+      <locRef xlink:href="IT-25-SO-01"/>
+      <locRef xlink:href="IT-25-SO-02"/>
+      <locRef xlink:href="IT-25-BS-01"/>
+      <bulletinResultsOf>
+        <BulletinMeasurements>
+          <dangerRatings>
+            <DangerRating>
+              <validElevation xlink:href="ElevationRange_2000Hi"/>
+              <mainValue>2</mainValue>
+            </DangerRating>
+            <DangerRating>
+              <validElevation xlink:href="ElevationRange_2000Lw"/>
+              <mainValue>1</mainValue>
+            </DangerRating>
+          </dangerRatings>
+          <dangerPatterns>
+            <DangerPattern>
+              <type>DP1</type>
+            </DangerPattern>
+            <DangerPattern>
+              <type>DP6</type>
+            </DangerPattern>
+          </dangerPatterns>
+          <avProblems>
+            <AvProblem>
+              <type>old snow</type>
+              <validAspect xlink:href="AspectRange_e"/>
+              <validAspect xlink:href="AspectRange_nw"/>
+              <validAspect xlink:href="AspectRange_w"/>
+              <validAspect xlink:href="AspectRange_ne"/>
+              <validAspect xlink:href="AspectRange_n"/>
+              <validElevation xlink:href="ElevationRange_2000Hi"/>
+            </AvProblem>
+            <AvProblem>
+              <type>drifting snow</type>
+              <validAspect xlink:href="AspectRange_se"/>
+              <validAspect xlink:href="AspectRange_e"/>
+              <validAspect xlink:href="AspectRange_nw"/>
+              <validAspect xlink:href="AspectRange_w"/>
+              <validAspect xlink:href="AspectRange_ne"/>
+              <validAspect xlink:href="AspectRange_sw"/>
+              <validAspect xlink:href="AspectRange_n"/>
+              <validAspect xlink:href="AspectRange_s"/>
+              <validElevation xlink:href="ElevationRange_2200Hi"/>
+            </AvProblem>
+            <AvProblem>
+              <type>drifting snow</type>
+              <validAspect xlink:href="AspectRange_se"/>
+              <validAspect xlink:href="AspectRange_e"/>
+              <validAspect xlink:href="AspectRange_nw"/>
+              <validAspect xlink:href="AspectRange_w"/>
+              <validAspect xlink:href="AspectRange_ne"/>
+              <validAspect xlink:href="AspectRange_sw"/>
+              <validAspect xlink:href="AspectRange_n"/>
+              <validAspect xlink:href="AspectRange_s"/>
+              <validElevation>
+                <elevationRange uom="m">
+                  <beginPosition>1700</beginPosition>
+                  <endPosition>2200</endPosition>
+                </elevationRange>
+              </validElevation>
+            </AvProblem>
+          </avProblems>
+          <tendency>
+            <type>steady</type>
+            <validTime>
+              <TimePeriod>
+                <beginPosition>2026-12-12T23:00:00Z</beginPosition>
+                <endPosition>2026-12-13T23:00:00Z</endPosition>
+              </TimePeriod>
+            </validTime>
+          </tendency>
+          <avActivityHighlights>Vorsicht vor Triebschnee. Schwachschichten im Altschnee sind heimtückisch.</avActivityHighlights>
+          <avActivityComment>Frische Triebschneeansammlungen können von einzelnen Wintersportlern ausgelöst werden. Dies vor allem an steilen Hängen oberhalb von rund 2300 m im Hochgebirge. Vorsicht vor allem in Rinnen, Mulden und hinter Geländekanten. &lt;br/&gt; Zudem können Lawinen im Altschnee ausgelöst werden und mittlere Größe erreichen. Dies vor allem an steilen West-, Nord- und Osthängen oberhalb von rund 2200 m sowie an allen Expositionen im Hochgebirge. &lt;br/&gt; &lt;br/&gt; In den Hauptniederschlagsgebieten sind die Gefahrenstellen häufiger und größer. &lt;br/&gt; &lt;br/&gt;</avActivityComment>
+          <snowpackStructureComment>Vorsicht vor allem im Nordosten. &lt;br/&gt; &lt;br/&gt; Mit starkem Wind aus nordwestlichen Richtungen entstanden eher kleine Triebschneeansammlungen. Sie liegen auf einer ungünstigen Altschneeoberfläche. &lt;br/&gt; &lt;br/&gt; In der Altschneedecke sind vor allem an Schattenhängen störanfällige Schwachschichten vorhanden. Mit tiefen Temperaturen wurde die Schneedecke in den letzten Tagen aufbauend umgewandelt und verlor damit an Festigkeit.</snowpackStructureComment>
+          <tendencyComment>Die Lawinengefahr bleibt bestehen.</tendencyComment>
+        </BulletinMeasurements>
+      </bulletinResultsOf>
+    </Bulletin>
+    <Bulletin gml:id="cfa1de08-7888-433e-85c2-378b88298621" xml:lang="de">
+      <metaDataProperty>
+        <MetaData>
+          <dateTimeReport>2026-12-11T16:00:00Z</dateTimeReport>
+          <srcRef>
+            <Operation>
+              <name>Lawinen.report</name>
+            </Operation>
+          </srcRef>
+        </MetaData>
+      </metaDataProperty>
+      <validTime>
+        <TimePeriod>
+          <beginPosition>2026-12-11T23:00:00Z</beginPosition>
+          <endPosition>2026-12-12T23:00:00Z</endPosition>
+        </TimePeriod>
+      </validTime>
+      <srcRef>
+        <Operation>
+          <name>Avalanche.report</name>
+        </Operation>
+      </srcRef>
+      <locRef xlink:href="IT-25-CO-01"/>
+      <locRef xlink:href="IT-25-PV-01"/>
+      <locRef xlink:href="IT-25-BG-01"/>
+      <locRef xlink:href="IT-25-BS-02"/>
+      <locRef xlink:href="IT-25-LC-01"/>
+      <locRef xlink:href="IT-25-BG-02"/>
+      <bulletinResultsOf>
+        <BulletinMeasurements>
+          <dangerRatings>
+            <DangerRating>
+              <mainValue>1</mainValue>
+            </DangerRating>
+          </dangerRatings>
+          <dangerPatterns>
+            <DangerPattern>
+              <type>DP6</type>
+            </DangerPattern>
+          </dangerPatterns>
+          <avProblems>
+            <AvProblem>
+              <type>drifting snow</type>
+              <validAspect xlink:href="AspectRange_se"/>
+              <validAspect xlink:href="AspectRange_e"/>
+              <validAspect xlink:href="AspectRange_nw"/>
+              <validAspect xlink:href="AspectRange_w"/>
+              <validAspect xlink:href="AspectRange_ne"/>
+              <validAspect xlink:href="AspectRange_sw"/>
+              <validAspect xlink:href="AspectRange_n"/>
+              <validAspect xlink:href="AspectRange_s"/>
+            </AvProblem>
+          </avProblems>
+          <tendency>
+            <type>steady</type>
+            <validTime>
+              <TimePeriod>
+                <beginPosition>2026-12-12T23:00:00Z</beginPosition>
+                <endPosition>2026-12-13T23:00:00Z</endPosition>
+              </TimePeriod>
+            </validTime>
+          </tendency>
+          <avActivityHighlights>In diesen Gebieten liegt nur noch wenig Schnee.</avActivityHighlights>
+          <avActivityComment>Die Gefahrenstellen sind sehr selten. Sie liegen an extrem steilen Schattenhängen in der Höhe. Die Mitreiß- und Absturzgefahr sollte beachtet werden. Der Lawinenwarndienst hat derzeit wenig Informationen aus dem Gelände.</avActivityComment>
+          <snowpackStructureComment>Vor allem in tiefen und mittleren Lagen liegt nur noch wenig Schnee. Mit starken Temperaturschwankungen setzte sich die Schneedecke in den letzten Tagen.</snowpackStructureComment>
+          <tendencyComment>Die Lawinengefahr bleibt bestehen.</tendencyComment>
+        </BulletinMeasurements>
+      </bulletinResultsOf>
+    </Bulletin>
+  </observations>
+</ObsCollection>
