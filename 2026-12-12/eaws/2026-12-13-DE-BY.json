@@ -1,0 +1,311 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "The avalanche risk is considerable above 1,500 m on north-west to south-east-facing slopes; elsewhere it is moderate. Drift snow is the main problem. Individual winter sports enthusiasts may trigger snow slab avalanches. Hazardous areas are found particularly on north- and east-facing slopes in steep terrain close to ridges, but also further away from ridges behind terrain edges and in gullies and hollows. The forest transition zone, forest clearings and open areas are also affected. Avalanches may occasionally be large, particularly at high altitudes, if deep-seated weak layers in the old snow are disturbed.\n\nOn steep, smooth meadow slopes and in forest clearings, isolated snow slippage avalanches are occurring. This is the case at medium altitudes, particularly in the Allg\u00e4u region. Snow slippage avalanches can reach medium size.",
+        "highlights": "Several problematic weak layers in the snowpack"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "S",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "W",
+            "NW",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "7005870d-898e-4e05-bfa8-fe2f605a17b5",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-13",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-06",
+              "2026-12-07",
+              "2026-12-08",
+              "2026-12-09",
+              "2026-12-10",
+              "2026-12-11",
+              "2026-12-12"
+            ],
+            "dangerRatings": {
+              "DE-BY-41": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-52": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-30": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "high",
+                "high"
+              ],
+              "DE-BY-51": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-60": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "moderate",
+                "high",
+                "considerable"
+              ],
+              "DE-BY-12": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "high",
+                "high"
+              ],
+              "DE-BY-11": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-43": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-20": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-42": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "considerable",
+                "considerable"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-12-lolaSimpleObservation-1ad1b1bf-4c37-44bf-bea6-87468965092e.jpg",
+              "copyright": "Lawinenwarnzentrale",
+              "date": "2026-12-12",
+              "microRegionId": "DE-BY-51",
+              "locationName": "Windzeichen, Geigelsteinsattel, 1700 m"
+            },
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-12-lolaAvalancheEvent-d9dbfb44-98f8-417c-ad74-b598cb9958b4.jpg",
+              "copyright": "Lawinenwarnzentrale",
+              "date": "2026-12-12",
+              "microRegionId": "DE-BY-60",
+              "locationName": "Oberfl\u00e4chenreif als Schwachschicht, Hohe Rossfelder, 1830m"
+            },
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-12-lolaAvalancheEvent-f0475f6c-b1d0-46fc-ab6f-2447a8fe1d83.jpg",
+              "copyright": "Willi Nowak",
+              "date": "2026-12-12",
+              "microRegionId": "DE-BY-12",
+              "locationName": "Fellhorn, 1800m, O"
+            },
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-12-laDokDetailedObservations-074c2746-38e4-4395-8771-e41e0be38842.jpeg",
+              "copyright": "Lawinenwarnzentrale",
+              "date": "2026-12-12",
+              "microRegionId": "DE-BY-20",
+              "locationName": "Gleitschneelawine, Ammergauer"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "considerable",
+                  "N": "considerable",
+                  "NE": "considerable",
+                  "NW": "considerable",
+                  "S": "moderate",
+                  "SE": "considerable",
+                  "SW": "moderate",
+                  "W": "moderate"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "moderate",
+                  "N": "moderate",
+                  "NE": "moderate",
+                  "NW": "moderate",
+                  "S": "moderate",
+                  "SE": "moderate",
+                  "SW": "moderate",
+                  "W": "moderate"
+                }
+              },
+              "elevationLow": "1500"
+            }
+          ]
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "en",
+      "publicationTime": "2026-12-12T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bavarian Prealps West"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgau Alps East"
+        },
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfels Alps"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgau Alps West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgaden Alps"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4u Alps Central"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4u Prealps"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bavarian Prealps East"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergau Alps North"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bavarian Prealps Central"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "The snow that has fallen over the last few days has settled somewhat and is distributed very unevenly across the terrain. Drifts several metres high alternate with areas where the snow has been almost completely blown away. On Sunday, fresh snow will fall again as the day progresses, once more accompanied by strong westerly winds. Both fresh and older drifts consist of several layers, some of which are only weakly bonded. On north-facing slopes, the drifts lie on top of accumulated, transformed snow. In sheltered hollows, clearings and forest glades, layers of large surface rime crystals are embedded deeper within the old snowpack in places. At medium altitudes, the snow is becoming damp from below."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "As temperatures and precipitation rise, the risk of wet and gliding snow avalanches increases at medium altitudes.",
+          "validTime": {
+            "startTime": "2026-12-13T16:00:00+00:00",
+            "endTime": "2026-12-14T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-12T16:00:00+00:00",
+        "endTime": "2026-12-13T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Drift snow can be easily dislodged"
+    }
+  }
+}
