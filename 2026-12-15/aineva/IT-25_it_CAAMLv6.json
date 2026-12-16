@@ -1,0 +1,162 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2026-12-15T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-15T23:00:00Z",
+      "endTime" : "2026-12-16T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Attenzione alla neve ventata. Gli strati deboli presenti nella neve vecchia sono insidiosi.",
+      "comment" : "I nuovi accumuli di neve ventata possono subire un distacco in seguito al passaggio di un singolo appassionato di sport invernali. Ciò soprattutto sui pendii ripidi al di sopra dei 2400 m circa in alta montagna. Attenzione soprattutto nelle conche, nei canaloni e dietro ai cambi di pendenza. <br/> Inoltre, le valanghe possono subire un distacco nella neve vecchia e raggiungere dimensioni medie. Ciò soprattutto sui pendii ripidi esposti a ovest, nord ed est al di sopra dei 2200 m circa, come pure a tutte le esposizioni in alta montagna. <br/> <br/>"
+    },
+    "snowpackStructure" : {
+      "comment" : "Con vento forte proveniente dai quadranti nord occidentali si sono formati accumuli di neve ventata di dimensioni piuttosto piccole. Essi poggiano su una sfavorevole superficie del manto di neve vecchia. <br/> <br/> Soprattutto sui pendii ombreggiati, all'interno del manto di neve vecchia si trovano strati fragili instabili. Con le basse temperature, negli ultimi giorni il manto nevoso ha subito un metamorfismo costruttivo, destabilizzandosi."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Il pericolo di valanghe rimarrà invariato.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-16T23:00:00Z",
+        "endTime" : "2026-12-17T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-16"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP1", "DP6" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "persistent_weak_layers",
+      "elevation" : {
+        "lowerBound" : "2200"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "few",
+      "avalancheSize" : 2,
+      "aspects" : [ "N", "W", "NW", "E", "NE" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2400"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "few",
+      "avalancheSize" : 2,
+      "aspects" : [ "SE", "N", "W", "NW", "E", "SW", "NE", "S" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "1700",
+        "upperBound" : "2400"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "fair",
+      "frequency" : "few",
+      "avalancheSize" : 1,
+      "aspects" : [ "SE", "N", "W", "NW", "E", "SW", "NE", "S" ]
+    } ],
+    "bulletinID" : "742b9e36-4436-4661-a4ef-51aa8d773a64",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "2200"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "lowerBound" : "2200"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "it",
+    "regions" : [ {
+      "name" : "RETICHE ORIENTALI",
+      "regionID" : "IT-25-SO-03"
+    }, {
+      "name" : "IT-25-SO-04",
+      "regionID" : "IT-25-SO-04"
+    }, {
+      "name" : "RETICHE OCCIDENTALI",
+      "regionID" : "IT-25-SO-01"
+    }, {
+      "name" : "RETICHE CENTRALI",
+      "regionID" : "IT-25-SO-02"
+    }, {
+      "name" : "ADAMELLO",
+      "regionID" : "IT-25-BS-01"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-15T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-15T23:00:00Z",
+      "endTime" : "2026-12-16T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "In queste regioni è ancora presente poca neve.",
+      "comment" : "Innevamento limitato solo alle quote sommitali. Attività fuoripista generalmente poco praticabili."
+    },
+    "snowpackStructure" : { },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Il pericolo di valanghe rimarrà invariato.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-16T23:00:00Z",
+        "endTime" : "2026-12-17T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-16"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : { },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "fair",
+      "frequency" : "few",
+      "avalancheSize" : 1,
+      "aspects" : [ "SE", "N", "W", "NW", "E", "SW", "NE", "S" ]
+    } ],
+    "bulletinID" : "0d5fcd17-02b0-4f78-9cbd-df4f2c4c725f",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "it",
+    "regions" : [ {
+      "name" : "IT-25-CO-01",
+      "regionID" : "IT-25-CO-01"
+    }, {
+      "name" : "IT-25-PV-01",
+      "regionID" : "IT-25-PV-01"
+    }, {
+      "name" : "OROBIE CENTRALI",
+      "regionID" : "IT-25-BG-01"
+    }, {
+      "name" : "PREALPI BRESCIANE",
+      "regionID" : "IT-25-BS-02"
+    }, {
+      "name" : "OROBIE OCCIDENTALI",
+      "regionID" : "IT-25-LC-01"
+    }, {
+      "name" : "PREALPI BERGAMASCHE",
+      "regionID" : "IT-25-BG-02"
+    } ]
+  } ]
+}
