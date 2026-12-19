@@ -1,0 +1,92 @@
+{
+  "bulletins" : [ {
+    "avalancheActivity" : {
+      "comment" : "Rain is expected above the tree line, and the main avalanche hazard at mid-elevation will be wet snow, leading to wet avalanches and snow slides. In combination with rain, especially in the Low Tatras and the Greater and Lesser Fatra Mountains, base avalanches and snow slides may occur on grassy slopes. At elevations above 1,800 meters above sea level in the northern sector, snow slabs and pillows will form due to snowfall and very strong winds; these will not be bonded to the hard base. The likelihood of an avalanche is highest when there is a significant additional load.",
+      "highlights" : "In the mid-elevation areas, warmer weather with rain; in the highest elevations, snowfall with very strong winds."
+    },
+    "avalancheProblems" : [ {
+      "aspects" : [ "NE", "N", "NW" ],
+      "avalancheSize" : 2,
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "frequency" : "few",
+      "problemType" : "wind_slab",
+      "snowpackStability" : "poor",
+      "validTimePeriod" : "all_day"
+    }, {
+      "aspects" : [ "NE", "E", "W", "SW", "SE", "N", "NW", "S" ],
+      "avalancheSize" : 2,
+      "elevation" : {
+        "upperBound" : "treeline"
+      },
+      "frequency" : "some",
+      "problemType" : "wet_snow",
+      "snowpackStability" : "poor",
+      "validTimePeriod" : "all_day"
+    }, {
+      "aspects" : [ "NE", "E", "SW", "W", "SE", "N", "NW", "S" ],
+      "avalancheSize" : 2,
+      "elevation" : {
+        "upperBound" : "treeline"
+      },
+      "frequency" : "few",
+      "problemType" : "gliding_snow",
+      "snowpackStability" : "poor",
+      "validTimePeriod" : "all_day"
+    } ],
+    "bulletinID" : "9f516b66-52f8-494a-8642-abf2a6ed86ab",
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-19"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "dangerRatings" : [ {
+      "mainValue" : "moderate",
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "publicationTime" : "2026-12-18T16:00:00Z",
+    "regions" : [ {
+      "name" : "Vysoké Tatry - východ",
+      "regionID" : "SK-01"
+    }, {
+      "name" : "Vysoké Tatry - západ",
+      "regionID" : "SK-02"
+    }, {
+      "name" : "Krivánska Malá Fatra",
+      "regionID" : "SK-07"
+    }, {
+      "name" : "Lúčianska Malá Fatra",
+      "regionID" : "SK-08"
+    }, {
+      "name" : "Západné Tatry",
+      "regionID" : "SK-03"
+    }, {
+      "name" : "Nízke Tatry - východ",
+      "regionID" : "SK-04"
+    }, {
+      "name" : "Nízke Tatry - západ",
+      "regionID" : "SK-05"
+    }, {
+      "name" : "Veľká Fatra",
+      "regionID" : "SK-06"
+    } ],
+    "snowpackStructure" : {
+      "comment" : "At elevations above 1,300 meters above sea level, the snowpack became saturated due to warming and then hardened as a result of a subsequent slight cooling combined with strong winds. The surface consists of hard snow, which, when walked on, locally breaks through into lower, softer layers. Due to the approaching rain at mid-elevation locations, the snow will continue to become saturated. In contrast, at the highest elevations, very strong winds will blow snow slabs and drifts onto the hard snow, particularly on north-facing slopes."
+    },
+    "tendency" : {
+      "highlights" : "A combination of rain, very strong winds, and snowfall will worsen the avalanche conditions.",
+      "tendencyType" : "increasing"
+    },
+    "travelAdvisory" : { },
+    "validTime" : {
+      "endTime" : "2026-12-19T23:00:00Z",
+      "startTime" : "2026-12-18T23:00:00Z"
+    },
+    "wxSynopsis" : { }
+  } ]
+}
