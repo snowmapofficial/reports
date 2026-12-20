@@ -1,0 +1,164 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2026-12-20T07:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-19T23:00:00Z",
+      "endTime" : "2026-12-20T23:00:00Z"
+    },
+    "unscheduled" : true,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "New snow and wind slabs represent the main danger. Weak layers in the old snowpack are treacherous.",
+      "comment" : "In the course of the day the wind slabs will increase in size additionally. This applies on steep shady slopes above approximately 2500 m. Mostly the avalanches are medium-sized but can be released even by a single winter sport participant. <br/> Some small and medium-sized natural avalanches are possible, in particular on very steep slopes. As a consequence of the rain mostly small moist and wet avalanches are possible below approximately 2000 m. <br/> <br/> In particular on extremely steep grassy slopes individual gliding avalanches are possible. <br/> Weak layers in the old snowpack necessitate caution and restraint. Whumpfing sounds and the formation of shooting cracks when stepping on the snowpack serve as an alarm indicating the danger."
+    },
+    "snowpackStructure" : {
+      "comment" : "Over a wide area 15 to 30 cm of snow, and even more in some localities, has fallen above approximately 1200 m. 10 to 40 cm of snow will fall on Saturday above approximately 2000 m. Up to 1800 m rain will fall. <br/> The southerly wind has transported the new snow. The wind slabs have bonded poorly with the old snowpack. <br/> Weak layers exist in the old snowpack in particular on shady slopes. <br/> Steep sunny slopes intermediate and high altitudes: Over a wide area new snow is lying on a hard crust."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Strong wind at high altitude: Backcountry touring calls for experience in the assessment of avalanche danger.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-20T23:00:00Z",
+        "endTime" : "2026-12-21T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-20"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2500"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "NW", "W", "NE", "E", "N" ]
+    }, {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "upperBound" : "2500"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "few",
+      "avalancheSize" : 2,
+      "aspects" : [ "NW", "SE", "W", "NE", "E", "SW", "S", "N" ]
+    } ],
+    "bulletinID" : "14c63f5c-f646-4f5c-83e4-de55ef644261",
+    "dangerRatings" : [ {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "upperBound" : "2500"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "2500"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Ansiei - Comelico",
+      "regionID" : "IT-34-BL-03"
+    }, {
+      "name" : "Cadore",
+      "regionID" : "IT-34-BL-04"
+    }, {
+      "name" : "Agordino, Zoldano",
+      "regionID" : "IT-34-BL-01"
+    }, {
+      "name" : "Ampezzo - Cadore",
+      "regionID" : "IT-34-BL-02"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-20T07:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-19T23:00:00Z",
+      "endTime" : "2026-12-20T23:00:00Z"
+    },
+    "unscheduled" : true,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Wet snow represents the main danger.",
+      "comment" : "As a consequence of the rain there will be an increase in the danger of wet avalanches. As the precipitation becomes more intense the avalanche prone locations will become more prevalent during the night. Some medium-sized natural avalanches are possible. <br/> <br/> Weak layers in the old snowpack necessitate caution and restraint. <br/> <br/> In particular on extremely steep grassy slopes individual gliding avalanches are possible."
+    },
+    "snowpackStructure" : {
+      "comment" : "5 to 25 cm of snow, and even more in some localities, has fallen above approximately 1600 m. 10 to 20 cm of snow will fall on Sunday above approximately 2000 m. Up to 1800 m rain will fall. <br/> <br/> At low and intermediate altitudes a little snow is lying. <br/> The rain will give rise to rapid and thorough wetting of the snowpack over a wide area below approximately 1800 m."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "tendencyType" : "decreasing",
+      "validTime" : {
+        "startTime" : "2026-12-20T23:00:00Z",
+        "endTime" : "2026-12-21T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-20"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP3" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wet_snow",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "NW", "SE", "W", "NE", "E", "SW", "S", "N" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2200"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "NW", "W", "NE", "E", "N" ]
+    } ],
+    "bulletinID" : "c664cbc6-4ca4-455b-a817-145d838da1f8",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Alpago - Cansiglio",
+      "regionID" : "IT-34-BL-05"
+    }, {
+      "name" : "Vette Feltrine, Visentin, Grappa",
+      "regionID" : "IT-34-BL-06"
+    }, {
+      "name" : "Baldo, Lessini",
+      "regionID" : "IT-34-VR-01"
+    }, {
+      "name" : "Altopiano, Pasubio, Carega",
+      "regionID" : "IT-34-VI-01"
+    } ]
+  } ]
+}
