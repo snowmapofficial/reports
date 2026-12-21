@@ -1,0 +1,220 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 2200 m m\u00e4\u00dfig, darunter gering. Altschnee ist das Hauptproblem. Schneebrettlawinen k\u00f6nnen in den Hochlagen an sehr steilen H\u00e4ngen der n\u00f6rdlichen Expositionen insbesondere mit gro\u00dfer Zusatzbelastung ausgel\u00f6st werden. Eine Bruchausbreitung und damit Lawinen mittlerer Gr\u00f6\u00dfe ist in windgesch\u00fctzten Mulden m\u00f6glich. Ansonsten bleiben Lawinen meist klein und die Absturzgefahr ist zu beachten.\n  \nEinzelne Gleitschneelawinen k\u00f6nnen an noch nicht entladenen, extrem steilen H\u00e4ngen mit glattem Untergrund spontan abrutschen. Diese sind meist klein.",
+        "highlights": "Absturzgefahr auf vereisten Schneefl\u00e4chen"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "N",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "W",
+            "NE",
+            "E",
+            "N",
+            "NW",
+            "SE",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "30c6de73-1b8d-498b-8dda-07fd072d9bdd",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-11"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-10T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneedecke ist auf Freifl\u00e4chen bis in die Hochlagen verharscht und eisig. Oberhalb ca. 2400 m wird der Harschdeckel d\u00fcnner und schattseitig ist er nicht mehr \u00fcberall tragf\u00e4hig. Unterhalb des Harschdeckels ist der Schnee kantig aufgebaut, stellenweise ist im oberen halben Meter Schnee eine st\u00f6ranf\u00e4llige Oberfl\u00e4chenreifschicht erhalten geblieben. Besonders sonnseitig und in tieferen Lagen weicht die Schneedecke im Tagesverlauf auf. Auf glattem Untergrund kommt es dann noch vereinzelt zu Gleitbewegungen. S\u00fcdseitig apert der Boden in den mittleren Lagen zunehmend aus."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Das Altschneeproblem entsch\u00e4rft sich nur langsam.",
+          "validTime": {
+            "startTime": "2025-12-11T16:00:00+00:00",
+            "endTime": "2025-12-12T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-10T16:00:00+00:00",
+        "endTime": "2025-12-11T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Gleitschnee kann an extrem steilen, glatten Wiesenh\u00e4ngen noch problematisch sein. Lawinen bleiben klein.",
+        "highlights": "Sehr kompakte, eisige Schneedecke"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "W",
+            "NW",
+            "NE",
+            "E",
+            "SW",
+            "N",
+            "S",
+            "SE"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "803a942d-6788-4769-9735-548f3c89ad5a",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-11"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-10T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Schattseitig ist der Schnee bis in die Hochlagen kompakt, verharscht und teils eisig. Besonders mit Sonneneinstrahlung wird die verbliebene Schneedecke tags\u00fcber oberfl\u00e4chlich weich. Die Schneedeckenbasis ist h\u00e4ufig nass. In den h\u00f6chsten Lagen sind unterhalb des Harschdeckels vereinzelt Schichten aus kantigen Kristallen erhalten geblieben. Die Schneedecke ist insgesamt geringm\u00e4chtig. Die mittleren Lagen apern sonnseitig zunehmend aus."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr bleibt gering.",
+          "validTime": {
+            "startTime": "2025-12-11T16:00:00+00:00",
+            "endTime": "2025-12-12T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-10T16:00:00+00:00",
+        "endTime": "2025-12-11T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Oberfl\u00e4chenreif eingeschneit, stellenweise Altschneeproblem in der H\u00f6he."
+    }
+  }
+}

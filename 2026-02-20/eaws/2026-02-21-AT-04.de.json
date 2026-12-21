@@ -1,0 +1,167 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist \u00fcber der Waldgrenze weiterhin erheblich, darunter teils m\u00e4\u00dfig. \u00dcber der Waldgrenze gibt es in allen Expositionen st\u00f6ranf\u00e4llige Triebschneepakete. Durch Neuschnee und Wind kommt frischer Triebschnee dazu. Gefahrenstellen gibt es im Steilgel\u00e4nde vor allem in Kammn\u00e4he, teils kammfern, bei Gel\u00e4nde\u00fcberg\u00e4ngen und in \u00dcbergangsbereichen von mehr zu wenig Schnee. Mittelgro\u00dfe Schneebrettlawinen k\u00f6nnen bereits durch geringe Zusatzbelastung ausgel\u00f6st werden. Auch sind schwer erkennbare einzelne Gefahrenstellen durch das Altschneeproblem in n\u00f6rdlichen bis \u00f6stlichen Steilh\u00e4ngen vorhanden. Somit k\u00f6nnen Schneebrettlawinen auch bis zu dieser Schwachschicht (Altschneeproblem) durchrei\u00dfen. Steilgel\u00e4nde ist zu meiden. Zudem sind spontane Schneebrettlawinen m\u00f6glich. Dort wo unterhalb der Schneefallgrenze ausreichend Schnee liegt, sind aus extrem steilen Gel\u00e4nde feuchte Lockerschneelawinen m\u00f6glich.",
+        "highlights": "Vorsicht! Schneefall, teils Regen, schlechte Sicht und leicht ausl\u00f6sbarer Triebschnee!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "N",
+            "W",
+            "SW",
+            "S",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "N",
+            "W",
+            "SW",
+            "S",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "dc63c233-d50c-4569-9a97-91e5156d9848",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-21"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-20T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-04-07",
+          "name": "Kasbergblock"
+        },
+        {
+          "regionID": "AT-04-08",
+          "name": "Sengsengebirge"
+        },
+        {
+          "regionID": "AT-04-05",
+          "name": "Zimnitzmassiv, H\u00f6llengebirge"
+        },
+        {
+          "regionID": "AT-04-06",
+          "name": "Traunstein, Eibenberg"
+        },
+        {
+          "regionID": "AT-04-03",
+          "name": "Totes Gebirge Nord"
+        },
+        {
+          "regionID": "AT-04-04",
+          "name": "Phyrgas, Haller Mauern"
+        },
+        {
+          "regionID": "AT-04-01",
+          "name": "Dachstein, Gosaukamm"
+        },
+        {
+          "regionID": "AT-04-02",
+          "name": "Kalmberg, Katergebirge"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In den vergangenen Tagen gab es immer wieder Neuschnee und starken bis teils st\u00fcrmischen Wind aus unterschiedlichen Richtungen. Somit haben sich st\u00f6ranf\u00e4llige Triebschneepakete gebildet. Diese Pakete enthalten Schwachschichten, wie d\u00fcnne Krusten, binden mit der Altschneedecke nicht ausreichend und liegen auf einem schwachen Schneedeckenfundament. In den h\u00f6heren Lagen sind weitgehend unver\u00e4ndert nord- und schattseitig bodennahe kantige Kristalle, teils Schwimmschnee in der Altschneedecke eingelagert."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Ober\u00f6sterreich",
+          "website": "https://oberoesterreich.avalanche-warnings.eu"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Weiterhin angespannte Lawinensituation.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-21T16:00:00+00:00",
+            "endTime": "2026-02-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-20T16:00:00+00:00",
+        "endTime": "2026-02-21T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Samstag regnet und schneit es aus dichten Wolken, die Schneefallgrenze steigt im Lauf des Tages auf rund 1000 m Seeh\u00f6he. Bis zu 15 cm Neuschnee sind werden erwartet. In freien Lagen erreicht der Westwind Spitzen um 40 bis 60 km/h. Zu Mittag hat es in 1500 m -2 Grad, in 2000 m -4 Grad.\nDer Sonntag wird mild, aber weiter unbest\u00e4ndig. Die Wolken \u00fcberwiegen und zeitweise schneit es. Die Schneefallgrenze steigt weiter an und erreicht 1500 - 1800 m. Die Sonne kommt nur selten durch. Der Wind um West ist m\u00e4\u00dfig bis stark. In 1500 m zu Mittag 3, in 2000 m 0 Grad."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Die erhebliche Lawinengefahr ist unbedingt zu beachten!"
+    }
+  }
+}

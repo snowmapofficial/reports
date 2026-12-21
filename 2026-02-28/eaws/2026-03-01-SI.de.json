@@ -1,0 +1,213 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die gr\u00f6\u00dfte Gefahr geht von Nassschneelawinen und Gleitschneelawinen aus. Mit zunehmender Erw\u00e4rmung im Laufe des Tages steigt die Gefahr von Ausl\u00f6sungen, insbesondere an sonnseitigen H\u00e4ngen.\n\nAllerdings gibt es im Hochgebirge noch einige Stellen mit Triebschnee, an denen bei zu hoher Belastung Lawinen ausgel\u00f6st werden k\u00f6nnen. Auch Schwachschichten in der Schneedecke sind ein Problem. \u00dcbersteigt die Belastung insbesondere die Tragf\u00e4higkeit der tieferen Schwachschichten, kann eine tiefe und grosse Lawine ausgel\u00f6st werden. Vor allem auf den Achsen oberhalb des Waldes gibt es viele solcher Schwachschichten.",
+        "highlights": "Mit der Erw\u00e4rmung des Wetters steigt die Gefahr von Nassschneelawinen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SW",
+            "W",
+            "S",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SW",
+            "S",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SW",
+            "W",
+            "S",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SW",
+            "S",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "ca692869-ac0e-4306-9ebf-ca59b8d5dd7d",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-01"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1",
+            "DP10"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-28T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneedecke gefriert in der Nacht, wird aber tags\u00fcber hart und an sonnseitigen H\u00e4ngen destabilisiert. In den Mittelgebirgen schmilzt die Schneedecke ebenfalls. In den trockeneren Gebieten \u00e4ndert sich die Schneedecke aufgrund der trockenen Luftmassen nur wenig.\n\nDie Altschneedecke besteht aus Schneeschichten, die bereits etwas verdichtet sind und meist gut zusammenh\u00e4ngen. In der Altschneedecke treten mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee und abbauenden Schneeumwandlungen tief unter der Oberfl\u00e4che auf."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Montag ist es st\u00e4rker bew\u00f6lkt, mit gelegentlichem Nebel auf den Gipfeln. Leichte \u00f6rtliche Schauer, teils auch Regenschauer, sind m\u00f6glich. Es wird etwas abk\u00fchlen und die Gefahr von Lawinen wird allm\u00e4hlich abnehmen.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2026-03-01T16:00:00+00:00",
+            "endTime": "2026-03-02T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-28T16:00:00+00:00",
+        "endTime": "2026-03-01T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Teilweise klar am Sonntag. Es gibt gelegentlich hohe, h\u00fcgelige Wolken, vor allem am Nachmittag, mit niedrigen Wolken, die sich teilweise \u00fcber den K\u00fcstenh\u00fcgeln ausbreiten. Es weht ein leichter S\u00fcdwestwind. Die Temperaturen liegen um 4 \u00b0C in 1500 m H\u00f6he und -3 \u00b0C in 2500 m H\u00f6he in der Tagesmitte."
+      }
+    }
+  ]
+}

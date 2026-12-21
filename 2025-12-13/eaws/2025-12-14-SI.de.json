@@ -1,0 +1,147 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Schneedecke ist weitgehend stabil. Bei sonnigem Wetter und einer relativ warmen Luftmasse in den Hochlagen k\u00f6nnen sich tags\u00fcber an steilen H\u00e4ngen noch einige kleine Nassschneelawinen l\u00f6sen, doch sind Lawinen in den meisten Gebieten unwahrscheinlich.\nIn trockenen Gebieten oberhalb der Baumgrenze ist die Schneedecke schwach gelagert. An einigen wenigen Stellen kann bei h\u00f6herer Belastung eine kleine, geb\u00fcndelte Lawine ausgel\u00f6st werden.",
+        "highlights": "Bei sonnigem Wetter kann sich an steilen H\u00e4ngen auch tags\u00fcber eine kleine Lawine aus festgefahrenem Schnee l\u00f6sen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "W",
+            "NW",
+            "NE",
+            "E",
+            "N"
+          ],
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "W",
+            "E",
+            "SE",
+            "S",
+            "SW"
+          ],
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "W",
+            "NE",
+            "E",
+            "N",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "fab2b11d-8bce-4ec8-8bd2-f29c34b337fa",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-14"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "low",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-13T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneedecke ist bereits weitgehend geschmolzen und stabilisiert, und auf den Pisten ist viel Schnee geschmolzen. Bei sonnigem Wetter verfestigt sich die Kruste an den H\u00e4ngen und wird im Laufe des Tages weicher. In den schattigeren und gesch\u00fctzten Gebieten, vor allem im Hochgebirge, bleibt die Schneedecke weich und trocken. In trockenen Gebieten k\u00f6nnen schwache Schichten in der Schneedecke vorhanden sein."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Sonntag setzt sich das klare Wetter mit einem Temperaturumschwung und trockener Luft in den H\u00f6hen fort. Der Wind wird am Sonntag schwach sein und am Montag aus s\u00fcdwestlicher Richtung leicht zunehmen. Im Laufe des Tages wird die Schneedecke an den H\u00e4ngen schwerer und weniger stabil werden, w\u00e4hrend der Schnee an den H\u00e4ngen langsam schmilzt und abtaut.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2025-12-14T16:00:00+00:00",
+            "endTime": "2025-12-15T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-13T16:00:00+00:00",
+        "endTime": "2025-12-14T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Es wird meist klar sein. Die Luft wird trocken sein, mit Null Isotherme in einer H\u00f6he von etwa 2500 m. Es werden leichte Winde aus kaiserlichen Richtungen wehen."
+      }
+    }
+  ]
+}

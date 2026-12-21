@@ -1,0 +1,168 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Altschneedecke ist stabil und gut vernetzt. Mancherorts k\u00f6nnen sich oberhalb der Waldgrenze axialseitig noch Schwachschichten verbergen.\nIn der Nacht zum Mittwoch wird es bei leichtem Wind schneien. Die Schneefallgrenze liegt in der ersten Nachth\u00e4lfte bei etwa 2300 m, sp\u00e4ter nimmt die Strahlung ab. Im Hochgebirge sind kleine bis mittlere Lawinenkegel des Neuschnees m\u00f6glich. In den Mittelgebirgen wird der Boden durch Regen aufgeweicht und es k\u00f6nnen kleine Nassschneelawinen oder Gleitschneelawinen ausgel\u00f6st werden.",
+        "highlights": "Neuschnee im Hochgebirge"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SW",
+            "SE",
+            "NW",
+            "N",
+            "W",
+            "S",
+            "E",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SW",
+            "SE",
+            "NW",
+            "N",
+            "W",
+            "S",
+            "E",
+            "NE"
+          ],
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SW",
+            "SE",
+            "NW",
+            "N",
+            "W",
+            "S",
+            "E",
+            "NE"
+          ],
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "1ba4921c-a12e-4b4f-a714-3756b532353c",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-29"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-28T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Im Hochgebirge fallen oberhalb einer H\u00f6henlage von etwa 2200 m etwa 20 cm Neuschnee. Unterhalb von etwa 1700 m wird es teils regnen, teils schneien. Die Altschneedecke ist gut umgewandelt, zusammenh\u00e4ngend und stabil."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "In der Nacht zum Donnerstag wird es klarer und k\u00fchler. Die Lawinengefahr im Hochgebirge wird \u00e4hnlich bleiben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-29T15:00:00+00:00",
+            "endTime": "2026-04-30T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-28T15:00:00+00:00",
+        "endTime": "2026-04-29T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Bew\u00f6lkt und neblig mit h\u00e4ufigen Niederschl\u00e4gen, Schneefallgrenze tags\u00fcber um 1700 m H\u00f6henlage. Meist leichter Ostwind. Die Tagesh\u00f6chsttemperaturen liegen bei 3 \u00b0C auf 1500 m und -2 \u00b0C auf 2500 m."
+      }
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist ab der Waldgrenze gro\u00df (4), darunter erheblich - eine gef\u00e4hrliche Situation. Spontane Lawinen sind m\u00f6glich und an vielen Stellen k\u00f6nnen Schneebrettlawinen sehr leicht (auch aus der Entfernung) von einzelnen Personen ausgel\u00f6st werden. Insbesondere an Nordwest- \u00fcber Nord- bis Osth\u00e4ngen oberhalb von 2000 m, k\u00f6nnen oberfl\u00e4chlich ausgel\u00f6ste Lawinen in tiefere Schichten durchrei\u00dfen und gro\u00df werden. Gefahrenbereiche sind nicht \u00fcberall leicht zu erkennen, weshalb zu Zur\u00fcckhaltung und zu einer sehr defensiven Routenwahl geraten wird, die auch nicht einsehbare Einzugsbereiche ber\u00fccksichtigt. In tiefen und mittleren Lagen sind spontan nasse Lockerschneelawinen und Gleitschneelawinen m\u00f6glich.",
+        "highlights": "Hohe St\u00f6ranf\u00e4lligkeit im Triebschnee, auch spontane Lawinen"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "N",
+            "W",
+            "SW",
+            "S",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "N",
+            "W",
+            "SW",
+            "S",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "395aea01-e6c2-4166-88a5-b66ba6881d73",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-22"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "high",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-22T07:52:59+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-11",
+          "name": "Venedigergruppe Nord"
+        },
+        {
+          "regionID": "AT-05-10",
+          "name": "Glocknergruppe Nord"
+        },
+        {
+          "regionID": "AT-05-09",
+          "name": "Goldberggruppe Nord"
+        },
+        {
+          "regionID": "AT-05-08",
+          "name": "Niedere Tauern Nord"
+        },
+        {
+          "regionID": "AT-05-07",
+          "name": "Venedigergruppe Mitte"
+        },
+        {
+          "regionID": "AT-05-06",
+          "name": "Glocknergruppe Mitte"
+        },
+        {
+          "regionID": "AT-05-05",
+          "name": "Goldberggruppe Mitte"
+        },
+        {
+          "regionID": "AT-05-04",
+          "name": "Niedere Tauern Alpenhauptkamm"
+        },
+        {
+          "regionID": "AT-05-15",
+          "name": "Kitzb\u00fcheler Alpen Oberpinzgau"
+        },
+        {
+          "regionID": "AT-05-14",
+          "name": "Kitzb\u00fcheler Alpen Glemmtal"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Zum bereits ergiebigen Schneefall seit dem Wochenende kommt in kurzer Zeit und unter neuerlichem Windeinfluss nochmals ergiebiger Neuschnee dazu. Er \u00fcberlagert den \u00e4lteren Triebschnee der Vortage, der seinerseits auf einer ung\u00fcnstigen Unterlage aus aus kantigen Kristallen und Tiefenreif lagert. In windgesch\u00fctzten Bereichen, schattseitig oberhalb etwa 2000 m, sonnseitig oberhalb 2400 m, ist zum Teil auch Oberfl\u00e4chenreif eingeschneit worden. Br\u00fcche erfolgen prim\u00e4r zwischen den letzten Triebschneepaketen, k\u00f6nnen aber in der Folge bis auf das grobk\u00f6rnige Altschneefundament durchschlagen. Aktuelle Meldungen u.a. \u00fcber gro\u00dffl\u00e4chige Wumm-Ger\u00e4usche best\u00e4tigen den ung\u00fcnstigen Schneedeckenaufbau. In tiefen und mittleren H\u00f6henlagen belasten W\u00e4rme und Regeneintrag die Schneedecke zus\u00e4tzlich."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Weiterer Niederschlag bei einer Schneefallgrenze um 1600 m am Montag. Die Situation bleibt auch zu Wochenbeginn heikel!",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-22T16:00:00+00:00",
+            "endTime": "2026-02-23T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-02-21T16:00:00+00:00",
+        "endTime": "2026-02-22T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Samstagnachmittag und -abend schneit es anhaltend und kr\u00e4ftig bei einer Schneefallgrenze um 1200 m, es fallen 15 bis 30 cm Neuschnee. Der Wind weht dabei zeitweise noch stark aus West bis Nordwest. Nach Mitternacht l\u00e4sst der Niederschlag rasch nach. In der Fr\u00fch kommt vor\u00fcbergehend die Sonne durch, ehe die Wolken wieder dicht machen. Es wird in allen H\u00f6hen milder: In 2000 m -3 bis +1 Grad, in 3000 m -7 bis -4 Grad."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist erheblich. Mittlere bis gro\u00dfe Schneebrettlawinen k\u00f6nnen an einigen Stellen sehr leicht durch einzelne Personen ausgel\u00f6st werden. Gefahrenbereiche befinden sich am \u00dcbergang von wenig zu mehr Schnee und generell neben abgewehten Bereichen sowie in den Einfahrtsbereichen zu mit Triebschnee gef\u00fcllten Rinnen und Mulden. Vorsicht auch im Waldgrenzbereich und in Waldschneisen. Die Gefahrenstellen sind nicht immer leicht zu erkennen. In tiefen und mittleren Lagen sind spontan kleine bis mittlere nasse Lockerschneelawinen sowie Gleitschneelawinen m\u00f6glich.",
+        "highlights": "Triebschnee leicht ausl\u00f6sbar, auch spontane Lawinen m\u00f6glich"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "E",
+            "SW",
+            "NW",
+            "S",
+            "NE",
+            "N",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "E",
+            "SW",
+            "NW",
+            "S",
+            "NE",
+            "N",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "6243c1ad-d362-46eb-82a4-3912773f0bc8",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-22"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-22T07:52:59+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-12",
+          "name": "Pongauer Grasberge"
+        },
+        {
+          "regionID": "AT-05-21",
+          "name": "Chiemgauer Alpen S\u00fcd"
+        },
+        {
+          "regionID": "AT-05-20",
+          "name": "Untersbergstock"
+        },
+        {
+          "regionID": "AT-05-19",
+          "name": "Osterhorngruppe, Gamsfeldgruppe"
+        },
+        {
+          "regionID": "AT-05-18",
+          "name": "Loferer und Leoganger Steinberge"
+        },
+        {
+          "regionID": "AT-05-17",
+          "name": "Steinernes Meer, Hochk\u00f6nig, Hagengebirge, G\u00f6llstock"
+        },
+        {
+          "regionID": "AT-05-16",
+          "name": "Tennengebirge, Gosaukamm"
+        },
+        {
+          "regionID": "AT-05-13",
+          "name": "Dientner Grasberge"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Zum bereits ergiebigen Neuschnee der Vortage kommt in kurzer Zeit nochmals Neuschnee dazu. Diese Neuschneeauflage ist durch wiederholten, in der St\u00e4rke wechselnden Windeinfluss inhomogen. Br\u00fcche sind vor allem zwischen den letzten Triebschneeschichten m\u00f6glich, teilweise (v.a. schattseitig-windgesch\u00fctzt) auch an eingeschneitem Oberfl\u00e4chenreif. In den Hochlagen, vor allem in n\u00f6rdlichen und \u00f6stlichen Expositionen, \u00fcberlagert gebundener Schnee eine schwache Altschneedecke aus kantigen Kristallen und Tiefenreif. In tiefen und mittleren H\u00f6henlagen belasten W\u00e4rme und Regeneintrag die Schneedecke zus\u00e4tzlich."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Weiterer Niederschlag bei einer Schneefallgrenze um 1600 m am Montag. Die Situation bleibt auch zu Wochenbeginn heikel!",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-22T16:00:00+00:00",
+            "endTime": "2026-02-23T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-02-21T16:00:00+00:00",
+        "endTime": "2026-02-22T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Samstagnachmittag und -abend schneit es anhaltend und kr\u00e4ftig bei einer Schneefallgrenze um 1200 m, es fallen 10 bis 20 cm Neuschnee. Der Wind weht dabei zeitweise noch stark aus S\u00fcdwest bis Nordwest. Nach Mitternacht klingt der Niederschlag ab. H\u00f6chstens kurz kommt Sonntagfr\u00fch die Sonne durch, bald machen die Wolken wieder dicht und ab etwa Mittag regnet und schneit es wieder leicht, wobei bis 2000 m hinauf Regen dabei sein kann. Es wird in allen H\u00f6hen milder: In 2000 m -3 bis +1 Grad, in 3000 m -7 bis -4 Grad."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist ab der Waldgrenze erheblich, darunter m\u00e4\u00dfig. Anzahl und Umfang der Gefahrenstellen nehmen - je nach Windeinfluss - mit der H\u00f6he rasch zu. Bereits eine einzelne Personen kann an einigen Stellen eine Schneebrettlawine mittlerer Gr\u00f6\u00dfe ausl\u00f6sen. Vorsicht insbesondere nahe \u00dcberg\u00e4ngen von wenig zu mehr Schnee und in den eingewehten Einfahrtsbereichen zu steilen Rinnen. Der frischeTriebschnee ist meist gut zu erkennen und sollte konsequent gemieden werden.",
+        "highlights": "Steile Triebschneebereiche konsequent meiden"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "N",
+            "W",
+            "SW",
+            "S",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "N",
+            "W",
+            "SW",
+            "S",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "35f5b6c0-cfcd-4c9e-91ae-a8ed703b7184",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-22"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-22T07:52:59+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-01",
+          "name": "Nockberge"
+        },
+        {
+          "regionID": "AT-05-03",
+          "name": "Weisseck, Muhrtal"
+        },
+        {
+          "regionID": "AT-05-02",
+          "name": "Niedere Tauern S\u00fcd"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneeoberfl\u00e4che ist stark vom Wind gepr\u00e4gt; abgewehte R\u00fccken und Kuppen liegen dicht neben st\u00f6ranf\u00e4lligen Triebschneefeldern. Dieser gebundene Schnee \u00fcberlagert lockere, kantige Schichten, in windgesch\u00fctzten, schattigen Bereichen oberhalb etwa 2000 m zum Teil auch Oberfl\u00e4chenreif. Br\u00fcche erfolgen entweder in weichen Schichten nahe der Oberfl\u00e4che oder rund um jene Kruste, die den \u00dcbergang zum komplett aufbauend umgewandelten Altschneefundament bildet."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Wenig \u00c4nderung am Montag. Das Triebschneeproblem erfordert weiterhin Umsicht und Zur\u00fcckhaltung.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-22T16:00:00+00:00",
+            "endTime": "2026-02-23T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-02-21T16:00:00+00:00",
+        "endTime": "2026-02-22T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Samstagabend und in der Nacht schneit es f\u00fcr ein paar Stunden m\u00e4\u00dfig bis stark bei einer Schneefallgrenze um 1300 m, es fallen 5 bis 15 cm Neuschnee. Der Wind weht dabei teilweise noch stark, in exponierten Bereichen auch st\u00fcrmisch aus Nordwest bis Nord. Nach Mitternacht klingt der Niederschlag ab. Nur kurz kommt Sonntagfr\u00fch die Sonne durch, bald machen die Wolken wieder dicht. Im Tauernbereich kann es ab etwa Mittag wieder leicht schneien. Der Wind weht im Tauernbereich noch teils lebhaft aus West/Nordwest, sonst l\u00e4sst er deutlich nach. Es wird in allen H\u00f6hen milder: In 2000 m -3 bis +2 Grad, in 3000 m -5 Grad."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Gef\u00e4hrliche Lawinenlage durch Neuschnee und starken Wind"
+    }
+  }
+}

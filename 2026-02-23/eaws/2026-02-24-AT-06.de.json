@@ -1,0 +1,501 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr wird ab 1800 m mit gro\u00df (Stufe 4) beurteilt. W\u00e4hrend des intensiven Niederschlags in Kombination mit Sturm (Verfrachtung!) werden in den Hochlagen spontane Entladungen erwartet. In tieferen Lagen ist mit spontanen Nassschneelawinen und auf steilen Wiesenh\u00e4ngen mit Gleitschneelawinen zu rechnen. Es k\u00f6nnen exponierte Verkehrswege betroffen sein.\nIm Tourenbereich ist eine Beurteilung der Lawinensituation bei den vorherrschenden Wetterbedingungen schwierig. Schneebrettlawinen k\u00f6nnen an vielen Steilh\u00e4ngen bei geringer Zusatzbelastung ausgel\u00f6st werden.",
+        "highlights": "Anstieg der Lawinengefahr auf Stufe 4!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "N",
+            "W",
+            "SW",
+            "S",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "N",
+            "W",
+            "SW",
+            "S",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "4699987b-fbe3-45c0-a63a-0d502478a51b",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-24"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "high",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-23T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-02",
+          "name": "Totes Gebirge S\u00fcd"
+        },
+        {
+          "regionID": "AT-06-01",
+          "name": "Dachsteingebiet"
+        },
+        {
+          "regionID": "AT-06-06",
+          "name": "Rottenmanner Tauern"
+        },
+        {
+          "regionID": "AT-06-04-01",
+          "name": "Schladminger Tauern Nord"
+        },
+        {
+          "regionID": "AT-06-05",
+          "name": "W\u00f6lzer Tauern Nord"
+        },
+        {
+          "regionID": "AT-06-03",
+          "name": "Ennstaler Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Neuschnee und starker Wind aus West bis Nordwest hat in den vergangenen Tagen zu umfangreichen Schneeverfrachtungen und teilweise m\u00e4chtigen Triebschneeansammlungen in den Expositionen von Nordost \u00fcber Ost nach S\u00fcd gef\u00fchrt. Zus\u00e4tzlich werden 30 bis 50 cm Neuschnee bei st\u00fcrmischen Bedingungen erwartet. Die Verbindung des Triebschnees mit der Altschneedecke wird nicht ausreichend sein. Im \u00dcbergang zum Altschnee bestehen nach wie vor Schwachschichten. In den Schattenlagen ist die Schneedecke durch kantige Kristalle und Schwimmschnee geschw\u00e4cht."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Hochdruckeinfluss und ab Mittwoch Mittag massive Erw\u00e4rmung in der H\u00f6he. Die Nullgradgrenze steigt bis Mittwoch Abend auf 3000 m an. Die gro\u00dfe Lawinengefahr bleibt bestehen.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-24T16:00:00+00:00",
+            "endTime": "2026-02-25T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-23T16:00:00+00:00",
+        "endTime": "2026-02-24T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "In der zweiten Nachth\u00e4lfte zum Dienstag setzt an der Alpennordseite ergiebiger Niederschlag mit einer Schneefallgrenze zwischen 1000 und 1300 m ein.\nDer Dienstag startet \u00fcberwiegend tr\u00fcb, es regnet und schneit h\u00e4ufig, entlang der Alpennordseite auch intensiv. In der Fr\u00fch kann es im Norden teils bis unter 1000 m herab schneien, tags\u00fcber steigt die Schneefallgrenze auf 1000 bis 1400 m H\u00f6he an. Am Nachmittag bessert sich das Wetter von Osten her, stellenweise kann es noch auflockern. Die Temperatur in 2000 m H\u00f6he liegt um -1 Grad. Die Temperatur in 1500 m H\u00f6he liegt um 1 Grad. Es weht st\u00fcrmischer Wind mit B\u00f6en um 100 km/h aus Nordwest. Neuschneemengen zwischen 30 und 50 cm werden erwartet."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr wird mit erheblich beurteilt. Triebschnee - anhaltender st\u00fcrmischer Nordwestwind bildet frische Triebschneepakete, die st\u00f6ranf\u00e4llig sind. Besonders betroffen sind die Sektoren Nord \u00fcber Ost bis S\u00fcd. Hier k\u00f6nnen an einigen Stellen bereits von einzelnen Wintersportlern mittelgro\u00dfe Schneebrettlawine ausgel\u00f6st werden. Aber auch mit spontanen Schneebrettern ist zu rechnen. In tieferen und mittleren Lagen, also auch in steilen Waldh\u00e4ngen oder auf B\u00f6schungen, k\u00f6nnen spontane Nassschneelawinen und kleinere Gleitschneelawinen auftreten.",
+        "highlights": "Triebschnee in den Hochlagen! Nassschneeproblem in tieferen Lagen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "SW",
+            "E",
+            "S",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "SW",
+            "E",
+            "NW",
+            "S",
+            "NE",
+            "N",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "ee5aadc2-5be5-45e6-9ce3-4f384899b404",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-24"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-23T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-11",
+          "name": "M\u00fcrzsteger Alpen"
+        },
+        {
+          "regionID": "AT-06-10",
+          "name": "Hochschwabgebiet"
+        },
+        {
+          "regionID": "AT-06-08-02",
+          "name": "Gaaler Alpen"
+        },
+        {
+          "regionID": "AT-06-09",
+          "name": "Eisenerzer Alpen"
+        },
+        {
+          "regionID": "AT-06-08-01",
+          "name": "Triebener Tauern"
+        },
+        {
+          "regionID": "AT-06-07",
+          "name": "W\u00f6lzer Tauern S\u00fcd"
+        },
+        {
+          "regionID": "AT-06-04-02",
+          "name": "Schladminger Tauern S\u00fcd"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Verbindung zwischen den Triebschneepaketen und der Altschneedecke ist teilweise nicht ausreichend. In schattigen Hochlagen ist die Altschneedecke mit Krusten und eingelagerten kantigen Kristallen stellenweise ung\u00fcnstig aufgebaut. Mit zunehmender Durchfeuchtung verliert die Schneedecke in tieferen Lagen an Stabilit\u00e4t und kann auf steilen Gras- und Waldh\u00e4ngen auch ins Gleiten kommen."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Hochdruckeinfluss und ab Mittwoch Mittag massive Erw\u00e4rmung in der H\u00f6he. Die Nullgradgrenze steigt bis Mittwoch Abend auf 3000 m an. Die Lawinengefahr bleibt gleich.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-24T16:00:00+00:00",
+            "endTime": "2026-02-25T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-23T16:00:00+00:00",
+        "endTime": "2026-02-24T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "In der zweiten Nachth\u00e4lfte zum Dienstag setzt an der Alpennordseite ergiebiger Niederschlag mit einer Schneefallgrenze zwischen 1000 und 1300 m ein.\nDer Dienstag startet \u00fcberwiegend tr\u00fcb, es regnet und schneit h\u00e4ufig, entlang der Alpennordseite auch intensiv. In der Fr\u00fch kann es im Norden teils bis unter 1000 m herab schneien, tags\u00fcber steigt die Schneefallgrenze auf 1000 bis 1400 m H\u00f6he an. Am Nachmittag bessert sich das Wetter von Osten her, stellenweise kann es noch auflockern. Die Temperatur in 2000 m H\u00f6he liegt um -1 Grad. Die Temperatur in 1500 m H\u00f6he liegt um 3 Grad. Es weht st\u00fcrmischer Wind mit B\u00f6en um 70 km/h aus West. Neuschneemengen zwischen 10 und 30 cm werden erwartet."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr wird mit m\u00e4\u00dfig beurteilt. Besondere Vorsicht ist hinter Gel\u00e4ndekanten und in Einfahrten zu Rinnen und Mulden geboten. Mittelgro\u00dfe, vereinzelt auch gro\u00dfe Schneebrettlawinen k\u00f6nnen an einigen Stellen von einzelnen Personen ausgel\u00f6st werden. In tieferen Lagen ist mit spontanen Nassschneelawinen und auf steilen Wiesenh\u00e4ngen mit Gleitschneelawinen zu rechnen.",
+        "highlights": "M\u00e4\u00dfige Lawinengefahr. Frischer Triebschnee!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "E",
+            "NE"
+          ],
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "SE",
+            "E",
+            "NE"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "7c6456c6-6e52-471a-9e6e-30c72d458993",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-24"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-23T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-18",
+          "name": "Murberge, Gurktaler Alpen"
+        },
+        {
+          "regionID": "AT-06-17",
+          "name": "Seetaler Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Frischer Triebschnee \u00fcberlagert \u00e4lteren Triebschnee! In den Expositionen Nordost \u00fcber Ost nach S\u00fcd sind immer noch \u00e4ltere Triebschneeansammlungen zu finden, die auf einer Schwachschicht aus Oberfl\u00e4chenreif oder kantigen Kristallen liegen. Das Schneedeckenfundament ist durch kantige Kristalle und Schwimmschnee geschw\u00e4cht. In tieferen Lagen wird der Schnee feucht und verliert an Festigkeit. Auf steilen Wiesenh\u00e4ngen kann der Schnee zu gleiten beginnen."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Hochdruckeinfluss und ab Mittwoch Mittag massive Erw\u00e4rmung in der H\u00f6he. Die Nullgradgrenze steigt bis Mittwoch Abend auf 3000 m an. Nassschneelawinen werden am Mittwoch Thema!",
+          "tendencyType": "increasing",
+          "validTime": {
+            "startTime": "2026-02-24T16:00:00+00:00",
+            "endTime": "2026-02-25T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-23T16:00:00+00:00",
+        "endTime": "2026-02-24T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "In der zweiten Nachth\u00e4lfte zum Dienstag setzt an der Alpennordseite ergiebiger Niederschlag mit einer Schneefallgrenze zwischen 1000 und 1300 m ein.\nDer Dienstag startet \u00fcberwiegend tr\u00fcb, es regnet und schneit h\u00e4ufig, entlang der Alpennordseite auch intensiv. Am Nachmittag bessert sich das Wetter von Osten her, stellenweise kann es noch auflockern. Es weht kr\u00e4ftiger Nordwestwind.  Es weht st\u00fcrmischer Wind mit B\u00f6en um 80 km/h aus Nordwest. Neuschneemengen bis zu 10 cm werden erwartet."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr wird oberhalb von 1500m mit m\u00e4\u00dfig beurteilt. Die Gefahrenstellen liegen im Nord- und im Ostsektor. Frischer Triebschnee ist durch einen Alpinisten leicht ausl\u00f6sbar.",
+        "highlights": "Frischer Triebschnee!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "SE",
+            "E",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "5ad28bcf-2f23-4171-8c8a-63c8eca854c9",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-24"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-23T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-13",
+          "name": "Fischbacher Alpen Ost, Wechselgebiet"
+        },
+        {
+          "regionID": "AT-06-12",
+          "name": "M\u00fcrztaler Alpen"
+        },
+        {
+          "regionID": "AT-06-16",
+          "name": "Koralpe Ost"
+        },
+        {
+          "regionID": "AT-06-15",
+          "name": "Stub- und Gleinalpe"
+        },
+        {
+          "regionID": "AT-06-14",
+          "name": "Fischbacher Alpen West, Grazer Bergland"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Frischer Triebschnee lagert sich auf eine nasse bzw. feuchte Schneedecke ab. Die Verbindung zwischen den beiden Schichten wird nicht ausreichend sein."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Hochdruckeinfluss und ab Mittwoch Mittag massive Erw\u00e4rmung in der H\u00f6he. Die Nullgradgrenze steigt bis Mittwoch Abend auf 3000 m an. Vereinzelte Nassschneerutsche sind am Mittwoch m\u00f6glich.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-24T16:00:00+00:00",
+            "endTime": "2026-02-25T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-23T16:00:00+00:00",
+        "endTime": "2026-02-24T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "In der zweiten Nachth\u00e4lfte zum Dienstag setzt an der Alpennordseite ergiebiger Niederschlag mit einer Schneefallgrenze zwischen 1000 und 1300 m ein.\nDer Dienstag startet \u00fcberwiegend tr\u00fcb, es regnet und schneit h\u00e4ufig, entlang der Alpennordseite auch intensiv. In der Fr\u00fch kann es im Norden teils bis unter 1000 m herab schneien, tags\u00fcber steigt die Schneefallgrenze auf 1000 bis 1400 m H\u00f6he an. Am Nachmittag bessert sich das Wetter von Osten her, stellenweise kann es noch auflockern. Es weht kr\u00e4ftiger Nordwestwind. Die Temperatur in 1500 m H\u00f6he liegt um 2 Grad. Die Temperatur in 1000 m H\u00f6he liegt zwischen 3 und 6 Grad. Es weht starker Wind mit B\u00f6en um 50 km/h aus Nordwest. Neuschneemengen bis zu 10 cm werden erwartet."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Triebschneeproblem in hohen Lagen, Nassschneeproblem in tieferen Lagen"
+    }
+  }
+}

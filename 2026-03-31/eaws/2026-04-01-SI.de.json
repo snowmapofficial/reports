@@ -1,0 +1,312 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Neuschnee und Verwehungen stellen die gr\u00f6\u00dfte Gefahr dar. Die Schneedeckenstabilit\u00e4t ist vor allem an H\u00e4ngen und in Schluchten reduziert, wo die Neuschneem\u00e4chtigkeit durch Schneeansammlungen gr\u00f6\u00dfer ist.\n\nNeben dem Neuschnee k\u00f6nnen auch Schwachschichten in der Schneedecke in tieferen Lagen ein lokales Problem darstellen. Diese Schwachschichten sind in der Achse oberhalb des Waldes h\u00e4ufiger anzutreffen. Insbesondere wenn die Strahlung die Tragf\u00e4higkeit dieser Schichten \u00fcbersteigt, kann eine grosse Lawine ausgel\u00f6st werden.",
+        "highlights": "Neuschnee und Verwehungen"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "SE",
+            "SW",
+            "NW",
+            "NE",
+            "N",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "S",
+            "SE",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "S",
+            "SE",
+            "SW",
+            "NW",
+            "NE",
+            "N",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "SE",
+            "SW",
+            "NW",
+            "NE",
+            "N",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "9f21e2bb-9288-4276-a803-fbe9b94fe741",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-01"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-31T15:43:06+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In den Bergen fielen 15-30 cm trockener und leichter Schnee. Mit dem Schnee wehte ein starker Nordwind, der den Schnee vielerorts bis auf den alten Untergrund verwehte. Der Neuschnee verbindet sich nur langsam mit dem alten Untergrund. Grate und Gipfel sind bis auf den Altschnee abgeweht, mancherorts gibt es kaum noch Altschnee. Bei den Niederschl\u00e4gen vor mehr als einer Woche ist \u00f6rtlich Graupel gefallen, der eine potenziell gef\u00e4hrliche Schwachschicht darstellt. \u00d6rtlich sind die Schichten aus Graupel 5-10 cm dick, m\u00f6glicherweise auch mehr.\n\nIn Altschneedecken sind die Schneeschichten meist gut miteinander verbunden. Tief unter der Oberfl\u00e4che treten mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee auf, die an axialen H\u00e4ngen h\u00e4ufiger sind."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Gefahr von Lawinen wird \u00e4hnlich bleiben.\nAm Donnerstag wird das Wetter \u00e4hnlich sein, wobei der Wind abflaut. Am Freitag gibt es mehr Sonnenschein.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-01T15:00:00+00:00",
+            "endTime": "2026-04-02T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-03-31T15:00:00+00:00",
+        "endTime": "2026-04-01T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Es wird wechselnd bew\u00f6lkt sein, mit mehr Sonnenschein im Westen. Starker Wind aus n\u00f6rdlichen Richtungen. Die Temperaturen liegen um 0 \u00b0C auf 1500 m und -8 \u00b0C auf 2500 m."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Neuschnee und Verwehungen stellen die gr\u00f6\u00dfte Gefahr dar. Die Schneedeckenstabilit\u00e4t ist vor allem an H\u00e4ngen und in Schluchten reduziert, wo die Neuschneem\u00e4chtigkeit durch Schneeansammlungen gr\u00f6\u00dfer ist.",
+        "highlights": "Neuschnee und Verwehungen"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "N",
+            "W",
+            "SW",
+            "E",
+            "SE",
+            "NE",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "S",
+            "W",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "SE"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "7ba99f0d-c698-4c6d-bb63-ca9b50e5d278",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-01"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-31T15:43:06+00:00",
+      "regions": [
+        {
+          "regionID": "SI-14",
+          "name": "Innerkrain und Region Gottschee "
+        },
+        {
+          "regionID": "SI-16",
+          "name": "Javorniker Berge und Schneeberg-Plateau"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Am Donnerstag und Freitag fielen in den Bergen 40-60 cm Schnee, der oberhalb von etwa 1000 m trocken und in tieferen Lagen feuchter war. Begleitet wurde der Schneefall von starken Nordwinden, die den Schnee oberhalb der Baumgrenze vielerorts auf den Altschneeuntergrund oder den Boden bliesen.\n\nBei den Niederschl\u00e4gen vor mehr als einer Woche kam es \u00f6rtlich zu Graupel, der eine potenziell gef\u00e4hrliche Schwachschicht darstellt. \u00d6rtlich sind die Schichten aus Graupel 5-10 cm dick, m\u00f6glicherweise auch mehr.\nIn einer Altschneedecke sind die Schneeschichten gut miteinander verbunden."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Gefahr von Lawinen wird \u00e4hnlich bleiben.\nAm Donnerstag wird das Wetter \u00e4hnlich sein, wobei der Wind abflaut. Am Freitag gibt es mehr Sonnenschein.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-01T15:00:00+00:00",
+            "endTime": "2026-04-02T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-03-31T15:00:00+00:00",
+        "endTime": "2026-04-01T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Es wird wechselnd bew\u00f6lkt sein. Starker Wind. Die Temperatur in 1500 m H\u00f6he wird um 0 \u00b0C am Mittag liegen."
+      }
+    }
+  ]
+}

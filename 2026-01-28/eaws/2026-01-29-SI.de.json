@@ -1,0 +1,566 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Gefahr von Lawinen steigt, wenn es schneit. Der Neuschnee hat eine schlechte Strahlung auf dem alten Untergrund. Lawinenkegel aus trockenem Schnee l\u00f6sen sich auch oberhalb der Baumgrenze spontan und k\u00f6nnen gro\u00df sein. Dies ist besonders an Nordh\u00e4ngen der Fall, wo Schwachschichten in der Altschneedecke vorhanden sind. Zum Zeitpunkt des Schneefalls wehte m\u00e4\u00dfiger bis starker S\u00fcdwind, der vor allem im Hochgebirge gro\u00dfe Mengen an leichtem Schnee verfrachtete und Neuschnee aufbaute. Unterhalb von ca. 1700 H\u00f6henlage f\u00e4llt feuchter Schnee oder Regen, wobei die M\u00f6glichkeit von Gleitschneelawinen besteht.",
+        "highlights": "Starker Schneefall mit Wind"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NW",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "N",
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NW",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "N",
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "4d52fe48-efb7-44c9-855b-2e01c3b013b7",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-01-29"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1",
+            "DP5"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "high",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "highlights": "Die derzeitige Schneedecke ist ungew\u00f6hnlich und erfordert besondere Aufmerksamkeit und Vorsicht!",
+      "lang": "de",
+      "publicationTime": "2026-01-28T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Am Mittwoch verst\u00e4rkten sich die Niederschl\u00e4ge. Die Schneefallgrenze lag zwischen 20 und 40 cm, wobei es im Hochgebirge trocken und unterhalb von etwa 1700 m zunehmend nass wurde. Es herrschten m\u00e4\u00dfige bis starke S\u00fcdwinde, die sich gro\u00dffl\u00e4chig aufbauten. In der Altschneedecke sind tiefe und anhaltende Schwachschichten vorhanden. Die Schneedecke ist vielerorts destabilisiert. Bis Donnerstagabend werden weitere 10 bis 20 cm Schnee fallen."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Freitag ist es trocken, mit auflockernder Bew\u00f6lkung. Die Gefahr von Lawinen wird \u00e4hnlich bleiben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-01-29T16:00:00+00:00",
+            "endTime": "2026-01-30T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-01-28T16:00:00+00:00",
+        "endTime": "2026-01-29T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Donnerstag ist es bew\u00f6lkt und neblig. Es kommt zu einigen Schauern und gelegentlichen Regenschauern. Die Schneefallgrenze wird bei etwa 1000 m H\u00f6henlage liegen. Anfangs weht ein leichter bis m\u00e4\u00dfiger S\u00fcdwind, der im Laufe des Tages schw\u00e4cher wird und am Abend auf Ost dreht. Die Temperaturen liegen um -1 \u00b0C auf 1500 m und -7 \u00b0C auf 2500 m."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Gefahr von Lawinen steigt, wenn es schneit. Der Neuschnee hat eine schlechte Strahlung auf dem alten Untergrund. Lawinenkegel aus trockenem Schnee l\u00f6sen sich auch oberhalb der Baumgrenze spontan und k\u00f6nnen gro\u00df sein. Dies ist besonders an Nordh\u00e4ngen der Fall, wo Schwachschichten in der Altschneedecke vorhanden sind. Zum Zeitpunkt des Schneefalls wehte m\u00e4\u00dfiger bis starker S\u00fcdwind, der vor allem im Hochgebirge gro\u00dfe Mengen an leichtem Schnee verfrachtete und Neuschnee aufbaute. Unterhalb von ca. 1700 H\u00f6henlage f\u00e4llt feuchter Schnee oder Regen, wobei die M\u00f6glichkeit von Gleitschneelawinen besteht.",
+        "highlights": "Starker Schneefall mit Wind"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NW",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "N",
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NW",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "N",
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "0f552949-f6bf-41dd-8828-3b8c8b66d503",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-01-29"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1",
+            "DP5"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "highlights": "Die derzeitige Schneedecke ist ungew\u00f6hnlich und erfordert besondere Aufmerksamkeit und Vorsicht!",
+      "lang": "de",
+      "publicationTime": "2026-01-28T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Am Mittwoch verst\u00e4rkten sich die Niederschl\u00e4ge. Bis zum Abend fielen 10 bis 30 cm Schnee, der im Hochgebirge trocken und unterhalb von etwa 1700 m zunehmend nass war. Es herrschte m\u00e4\u00dfiger bis starker S\u00fcdwind, der sich gro\u00dffl\u00e4chig aufbaute. In der Altschneedecke sind tiefe und anhaltende Schwachschichten vorhanden. Die Schneedecke ist vielerorts destabilisiert. Bis Donnerstagabend werden weitere 10 bis 20 cm Schnee fallen."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Freitag ist es trocken, mit auflockernder Bew\u00f6lkung. Die Gefahr von Lawinen wird \u00e4hnlich bleiben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-01-29T16:00:00+00:00",
+            "endTime": "2026-01-30T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-01-28T16:00:00+00:00",
+        "endTime": "2026-01-29T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Donnerstag ist es bew\u00f6lkt und neblig. Es kommt zu einigen Schauern und gelegentlichen Regenschauern. Die Schneefallgrenze wird bei etwa 1000 m H\u00f6henlage liegen. Anfangs weht ein leichter bis m\u00e4\u00dfiger S\u00fcdwind, der im Laufe des Tages schw\u00e4cher wird und am Abend auf Ost dreht. Die Temperaturen liegen um -1 \u00b0C auf 1500 m und -7 \u00b0C auf 2500 m."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Vereinzelte Lawinenkegel aus Nassschnee sind durch den tauenden Regen noch m\u00f6glich. Vor allem an steilen Grash\u00e4ngen ist die Gefahr erh\u00f6ht.",
+        "highlights": "Weitere starke Niederschl\u00e4ge, Regen wird zu Schnee"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SW",
+            "NE",
+            "SE",
+            "E",
+            "W",
+            "S",
+            "N",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SW",
+            "NE",
+            "SE",
+            "E",
+            "W",
+            "S",
+            "N",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "883d0807-e565-4077-bbbe-ee882b89a147",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-01-29"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-01-28T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-9",
+          "name": "S\u00fcdliche Julische Voralpen"
+        },
+        {
+          "regionID": "SI-11",
+          "name": "\u00d6stliche Julische Voralpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Mit der Erw\u00e4rmung wird die Schneedecke immer dichter. Die Schneefallgrenze lag am Mittwochmorgen bei etwa 800 m \u00fcber dem Meeresspiegel, stieg aber im Laufe des Tages rasch an. In der Nacht zum Donnerstag wird die Schneefallgrenze wieder auf etwa 1000 m H\u00f6henlage sinken. Dabei k\u00f6nnen bis zu 10 cm mehr oder weniger nasser Schnee fallen."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Mit der allm\u00e4hlichen Abk\u00fchlung des Wetters wird die Gefahr von Lawinen abnehmen.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2026-01-29T16:00:00+00:00",
+            "endTime": "2026-01-30T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-01-28T16:00:00+00:00",
+        "endTime": "2026-01-29T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Donnerstag ist es bew\u00f6lkt und neblig. Es kommt zu einigen Schauern und gelegentlichen Regenschauern. Die Schneefallgrenze wird bei etwa 1000 m H\u00f6henlage liegen. Anfangs weht ein leichter bis m\u00e4\u00dfiger S\u00fcdwind, der im Laufe des Tages schw\u00e4cher wird und am Abend auf Ost dreht. Die Temperatur in 1500 m H\u00f6he wird bei -1 \u00b0C liegen."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Vereinzelte Lawinenkegel aus Nassschnee sind durch den tauenden Regen noch m\u00f6glich. Vor allem an steilen H\u00e4ngen ist die Gefahr erh\u00f6ht.",
+        "highlights": "Weitere starke Niederschl\u00e4ge, Regen wird zu Schnee"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SW",
+            "NE",
+            "SE",
+            "E",
+            "W",
+            "S",
+            "N",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SW",
+            "NE",
+            "SE",
+            "E",
+            "W",
+            "S",
+            "N",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "ae64731e-a8c0-4943-8e85-445d4e096357",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-01-29"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-01-28T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-16",
+          "name": "Javorniker Berge und Schneeberg-Plateau"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Mit der Erw\u00e4rmung wird die Schneedecke immer dichter. Die Schneefallgrenze lag am Mittwochmorgen bei etwa 1200 m H\u00f6henlage, stieg aber im Laufe des Tages rasch an. Es wird erwartet, dass die Schneefallgrenze in der Nacht zum Donnerstag wieder auf etwa 1200 m sinkt. Im S\u00fcden k\u00f6nnen einige Zentimeter Schnee fallen."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Mit der allm\u00e4hlichen Abk\u00fchlung des Wetters wird die Gefahr von Lawinen abnehmen.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2026-01-29T16:00:00+00:00",
+            "endTime": "2026-01-30T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-01-28T16:00:00+00:00",
+        "endTime": "2026-01-29T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Donnerstag ist es bew\u00f6lkt und neblig. Es kommt zu einigen Schauern und gelegentlichen Regenschauern. Die Schneefallgrenze wird bei etwa 1200 m H\u00f6henlage liegen. Anfangs weht ein leichter bis m\u00e4\u00dfiger S\u00fcdwind, der im Laufe des Tages schw\u00e4cher wird und am Abend auf Ost dreht. Die Temperatur in 1500 m H\u00f6he wird etwa -1 \u00b0C betragen."
+      }
+    }
+  ]
+}

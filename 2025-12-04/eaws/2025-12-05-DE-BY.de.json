@@ -1,0 +1,138 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Vor allem in den Hochlagen k\u00f6nnen kleine Triebschneeansammlungen in kammnahen Steilh\u00e4ngen der Expositionen S\u00fcdwest \u00fcber Nord bis Ost und in Rinnen und Mulden problematisch sein. Sie k\u00f6nnen stellenweise mit geringer Zusatzbelastung als kleine Schneebrettlawine ausgel\u00f6st werden.\n\nAu\u00dferdem sind unterhalb von 2200 m kleine, spontane Gleitschneelawinen m\u00f6glich. Betroffen sind sehr steile H\u00e4nge mit glattem Untergrund wie sehr steile Wiesen, Waldschneisen und Felsplatten. Bereiche unterhalb von Gleitschneerissen meiden.",
+        "highlights": "Insgesamt wenig Schnee. Kleines Gleit- und Triebschneeproblem."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "N",
+            "E",
+            "NW",
+            "SW",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "E",
+            "SW",
+            "S",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "9d6e5ec5-33c2-4fc4-89de-8b8588b258da",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-05"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-04T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Etwas Neuschnee wird von m\u00e4\u00dfigem Wind aus unterschiedlichen Richtungen verfrachtet. Der Triebschnee ist nur geringm\u00e4chtig, aber stellenweise leicht zu st\u00f6ren. Er lagert sich vor allem schattseitig auf einer kantig aufgebauten Altschneeoberfl\u00e4che oder Oberfl\u00e4chenreif ab. An Schattenh\u00e4ngen der Hochlagen sind teilweise tiefer im Altschnee Schichten aus kantigen Kristallen erhalten geblieben. Am \u00dcbergang zum Boden ist die Schneedecke unterhalb von 2200 m oft nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Leichter Anstieg der Lawinengefahr mit Niederschl\u00e4gen und Wind zum Samstag.",
+          "validTime": {
+            "startTime": "2025-12-05T16:00:00+00:00",
+            "endTime": "2025-12-06T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-04T16:00:00+00:00",
+        "endTime": "2025-12-05T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Etwas Neuschnee und Wind lassen kleinr\u00e4umige Einwehungen entstehen. Absturzgefahr beachten."
+    }
+  }
+}

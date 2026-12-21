@@ -1,0 +1,377 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Am Montag kam es im Zuge der Erw\u00e4rmung zu Lawinenkegeln und Gleitschneelawinen, vor allem auf den Sonnseiten und in den Mittelgebirgen. Diese Gefahr wird vor\u00fcbergehend etwas abnehmen. Allerdings gibt es im Hochgebirge noch einige Stellen mit Triebschnee, an denen insbesondere eine geringe Belastung eine gro\u00dfe Lawine ausl\u00f6sen kann. Auch Schwachschichten in der Schneedecke sind ein Problem. \u00dcbersteigt die Belastung die Tragf\u00e4higkeit der tieferen Schwachschichten, kann eine tiefe und grosse Lawine ausgel\u00f6st werden. Vor allem auf den Achsen oberhalb des Waldes gibt es viele solcher Schwachschichten.",
+        "highlights": "Mit der Erw\u00e4rmung des Wetters steigt die Gefahr von Lawinenabg\u00e4ngen durch Nassschnee. Schneeverwehungen im Hochgebirge!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "E",
+            "SW",
+            "NW",
+            "S",
+            "NE",
+            "N",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "SW",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "c7ca0750-696d-4157-8cf3-f78715a1e553",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-24"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1",
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-23T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Altschneedecke setzt sich aus bereits etwas verdichteten Schneeschichten zusammen, die meist gut miteinander verbunden sind. Tief unter der Oberfl\u00e4che treten in der Altschneedecke mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee und groben K\u00f6rnern auf.\n\nDiese Basis wurde bei den letzten Schneef\u00e4llen im Hochgebirge mit 50 bis 80 cm Neuschnee bedeckt, der zum Teil bereits gesetzt ist. Die w\u00e4rmeren Temperaturen und die Sonneneinstrahlung haben dazu gef\u00fchrt, dass sich ein mehr oder weniger ausgepr\u00e4gter Harsch gebildet hat. Der Schnee trocknet tags\u00fcber aus und gefriert nachts. Auch in den Mittelgebirgen schmilzt die Schneedecke. Am Dienstag wird dieser Prozess aufgrund der Bew\u00f6lkung weniger stark ausgepr\u00e4gt sein."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Bis zum Kantigk\u00f6rnigen Schnee wird sich die Strahlung aufl\u00f6sen. Die Schneedecke wird auch in den Mittelgebirgen gefrieren. Am Mittwoch wird es sonnig und recht warm. Die Null-Isotherme wird am Nachmittag auf \u00fcber 2500 m H\u00f6henlage ansteigen. Die Gefahr von Lawinen nimmt durch das t\u00e4gliche Tauwetter zu.",
+          "tendencyType": "increasing",
+          "validTime": {
+            "startTime": "2026-02-24T16:00:00+00:00",
+            "endTime": "2026-02-25T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-23T16:00:00+00:00",
+        "endTime": "2026-02-24T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Dienstag ist es bew\u00f6lkt und gelegentlich neblig. Leichte Schauer sind m\u00f6glich. Die Schneefallgrenze liegt bei etwa 1700 m H\u00f6henlage. Im Hochgebirge k\u00f6nnen nur wenige Zentimeter Neuschnee fallen. Der Wind weht aus Nordwest, in den Mittelgebirgen meist schwach, im Hochgebirge m\u00e4\u00dfig bis stark. Die Temperaturen liegen bei 3 \u00b0C in 1500 m H\u00f6he und -5 \u00b0C in 2500 m H\u00f6he."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Schneedecke des letzten Schneefalls ist mit der Erw\u00e4rmung destabilisiert worden. Die Gefahr von Nassschneelawinen hat zugenommen, vor allem in extremen Steilgel\u00e4nden. Auf grasigen H\u00e4ngen sind Gleitschneelawinen m\u00f6glich. Dies gilt nur f\u00fcr die h\u00f6chsten Gipfel, wo noch etwas Gebundener Schnee vorhanden ist.",
+        "highlights": "Kleinere Lawinenkegel aus Nassschnee aufgrund von Tauwetter m\u00f6glich"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "E",
+            "SW",
+            "NW",
+            "S",
+            "NE",
+            "N",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "1300"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "E",
+            "SW",
+            "NW",
+            "S",
+            "NE",
+            "N",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "1300"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "b4b21972-1977-434f-91cb-0ce99d777faf",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-24"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1300"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1300"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-23T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-9",
+          "name": "S\u00fcdliche Julische Voralpen"
+        },
+        {
+          "regionID": "SI-11",
+          "name": "\u00d6stliche Julische Voralpen"
+        },
+        {
+          "regionID": "SI-16",
+          "name": "Javorniker Berge und Schneeberg-Plateau"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Da sich das Wetter erw\u00e4rmt, ist ein Gro\u00dfteil des Schnees vom letzten Schneefall wegger\u00e4umt. Die Schneegrenze liegt auf etwa 1200 m. In h\u00f6heren Lagen ist der Schnee des letzten Schneefalls viel schwerer geworden und wird schneller umgewandelt."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "In den n\u00e4chsten Tagen sind typische Fr\u00fchlingsbedingungen zu erwarten.\nDie Schneedecke wird \u00fcber Nacht gefrieren, aber tags\u00fcber, bei Sonnenschein und hohen Temperaturen, wird sich die Strahlung ver\u00e4ndern und der Schnee schneller schmelzen.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-24T16:00:00+00:00",
+            "endTime": "2026-02-25T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-23T16:00:00+00:00",
+        "endTime": "2026-02-24T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Dienstag ist es bew\u00f6lkt und in den Hochlagen gelegentlich neblig. Gelegentlich Tau oder leichter Regen. Der Wind weht haupts\u00e4chlich aus n\u00f6rdlichen Richtungen. Die Temperaturen auf 1000 m und 1500 m liegen um 3 \u00b0C."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Schneedecke des letzten Schneefalls ist mit der Erw\u00e4rmung destabilisiert worden. Die Gefahr von Nassschneelawinen hat zugenommen, vor allem in extremen Steilgel\u00e4nden. Auf grasigen H\u00e4ngen sind Gleitschneelawinen m\u00f6glich.",
+        "highlights": "Lawinenkegel aus Nassschnee aufgrund von Tauwetter m\u00f6glich"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "N",
+            "E",
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "cd56ee38-5201-4dc1-a484-cfa87776df1c",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-24"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-23T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-5",
+          "name": "Oststeirisches H\u00fcgelland"
+        },
+        {
+          "regionID": "SI-12",
+          "name": "Save-H\u00fcgelland und Unterkrain"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Mit der Erw\u00e4rmung des Wetters schmilzt die Altschneedecke des letzten Schneefalls rasch."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "In den n\u00e4chsten Tagen sind typische Fr\u00fchlingsbedingungen zu erwarten.\nDie Schneedecke wird \u00fcber Nacht gefrieren, aber tags\u00fcber, bei Sonnenschein und hohen Temperaturen, wird sich die Strahlung ver\u00e4ndern und der Schnee schneller schmelzen.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-24T16:00:00+00:00",
+            "endTime": "2026-02-25T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-23T16:00:00+00:00",
+        "endTime": "2026-02-24T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Dienstag ist es bew\u00f6lkt und auf den h\u00f6chsten Gipfeln gelegentlich neblig. Gelegentlich Tau oder leichter Regen. Der Wind weht haupts\u00e4chlich aus n\u00f6rdlichen Richtungen. Die Temperaturen liegen um 6 \u00b0C auf 1000 m und 3 \u00b0C auf 1500 m."
+      }
+    }
+  ]
+}

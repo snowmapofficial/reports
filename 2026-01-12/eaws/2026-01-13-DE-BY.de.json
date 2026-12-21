@@ -1,0 +1,148 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb von 1600 m erheblich, darunter ist sie m\u00e4\u00dfig. Das Hauptproblem in den h\u00f6heren Lagen ist der Triebschnee. Schneebrettlawinen k\u00f6nnen in eingewehten Bereichen, besonders an Steilh\u00e4ngen der Expositionen Nordwest \u00fcber Ost bis S\u00fcd und in Rinnen und Mulden mit geringer Zusatzbelastung ausgel\u00f6st werden. Die Anzahl der Gefahrenstellen nimmt mit der H\u00f6he zu und Lawinen k\u00f6nnen in den Hochlagen der schneereicheren Gebiete stellenweise gro\u00df werden. \n\nZudem k\u00f6nnen sich feuchte und nasse Lawinen mittlerer Gr\u00f6\u00dfe von selbst l\u00f6sen. Betroffen sind sehr steile H\u00e4nge aller Expositionen unterhalb von 2000 m und in den Hochlagen vor allem die Sonnenh\u00e4nge. Exponierte Wander- und Verkehrswege k\u00f6nnen betroffen sein.",
+        "highlights": "Selbstausl\u00f6sungen von Nassschneelawinen. Triebschneeproblem in der H\u00f6he bleibt bestehen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "E",
+            "S",
+            "NE",
+            "N",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "SW",
+            "W",
+            "S",
+            "NE",
+            "N",
+            "SE"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "8fad0eda-ee23-49a0-9721-700a97874281",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-01-13"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-01-12T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Besonders in den Hochlagen liegen m\u00e4chtige Triebschneepakete verbreitet auf weichen Schichten oder Oberfl\u00e4chenreif und sind mit schwachen Zwischenschichten durchsetzt. Regen in der Nacht zum Dienstag durchfeuchtet den Schnee der tiefen und mittleren Lagen. Die warmen Temperaturen und Sonneneinstrahlung f\u00fchren auch in den Hochlagen zu einer Anfeuchtung der Schneedecke, der Schnee verliert dadurch an Bindung. Zudem k\u00f6nnen Schwachschichten bei Feuchtigkeitseintrag kollabieren. In den Hochlagen besteht die Schneedeckenbasis oft aus kantigen Kristallen."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Langsamer R\u00fcckgang der Lawinengefahr.",
+          "validTime": {
+            "startTime": "2026-01-13T16:00:00+00:00",
+            "endTime": "2026-01-14T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-01-12T16:00:00+00:00",
+        "endTime": "2026-01-13T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Erhebliche Lawinengefahr mit Trieb- und Nassschneeproblem"
+    }
+  }
+}

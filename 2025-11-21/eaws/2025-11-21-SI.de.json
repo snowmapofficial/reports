@@ -1,0 +1,347 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "An den steilsten H\u00e4ngen kann ein kleiner Neuschneestrom ausgel\u00f6st werden. Eine kleine Lawine aus trockenem, gepacktem Schnee kann ausgel\u00f6st werden, wenn Schneeverwehungen an steilen H\u00e4ngen aufgeladen werden. Schon kleine Lawinen k\u00f6nnen zum Verlust des Gleichgewichts und zum Sturz in einen Abgrund f\u00fchren.\n\nVor allem an schattigen H\u00e4ngen oberhalb von 2400 m kann durch eine starke Belastung eine kleine oder mittlere Lawine ausgel\u00f6st werden.",
+        "highlights": "Auf den h\u00f6chsten Gipfeln (\u00fcber 2400 m) liegt mehr Schnee!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "NW",
+            "N",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "2400"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "NE",
+            "SE",
+            "SW",
+            "NW",
+            "N",
+            "E",
+            "W",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "NW",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "b7520e97-a899-4cbb-a4ee-c500946cff43",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-11-21"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2400"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2400"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-11-21T11:46:19+00:00",
+      "regions": [
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "W\u00e4hrend der letzten Verschlechterung zu Beginn der Woche fiel oberhalb von etwa 2400 m viel Neuschnee, fast 1 m. Der Schnee fiel auf gefrorenem Boden an den H\u00e4ngen und auf trockenem Neuschnee in der Achse. Bis Freitagabend werden bei leichtem bis m\u00e4\u00dfigem Nordostwind 20-30 cm trockener Neuschnee gefallen sein. Kleinere Schneeverwehungen bilden sich in unmittelbarer N\u00e4he der Kammlagen."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "In der Nacht und tags\u00fcber am Samstag wird ein st\u00e4rkerer Nordostwind Schnee verfrachten und gro\u00dfe Schneeverwehungen auft\u00fcrmen. Die Lawinenwahrscheinlichkeit wird daher am Samstag h\u00f6her sein als am Freitag.",
+          "tendencyType": "increasing",
+          "validTime": {
+            "startTime": "2025-11-21T16:00:00+00:00",
+            "endTime": "2025-11-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2025-11-20T16:00:00+00:00",
+        "endTime": "2025-11-21T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Wettervorhersage f\u00fcr die Bergwelt finden Sie unter:\nhttps://meteo.arso.gov.si/uploads/probase/www/sproduct/mountain/"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "An den steilsten H\u00e4ngen kann ein kleiner Neuschneestrom ausgel\u00f6st werden. Eine kleine Lawine aus trockenem, gepacktem Schnee kann ausgel\u00f6st werden, wenn Schneeverwehungen an steilen H\u00e4ngen aufgeladen werden. Schon kleine Lawinen k\u00f6nnen zum Verlust des Gleichgewichts und zum Sturz in einen Abgrund f\u00fchren.",
+        "highlights": "Schnee ist rar, stellenweise kann es zu Kriechg\u00e4ngen kommen"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "W",
+            "S",
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "1000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "6909a6b6-9f9c-47b9-b25d-0492f06f07f1",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-11-21"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-11-21T11:46:19+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-15",
+          "name": "S\u00fcdliche K\u00fcstenregion"
+        },
+        {
+          "regionID": "SI-13",
+          "name": "Ternowaner Wald und Idrija H\u00fcgelland"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        },
+        {
+          "regionID": "SI-16",
+          "name": "Javorniker Berge und Schneeberg-Plateau"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In den Bergen ist der Schnee rar. Bis Freitagabend werden bei leichtem bis m\u00e4\u00dfigem Nordostwind 20-30 cm trockener Neuschnee gefallen sein. Kleinere Schneeverwehungen bilden sich in Kammn\u00e4he."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "In der Nacht und tags\u00fcber am Samstag wird ein st\u00e4rkerer Nordostwind Schnee verfrachten und gro\u00dfe Schneeverwehungen auft\u00fcrmen. Die Lawinenwahrscheinlichkeit wird daher am Samstag h\u00f6her sein als am Freitag.",
+          "tendencyType": "increasing",
+          "validTime": {
+            "startTime": "2025-11-21T16:00:00+00:00",
+            "endTime": "2025-11-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2025-11-20T16:00:00+00:00",
+        "endTime": "2025-11-21T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Wettervorhersage f\u00fcr die Bergwelt finden Sie unter:\nhttps://meteo.arso.gov.si/uploads/probase/www/sproduct/mountain/"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "An den steilsten H\u00e4ngen kann ein kleiner Neuschneestrom ausgel\u00f6st werden. Eine kleine Lawine aus trockenem, gepacktem Schnee kann ausgel\u00f6st werden, wenn Schneeverwehungen an steilen H\u00e4ngen aufgeladen werden. Schon kleine Lawinen k\u00f6nnen zum Verlust des Gleichgewichts und zum Sturz in einen Abgrund f\u00fchren.",
+        "highlights": "Schnee ist rar, stellenweise kann es zu Kriechg\u00e4ngen kommen"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "S",
+            "NE",
+            "W",
+            "NW",
+            "SE",
+            "SW",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "1000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "81cebfc7-cbe0-42e1-a0e6-90c5eb06ff11",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-11-21"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-11-21T11:46:19+00:00",
+      "regions": [
+        {
+          "regionID": "SI-9",
+          "name": "S\u00fcdliche Julische Voralpen"
+        },
+        {
+          "regionID": "SI-11",
+          "name": "\u00d6stliche Julische Voralpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In den Bergen ist der Schnee rar. Bis Freitagabend fallen bei leichtem bis m\u00e4\u00dfigem Nordostwind bis zu 20 cm trockener Neuschnee. In Kammn\u00e4he bilden sich kleinere Schneeverwehungen."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr wird \u00e4hnlich hoch bleiben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2025-11-21T16:00:00+00:00",
+            "endTime": "2025-11-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2025-11-20T16:00:00+00:00",
+        "endTime": "2025-11-21T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Wettervorhersage f\u00fcr die Bergwelt finden Sie unter:\nhttps://meteo.arso.gov.si/uploads/probase/www/sproduct/mountain/"
+      }
+    }
+  ]
+}

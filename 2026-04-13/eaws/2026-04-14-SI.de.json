@@ -1,0 +1,149 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Altschneedecke ist meist gut vernetzt und im Allgemeinen stabil.\nBei Niederschl\u00e4gen unterhalb von 2200 m nimmt die Festigkeitszunahme der oberen Schichten der Schneedecke ab. Dort, wo Niederschlagswasser in die angeschnittenen Schichten gelangt, k\u00f6nnen spontane Lawinenkegel aus nassem Gebundenen Schnee ausgel\u00f6st werden.\nOberhalb von 2200 m sind Triebschneeansammlungen m\u00f6glich, die bei geringer Belastung kleine Lawinen aus Gebundenem Schnee ausl\u00f6sen k\u00f6nnen.",
+        "highlights": "Regentauwetter unterhalb 2200 m, kleine destabilisierte Triebschneeansammlungen oberhalb 2200 m."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "SE",
+            "S",
+            "N",
+            "E",
+            "W",
+            "NE",
+            "SW"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "N",
+            "W",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "8cf49e02-e37a-4a1e-982c-5ff16f64d375",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-14"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP10"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-13T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In einer Altschneedecke sind die Schneeschichten meist gut miteinander verbunden. Mehr oder weniger tief unter der Oberfl\u00e4che befinden sich mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee und diskontinuierlichen Schneeumwandlungen, die an achsnahen H\u00e4ngen h\u00e4ufiger vorkommen.\nIn einer bew\u00f6lkten Nacht wird die Oberfl\u00e4che der Schneedecke nicht gefrieren.\nAm Dienstag weicht der Regen die oberen Schichten der Schneedecke unterhalb einer H\u00f6he von etwa 2200 m auf. Dort, wo der Regen die aufgelockerten Schichten erreicht, k\u00f6nnen etwas tiefere und gr\u00f6\u00dfere Lawinenkegel aus nassem Gebundenen Schnee ausgel\u00f6st werden. Oberhalb von 2200 m f\u00e4llt bei m\u00e4\u00dfigem Ost-West-Wind Schnee, wobei sich im Lee kleine Triebschneeansammlungen bilden, die nur langsam mit dem Altbestand zusammenwachsen."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Mittwoch ist es bew\u00f6lkt und trocken. Wind und Lufttemperatur sind \u00e4hnlich wie am Dienstag. Am Donnerstag kann es mehr Sonnenschein geben. Die Gefahr von Lawinen wird am Mittwoch leicht abnehmen.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2026-04-14T15:00:00+00:00",
+            "endTime": "2026-04-15T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-13T15:00:00+00:00",
+        "endTime": "2026-04-14T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Dienstag ist es bew\u00f6lkt mit einigen Schauern, im Westen etwas mehr. Schnee f\u00e4llt oberhalb von 2200 m, mit trockenem Schnee oberhalb von etwa 2500 m. Die Schneefallgrenze liegt bei 10-20 cm, in Teilen des Westens auch 10 cm mehr. M\u00e4\u00dfige Winde aus Ost-Ost. Die Tagesh\u00f6chsttemperaturen liegen bei etwa 5 \u00b0C auf 1500 m und 0 \u00b0C auf 2500 m."
+      }
+    }
+  ]
+}

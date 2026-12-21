@@ -1,0 +1,308 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 1800 m erheblich, unterhalb davon ist sie m\u00e4\u00dfig. Das Hauptproblem ist der Neuschnee der letzten Tage. Aus dem sonnenbeschienenen, felsdurchsetzten Steilgel\u00e4nde l\u00f6sen sich Lockerschneelawinen von selbst. Zudem k\u00f6nnen Schneebrettlawinen mit geringer Zusatzbelastung ausgel\u00f6st werden. Dies ist vor allem im schattigen, kammnahen Steilgel\u00e4nde, hinter Hangkanten sowie in Rinnen und Mulden m\u00f6glich. Lawinen k\u00f6nnen gro\u00df werden, insbesondere, wenn sie auf tieferliegende Schwachschichten im Altschneepaket durchschlagen. \n\nAn sehr steilen, sonnigen Wiesenh\u00e4ngen k\u00f6nnen sich einzelne mittelgro\u00dfe Gleitschneelawinen von selbst l\u00f6sen.",
+        "highlights": "Lawinen k\u00f6nnen gro\u00df werden."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "NE",
+            "N",
+            "SW",
+            "SE",
+            "W",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "NE",
+            "N",
+            "SW",
+            "SE",
+            "W",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "N",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "SE"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "8a50730e-2fc3-42c9-91c9-0ea93bec8889",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der Neuschnee, der in den letzten Tagen gefallen ist (bis zu einem Meter in den Hochlagen), hat sich bereits etwas gesetzt und \u00fcberdeckt teils gro\u00dfe Triebschneeansammlungen. Innerhalb des Neuschneepakets sind schwache Zwischenschichten sowie Graupel eingelagert. An windexponierten Stellen ist der Neuschnee gebunden und st\u00f6ranf\u00e4llig. An schattigen H\u00e4ngen der Hochlagen sind in der darunterliegenden Altschneedecke Schichten aus kantigen Kristallen erhalten geblieben. Diese sind nur noch schwer zu st\u00f6ren. Mit Sonne wird der Schnee oberfl\u00e4chlich feucht und beginnt zu kugeln. Dort, wo der Schnee auf den aperen Boden gefallen ist, ist die Schneedeckenbasis feucht bis nass. Gleitbewegungen auf glattem Untergrund sind zu erwarten."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Das Wetter ist wechselhaft, die Lawinenlage bleibt kritisch.",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 1500 m m\u00e4\u00dfig, unterhalb davon gering. Das Hauptproblem ist der Neuschnee der letzten Tage. Aus dem sonnenbeschienenen, felsdurchsetzten Steilgel\u00e4nde l\u00f6sen sich feuchte Lockerschneelawinen von selbst. Zudem k\u00f6nnen Schneebrettlawinen mit geringer Zusatzbelastung ausgel\u00f6st werden. Dies ist vor allem im schattigen, kammnahen Steilgel\u00e4nde, hinter Hangkanten sowie in Rinnen und Mulden m\u00f6glich. Lawinen k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen.\n\nAn sehr steilen sonnigen Wiesenh\u00e4ngen k\u00f6nnen sich einzelne Gleitschneelawinen von selbst l\u00f6sen. Sie bleiben meist klein.",
+        "highlights": "Kleinr\u00e4umig sind schwache Schichten im Neuschneepaket."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "E",
+            "S",
+            "NE",
+            "N",
+            "SW",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "E",
+            "S",
+            "NE",
+            "N",
+            "SW",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "29fb59e7-fc84-4ff0-8b12-98a20ce0d44c",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die ca. 50 cm Neuschnee, die in den letzten Tagen gefallen sind, haben sich bereits deutlich gesetzt und \u00fcberdecken im kammnahen Steilgel\u00e4nde Triebschneeansammlungen. Innerhalb des Neuschneepakets sind schwache Zwischenschichten sowie Graupel eingelagert. An windexponierten Stellen ist der Neuschnee gebunden und st\u00f6ranf\u00e4llig. Mit Sonne wird der Schnee oberfl\u00e4chlich feucht und beginnt zu kugeln. An H\u00e4ngen, wo der Schnee auf den aperen Boden gefallen ist, ist die Schneedeckenbasis feucht. Gleitbewegungen sind m\u00f6glich."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Zu Wochenbeginn kann die Lawinengefahr wieder ansteigen.",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Neuschnee vorsichtig beurteilen. Windzeichen deuten auf Gefahrenstellen hin."
+    }
+  }
+}

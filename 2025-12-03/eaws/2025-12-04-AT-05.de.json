@@ -1,0 +1,355 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb von 2100 m m\u00e4\u00dfig, darunter gering. Hauptproblem ist frischer Triebschnee. In den Sektoren von West \u00fcber Nord bis Ost und in Rinnen k\u00f6nnen Schneebrettlawinen an einigen Stellen schon durch geringe Zusatzbelastung ausgel\u00f6st werden. Sie k\u00f6nnen vereinzelt auf tiefere Schwachschichten durchbrechen und bei ausreichender Schneem\u00e4chtigkeit mittelgro\u00df werden. Gefahrenstellen befinden sich vorwiegend kammnah, direkt am Hauptkamm auch hinter kammfernen Gel\u00e4ndekanten. Unterhalb von 2800 m k\u00f6nnen sich spontan mehrheitlich kleine Gleitschneelawinen l\u00f6sen.",
+        "highlights": "Triebschneeproblem durch S\u00fcdf\u00f6hn"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "N",
+            "E",
+            "NW",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "2100"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "E",
+            "SW",
+            "S",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "2800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "939695dd-c7e0-4ce2-8917-98a7d69829d4",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-04"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2100"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2100"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-03T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-11",
+          "name": "Venedigergruppe Nord"
+        },
+        {
+          "regionID": "AT-05-10",
+          "name": "Glocknergruppe Nord"
+        },
+        {
+          "regionID": "AT-05-07",
+          "name": "Venedigergruppe Mitte"
+        },
+        {
+          "regionID": "AT-05-06",
+          "name": "Glocknergruppe Mitte"
+        },
+        {
+          "regionID": "AT-05-05",
+          "name": "Goldberggruppe Mitte"
+        },
+        {
+          "regionID": "AT-05-03",
+          "name": "Weisseck, Muhrtal"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Teils lebhafter S\u00fcdwind hat in den Hochlagen die Schneeoberfl\u00e4che bearbeitet und kleinr\u00e4umig Triebschnee gebildet. Abseits des Windeinflusses ist die Schneeoberfl\u00e4che schattseitig oft locker. \u00dcberwehter, lockerer Schnee und kantige Kristalle im Altschnee sind m\u00f6gliche Bruchfl\u00e4chen. Sonnseitig hat sich die Schneedecke bis weit hinauf gesetzt, am Morgen kann sie verharscht sein. Im sehr steilen Grasmattengel\u00e4nde gleitet sie zum Teil am Boden."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Der unergiebige Schneefall in der Nacht zum Freitag \u00e4ndert die Situation nicht wesentlich.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2025-12-04T16:00:00+00:00",
+            "endTime": "2025-12-05T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-03T16:00:00+00:00",
+        "endTime": "2025-12-04T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Donnerstag ziehen ausgedehnte und teils recht dichte Wolkenfelder durch. Die Sicht ist ausreichend, das Licht kann aber sehr diffus sein. Nur zwischendurch gehen sich ein paar sonnige Phasen aus. In den F\u00f6hnschneisen der Tauern weht lebhafter S\u00fcdwind, sonst herrschen meist windschwache Verh\u00e4ltnisse. In 2000 m zwischen -2 und +1 Grad, in 3000 m um -5 Grad."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering, Hauptgefahr ist der Triebschnee.\nIn steilen West- \u00fcber Nord- bis Ostexpositionen der Hochlagen k\u00f6nnen an sehr wenigen Stellen kleine Schneebrettlawinen ausgel\u00f6st werden.",
+        "highlights": "Wenig Schnee, kleines Triebschneeproblem"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "E",
+            "NW",
+            "NE",
+            "N",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "3eb2f9cb-41eb-462a-839d-03fe66ac13f4",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-04"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-03T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-01",
+          "name": "Nockberge"
+        },
+        {
+          "regionID": "AT-05-02",
+          "name": "Niedere Tauern S\u00fcd"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneeoberfl\u00e4che ist in exponierten Bereichen windbehandelt. Im oberen Teil der Schneedecke kann \u00fcberwehter Neuschnee eine Schwachschicht darstellen. Insgesamt liegt noch wenig Schnee."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Wenig \u00c4nderung.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2025-12-04T16:00:00+00:00",
+            "endTime": "2025-12-05T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-03T16:00:00+00:00",
+        "endTime": "2025-12-04T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Donnerstag ziehen ausgedehnte und teils recht dichte Wolkenfelder durch. Die Sicht ist meist ausreichend, das Licht kann aber sehr diffus sein. Nur zwischendurch gehen sich ein paar sonnige Phasen aus. Der Wind weht meist nur schwach. In 2000 m hat es zwischen -3 und 0 Grad."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Hauptproblem ist der Gleitschnee an H\u00e4ngen der Expositionen Ost \u00fcber S\u00fcd bis West. Bis in Gipfellagen k\u00f6nnen sich kleine Gleitschneelawinen spontan l\u00f6sen. Lokale Gefahrenstellen f\u00fcr mehrheitlich kleine Schneebrettlawinen (Triebschneeproblem) gibt es insbesondere im Tauernbereich und in den Hochlagen der Nordalpen.",
+        "highlights": "Gel\u00e4nde unter Gleitschneerissen und kleinr\u00e4umige Triebschneebereiche meiden"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "S",
+            "SE",
+            "W"
+          ],
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "3956b5b6-4882-4964-baad-6ce3c6fe6a79",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-04"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-03T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-09",
+          "name": "Goldberggruppe Nord"
+        },
+        {
+          "regionID": "AT-05-08",
+          "name": "Niedere Tauern Nord"
+        },
+        {
+          "regionID": "AT-05-19",
+          "name": "Osterhorngruppe, Gamsfeldgruppe"
+        },
+        {
+          "regionID": "AT-05-18",
+          "name": "Loferer und Leoganger Steinberge"
+        },
+        {
+          "regionID": "AT-05-17",
+          "name": "Steinernes Meer, Hochk\u00f6nig, Hagengebirge, G\u00f6llstock"
+        },
+        {
+          "regionID": "AT-05-16",
+          "name": "Tennengebirge, Gosaukamm"
+        },
+        {
+          "regionID": "AT-05-15",
+          "name": "Kitzb\u00fcheler Alpen Oberpinzgau"
+        },
+        {
+          "regionID": "AT-05-04",
+          "name": "Niedere Tauern Alpenhauptkamm"
+        },
+        {
+          "regionID": "AT-05-14",
+          "name": "Kitzb\u00fcheler Alpen Glemmtal"
+        },
+        {
+          "regionID": "AT-05-13",
+          "name": "Dientner Grasberge"
+        },
+        {
+          "regionID": "AT-05-12",
+          "name": "Pongauer Grasberge"
+        },
+        {
+          "regionID": "AT-05-21",
+          "name": "Chiemgauer Alpen S\u00fcd"
+        },
+        {
+          "regionID": "AT-05-20",
+          "name": "Untersbergstock"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneeoberfl\u00e4che ist schattseitig oft locker, kantig aufgebaut. In den Hochlagen der Tauern und Nordalpen gibt es schattseitig zudem kleinr\u00e4umige Einwehungen, die auf der lockeren Unterlage gest\u00f6rt werden k\u00f6nnen. Sonnseitig hat sich die Schneedecke bis weit hinauf gesetzt, am Morgen kann sie verharscht sein. Auf steilen Grasmatten wird Schneegleiten beobachtet."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Wenig \u00c4nderung. Der unergiebige Schneefall in der Nacht zum Freitag \u00e4ndert die Situation nicht wesentlich.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2025-12-04T16:00:00+00:00",
+            "endTime": "2025-12-05T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-03T16:00:00+00:00",
+        "endTime": "2025-12-04T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Donnerstag ziehen ausgedehnte und teils recht dichte Wolkenfelder durch. Die Sicht ist ausreichend, das Licht kann aber sehr diffus sein. Nur zwischendurch gehen sich ein paar sonnige Phasen aus. In den F\u00f6hnschneisen der Tauern weht lebhafter S\u00fcdwind, sonst herrschen meist windschwache Verh\u00e4ltnisse. In 2000 m zwischen -2 und +1 Grad, in 3000 m um -5 Grad."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Frischen Triebschnee beachten und Vorsicht in Gleitschneebereichen"
+    }
+  }
+}

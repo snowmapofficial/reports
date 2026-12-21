@@ -1,0 +1,217 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 1700 m m\u00e4\u00dfig, unterhalb davon gering. Altschnee ist das Hauptproblem. Insbesondere mit gro\u00dfer Zusatzbelastung k\u00f6nnen an schattseitigen Steilh\u00e4ngen mittlere Schneebrettlawinen ausgel\u00f6st werden. Vorsicht vor allem in den Hochlagen an \u00dcbergangsbereichen von wenig zu viel Schnee, zum Beispiel bei der Einfahrt in Rinnen und Mulden.\n\nIn mittleren Lagen sind an H\u00e4ngen mit glattem Untergrund einzelne kleine bis mittlere Gleitschneelawinen m\u00f6glich. Sie k\u00f6nnen in allen Expositionen und zu jeder Tages- und Nachtzeit abgehen. Bereiche unter Gleitschneerissen sollten gemieden werden. Aus dem felsdurchsetzten Steilgel\u00e4nde k\u00f6nnen sich mit der Sonneneinstrahlung zudem kleinere Lockerschneelawinen von selbst l\u00f6sen.",
+        "highlights": "Gefahrenstellen vor allem an \u00dcberg\u00e4ngen von wenig zu viel Schnee."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SW",
+            "NW",
+            "W",
+            "S",
+            "N",
+            "E",
+            "NE",
+            "SE"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "13d0d920-88e1-4769-8793-e9fc829e5c37",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-04"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-03T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "An Schattenh\u00e4ngen h\u00f6herer Lagen sind tief in der Schneedecke schwache Schichten aus kantigen Kristallen zu finden. Diese werden meist durch kompakte oder verharschte Schneeschichten \u00fcberdeckt. Fr\u00fch morgens ist die Schneedecke in mittleren Lagen teils tragf\u00e4hig verharscht und weicht in der Sonne tags\u00fcber auf. Zum Boden hin ist die Schneedecke in den mittleren Lagen nass und kann dadurch abgleiten."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Das Altschneeproblem h\u00e4lt sich weiterhin.",
+          "validTime": {
+            "startTime": "2026-03-04T16:00:00+00:00",
+            "endTime": "2026-03-05T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-03T16:00:00+00:00",
+        "endTime": "2026-03-04T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Nassschnee ist das Hauptproblem. Aus dem felsdurchsetzten Steilgel\u00e4nde k\u00f6nnen sich mit der Sonneneinstrahlung vereinzelt kleine Lockerschneelawinen von selbst l\u00f6sen. An sehr steilen H\u00e4ngen aller Expositionen mit glattem Untergrund sind einzelne kleine bis mittlere Gleitschneelawinen m\u00f6glich. Bereiche unter Gleitschneerissen sollten gemieden werden.\n\nAn schattigen Steilh\u00e4ngen oberhalb von ca. 1700 m k\u00f6nnen zudem mittelgro\u00dfe Schneebrettlawinen mit gro\u00dfer Zusatzbelastung ausgel\u00f6st werden. Die vereinzelten Gefahrenstellen befinden sich vor allem an \u00dcberg\u00e4ngen von wenig zu viel Schnee, zum Beispiel bei der Einfahrt in Rinnen und Mulden.",
+        "highlights": "Leichter Tagesgang der Nassschneegefahr. Auf zunehmende Einsinktiefen achten."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SW",
+            "NW",
+            "N",
+            "E",
+            "NE",
+            "W",
+            "S",
+            "SE"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "2c474b80-8915-4a07-a292-2a3b060154f2",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-04"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-03T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneedecke ist bis weit hinauf durchfeuchtet und zum Boden hin nass. \u00dcber Nacht bildet sich ein teils tragf\u00e4higer Harschdeckel, der in der Sonne schnell wieder aufweicht. Vereinzelt sind in Schattenh\u00e4ngen h\u00f6herer Lagen tief in der Schneedecke schwache Schichten aus kantigen Kristallen zu finden. Diese werden meist durch kompakte oder verharschte Schneeschichten \u00fcberdeckt. S\u00fcds\u00fcdseitig apert der Boden zunehmend aus."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr \u00e4ndert sich kaum.",
+          "validTime": {
+            "startTime": "2026-03-04T16:00:00+00:00",
+            "endTime": "2026-03-05T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-03T16:00:00+00:00",
+        "endTime": "2026-03-04T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "M\u00e4\u00dfige Lawinengefahr durch das anhaltende Altschneeproblem."
+    }
+  }
+}

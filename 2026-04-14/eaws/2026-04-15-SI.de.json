@@ -1,0 +1,150 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Altschneedecke ist meist gut vernetzt und im Allgemeinen stabil.\nNiederschl\u00e4ge unter 2200 verringern die Festigkeitszunahme der oberen Schichten der Schneedecke. Wo Regenwasser in die ausged\u00fcnnten Schichten gelangt, k\u00f6nnen spontane Lawinenkegel aus nassem Gebundenen Schnee ausgel\u00f6st werden.\n\nGleitschneelawinen k\u00f6nnen ausgel\u00f6st werden.",
+        "highlights": "Tauwetter unterhalb von 2200 m, M\u00f6glichkeit der Ausl\u00f6sung von Gleitschneelawinen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "N",
+            "W",
+            "SW",
+            "SE",
+            "S",
+            "E",
+            "NE"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "NW",
+            "N",
+            "W",
+            "SW",
+            "SE",
+            "S",
+            "E",
+            "NE"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "be8803e7-0251-4c49-ac51-384468e639f6",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-15"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP10"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-14T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In einer Altschneedecke sind die Schneeschichten meist gut miteinander verbunden. Mehr oder weniger tief unter der Oberfl\u00e4che befinden sich mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee und diskontinuierlichen Schneeumwandlungen, die an achsnahen H\u00e4ngen h\u00e4ufiger vorkommen.\nIn einer bew\u00f6lkten Nacht wird die Oberfl\u00e4che der Schneedecke nicht gefrieren.\nAm Dienstagabend kommt es zu leichten Niederschl\u00e4gen, wobei der Regen die oberen Schichten der Schneedecke unterhalb von etwa 2200 m H\u00f6he aufweicht. Dort, wo der Regen die ausged\u00fcnnten Schichten erreicht, k\u00f6nnen etwas tiefere und gr\u00f6\u00dfere Lawinenkegel aus nassem Gebundenen Schnee ausgel\u00f6st werden. Oberhalb von 2200 m werden einige Zentimeter Neuschnee fallen."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Donnerstag ist es meist sonnig, mit einer M\u00f6glichkeit f\u00fcr Schauer am Nachmittag. Insbesondere am Freitag wird es sonniger und trockener. Es wird warm bleiben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-15T15:00:00+00:00",
+            "endTime": "2026-04-16T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-14T15:00:00+00:00",
+        "endTime": "2026-04-15T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Mittwoch ist es bew\u00f6lkt, mit einer Chance auf etwas Sonnenschein. Es kommt zu kurzen, leichten Schauern. Schnee f\u00e4llt oberhalb von 2300 m, trockener Schnee oberhalb von etwa 2500 m. Der Niederschlag wird leicht sein. Es weht ein leichter Wind aus E. Die Tagesh\u00f6chsttemperaturen liegen bei etwa 7 \u00b0C auf 1500 m und 1 \u00b0C auf 2500 m."
+      }
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist in h\u00f6heren Lagen von fr\u00fch an m\u00e4\u00dfig. Frische Triebschneelinsen k\u00f6nnen im Kamm- und Gipfelbereich an einigen Stellen als kleine Schneebrettlawinen ausgel\u00f6st werden. In extrem steilen, schattigen Bereichen k\u00f6nnen Lawinen auch im Altschnee durchrei\u00dfen und mittlere Gr\u00f6\u00dfe erreichen. Unterhalb von 2000 m steigt die Lawinengefahr mit dem Temperaturanstieg im Tagesverlauf auf m\u00e4\u00dfig an. Durch den Regen oder feuchten Schneefall vom Vortag k\u00f6nnen noch nicht entladene H\u00e4nge teils spontan abgehen und mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "Frischer Triebschnee oberhalb von 2000 m, Nassschneeproblem in mittleren H\u00f6henlagen!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "S",
+            "SW",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "SE",
+            "S",
+            "N",
+            "E",
+            "W",
+            "NE",
+            "SW"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "S",
+            "E",
+            "NE",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "22071ae7-c276-4894-8b22-a3587384a822",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-11"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-10T15:26:20+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-11",
+          "name": "M\u00fcrzsteger Alpen"
+        },
+        {
+          "regionID": "AT-06-10",
+          "name": "Hochschwabgebiet"
+        },
+        {
+          "regionID": "AT-06-09",
+          "name": "Eisenerzer Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die n\u00e4chtliche Ausstrahlung ist eingeschr\u00e4nkt. Durch den letzten Niederschlag bei einer hohen Schneefallgrenze wurde in die Schneedecke bis in mittlere H\u00f6henlagen zus\u00e4tzliche Feuchtigkeit eingetragen. Der Temperaturanstieg f\u00fchrt im Tagesverlauf zu einer zus\u00e4tzlichen Anfeuchtung der Schneedecke. Der Triebschnee ist im Kamm- und Gipfelbereich noch teils schlecht mit der Altschneedecke verbunden. Mit der Erw\u00e4rmung kommt es im Tagesverlauf zu einer Setzung der Schneedecke. In sehr schattigen Bereichen \u00fcber 2000 m hat die Schneedecke noch K\u00e4ltereserven und teilweise noch st\u00f6ranf\u00e4llige Schwachschichten im Altschnee."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Das Triebschneeproblem nimmt ab, das Nassschneeproblem bleibt am Sonntag bestehen.\nAm Sonntag ist der Himmel meist nur gering bew\u00f6lkt und es bleibt sehr mild. Ab Montag wechseln einander dichte Wolken und Sonnenschein h\u00e4ufig ab, in den meisten Regionen bleibt es trocken.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-11T15:00:00+00:00",
+            "endTime": "2026-04-12T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-04-10T15:00:00+00:00",
+        "endTime": "2026-04-11T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Tr\u00fcb geht es durch die Nacht auf den Samstag. Meist ist es stark oder dicht bew\u00f6lkt, und von den Niederen Tauern bis zum Semmering schneit es oberhalb von 1500 Metern zeitweise noch leicht. Morgen l\u00f6sen sich die Wolken entlang der Alpennordseite weitgehend auf, sonst bleiben tief liegende Restwolken \u00fcber, die die meisten Gipfel des Randgebirges in Nebel h\u00fcllen und die Sicht stark einschr\u00e4nken. Da oder dort kann es auch noch leicht regnen. Die Temperatur in 2000 m H\u00f6he liegt zwischen -2 Grad in der Fr\u00fch und +2 Grad am Nachmittag. Die Temperatur in 1500 m H\u00f6he liegt zwischen -1 und 6 Grad. Es weht m\u00e4\u00dfiger Wind aus West mit B\u00f6en zwischen 30 und 50 km/h."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist anfangs gering und steigt im Tagesverlauf auf m\u00e4\u00dfig an. Aus noch nicht entladenem Gel\u00e4nde sind in allen Expositionen spontane oder durch Zusatzbelastung ausgel\u00f6ste feuchte bis nasse mittlere Lockerschnee- bzw. Schneebrettlawinen m\u00f6glich. In extrem steilen, schattigen Bereichen \u00fcber 2200 m k\u00f6nnen vereinzelt noch kleine bis mittelgro\u00dfe Schneebrettlawinen im Altschnee ausgel\u00f6st werden. Kleine frische Triebschneeablagerungen k\u00f6nnen noch in den Kamm- und Gipfellagen auftreten.",
+        "highlights": "Tageszeitlicher Anstieg der Lawinengefahr auf m\u00e4\u00dfig (Stufe 2)!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NE",
+            "N"
+          ],
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "eae9617c-75a4-4ba2-954d-c1dc7d07c29f",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-11"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-10T15:26:20+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-02",
+          "name": "Totes Gebirge S\u00fcd"
+        },
+        {
+          "regionID": "AT-06-01",
+          "name": "Dachsteingebiet"
+        },
+        {
+          "regionID": "AT-06-08-01",
+          "name": "Triebener Tauern"
+        },
+        {
+          "regionID": "AT-06-07",
+          "name": "W\u00f6lzer Tauern S\u00fcd"
+        },
+        {
+          "regionID": "AT-06-06",
+          "name": "Rottenmanner Tauern"
+        },
+        {
+          "regionID": "AT-06-04-01",
+          "name": "Schladminger Tauern Nord"
+        },
+        {
+          "regionID": "AT-06-05",
+          "name": "W\u00f6lzer Tauern Nord"
+        },
+        {
+          "regionID": "AT-06-04-02",
+          "name": "Schladminger Tauern S\u00fcd"
+        },
+        {
+          "regionID": "AT-06-03",
+          "name": "Ennstaler Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die n\u00e4chtliche Ausstrahlung ist eingeschr\u00e4nkt. Durch den letzten Niederschlag bei einer hohen Schneefallgrenze wurde in die Schneedecke bis weit hinauf zus\u00e4tzliche Feuchtigkeit eingetragen. Der Temperaturanstieg f\u00fchrt in allen H\u00f6henlagen zu einer zus\u00e4tzlichen Anfeuchtung der Schneedecke. Der Triebschnee setzt sich mit der Erw\u00e4rmung rasch. In sehr schattigen Bereichen \u00fcber 2200 m hat die Schneedecke noch K\u00e4ltereserven und teilweise noch st\u00f6ranf\u00e4llige Schwachschichten im Altschnee."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Sonntag ist der Himmel meist nur gering bew\u00f6lkt und es bleibt sehr mild. Das Nassschneeproblem bleibt bestehen. Ab Montag wechseln einander dichte Wolken und Sonnenschein h\u00e4ufig ab, in den meisten Regionen bleibt es trocken.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-11T15:00:00+00:00",
+            "endTime": "2026-04-12T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-04-10T15:00:00+00:00",
+        "endTime": "2026-04-11T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Tr\u00fcb geht es durch die Nacht auf den Samstag. Meist ist es stark oder dicht bew\u00f6lkt, und von den Niederen Tauern bis zum Semmering schneit es oberhalb von 1500 Metern zeitweise noch leicht. Morgen l\u00f6sen sich die Wolken entlang der Alpennordseite weitgehend auf, sonst bleiben tief liegende Restwolken \u00fcber, die die meisten Gipfel des Randgebirges in Nebel h\u00fcllen und die Sicht stark einschr\u00e4nken. Die Temperatur in 2000 m H\u00f6he liegt zwischen 0 Grad in der Fr\u00fch und bis zu +6 Grad am Nachmittag. Es weht m\u00e4\u00dfiger Wind aus West mit B\u00f6en zwischen 30 und 50 km/h."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Mit der tageszeitlichen Erw\u00e4rmung kann es vereinzelt zu kleinen Nassschneerutschen kommen, vor allem aus noch nicht vollst\u00e4ndig entladenen Einzugsgebieten. Die Mitrei\u00df- und Absturzgefahr sollte beachtet werden.",
+        "highlights": "Geringe Lawinengefahr, vereinzelt kleine Nassschneerutsche!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "S",
+            "SW",
+            "SE",
+            "W",
+            "N",
+            "E",
+            "NE"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "cfb28409-cfc6-46aa-b2ec-0123ba9d9f4a",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-11"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-10T15:26:20+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-08-02",
+          "name": "Gaaler Alpen"
+        },
+        {
+          "regionID": "AT-06-18",
+          "name": "Murberge, Gurktaler Alpen"
+        },
+        {
+          "regionID": "AT-06-17",
+          "name": "Seetaler Alpen"
+        },
+        {
+          "regionID": "AT-06-16",
+          "name": "Koralpe Ost"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die geringm\u00e4chtige Schneedecke wird im Tagesverlauf in allen Lagen feucht und verliert an Festigkeit. Nur in sehr schattigen Bereichen \u00fcber 2000 m hat die Schneedecke noch kleine K\u00e4ltereserven und vereinzelt Schwachschichten im Altschnee. \nGenerell liegt sehr wenig Schnee und die Ausaperung schreitet voran."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Sonntag ist der Himmel meist nur gering bew\u00f6lkt und es bleibt sehr mild. Das Nassschneeproblem bleibt bestehen. Ab Montag wechseln einander dichte Wolken und Sonnenschein h\u00e4ufig ab, es bleibt aber trocken.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-11T15:00:00+00:00",
+            "endTime": "2026-04-12T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-04-10T15:00:00+00:00",
+        "endTime": "2026-04-11T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Tr\u00fcb geht es durch die Nacht auf den Samstag. Meist ist es stark oder dicht bew\u00f6lkt, und von den Niederen Tauern bis zum Semmering schneit es oberhalb von 1500 Metern zeitweise noch leicht. Morgen l\u00f6sen sich die Wolken entlang der Alpennordseite weitgehend auf, sonst bleiben tief liegende Restwolken \u00fcber, die die meisten Gipfel des Randgebirges in Nebel h\u00fcllen und die Sicht stark einschr\u00e4nken. Da oder dort kann es auch noch leicht regnen. Die Temperatur in 2000 m H\u00f6he liegt zwischen 0 Grad in der Fr\u00fch und +5 Grad am Nachmittag. Es weht m\u00e4\u00dfiger Wind aus West mit B\u00f6en zwischen 30 und 50 km/h."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Mit Anstieg der Temperaturen sind Nassschneelawinen m\u00f6glich."
+    }
+  }
+}

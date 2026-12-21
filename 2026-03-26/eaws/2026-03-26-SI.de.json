@@ -1,0 +1,316 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Am Mittwoch kommt es in der Nacht zum Mittwoch im Norden zu Schauern. Die Schneefallgrenze liegt zun\u00e4chst bei etwa 1500 m und sinkt rasch ab. Bis Donnerstagmorgen schw\u00e4cht sich der Schnee ab. Bis dahin werden in den Bergen 20-40 cm Neuschnee erwartet. Nach dem Durchzug der Kaltfront wird ein kr\u00e4ftiger Nordwind wehen, der Neuschnee mit sich f\u00fchrt und an den S\u00fcdflanken neue Schneeschichten aufbaut.\n\nNeuschnee und Schneeverwehungen sind die Hauptgefahren. Die Gefahr ist vor allem in Hanglagen und in Schluchten erh\u00f6ht, wo die Neuschneeh\u00f6he aufgrund von Schneeansammlungen h\u00f6her ist.\n\nNeben Neuschnee k\u00f6nnen auch Schwachschichten in der Schneedecke in tieferen Lagen ein lokales Problem darstellen. Diese Schwachschichten sind in der Achse oberhalb des Waldes h\u00e4ufiger anzutreffen. Insbesondere wenn die Strahlung die Tragf\u00e4higkeit dieser Schichten \u00fcbersteigt, kann eine grosse Lawine ausgel\u00f6st werden.\n\nDie Situation ist anspruchsvoll, und starke Winde k\u00f6nnen unterhalb der Waldgrenze zu Strahlungen f\u00fchren. Von einem Besuch der Berge wird abgeraten!",
+        "highlights": "Neuschnee und Triebschnee - starker Nordwind im Hochgebirge"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SW",
+            "SE",
+            "S",
+            "NE",
+            "W",
+            "E",
+            "NW",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SW",
+            "SE",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "SW",
+            "SE",
+            "S",
+            "NE",
+            "W",
+            "E",
+            "NW",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SW",
+            "SE",
+            "S",
+            "NE",
+            "W",
+            "E",
+            "NW",
+            "N"
+          ],
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "99f79b08-d41c-4844-ab90-b14162d294ac",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-26"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-26T08:48:09+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Mit dem Vorbeiziehen der Kaltfront werden in den Bergen 20-40 cm trockener und leichter Schnee erwartet, der keine gute Strahlung auf den Altschneeboden bringen wird. Der vorangegangene Schneefall hat \u00f6rtlich eine potenziell gef\u00e4hrliche Schwachschicht aus Graupeln gebildet. \u00d6rtlich sind die Graupelschichten 5-10 cm dick, m\u00f6glicherweise auch mehr.\n\nIn Altschneedecken sind die Schneeschichten meist gut miteinander verbunden. Tief unter der Oberfl\u00e4che treten mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee und abbauenden Schneeumwandlungen auf, vor allem an den Achsflanken."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinen- und Wetterbedingungen werden weiterhin schwierig bleiben. Insbesondere am Freitag ist mit weiteren 5-15 cm Neuschnee zu rechnen. Starke Nordwinde werden weiterhin wehen und neue Schneeverwehungen bilden.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-26T16:00:00+00:00",
+            "endTime": "2026-03-27T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-03-25T16:00:00+00:00",
+        "endTime": "2026-03-26T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Bew\u00f6lkt und neblig mit Schneeschauern, am st\u00e4rksten am Morgen und Nachmittag. Starke Windst\u00e4rken aus n\u00f6rdlichen Richtungen mit B\u00f6en von 70-100 km/h. Die Strahlung wird sich deutlich abk\u00fchlen. Die Temperaturen liegen um -4 \u00b0C auf 1500 m und -10 \u00b0C auf 2500 m. In Verbindung mit den niedrigen Temperaturen wird das K\u00e4ltegef\u00fchl in den Bergen sehr ausgepr\u00e4gt sein!"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Am Donnerstag schneit es, mit einer Schneefallgrenze um 700 m im Laufe des Tages. In den Bergen wird eine gr\u00f6\u00dfere Neuschneemenge fallen, es werden 40-60 cm erwartet. Im Laufe des Tages werden starke nord\u00f6stliche Winde aufkommen, die Neuschnee mit sich f\u00fchren und an den S\u00fcdh\u00e4ngen neue Schneeschichten aufbauen.\n\nNeuschnee und Schneeverwehungen sind die Hauptgefahren. Die Gefahr ist vor allem in Hanglagen und in Schluchten erh\u00f6ht, wo die Neuschneeh\u00f6he aufgrund von Schneeansammlungen gr\u00f6\u00dfer ist. Im Gebirge ist die Strahlung des Schnees auf der alten Schneedecke nicht mehr so stark.\n\nEs herrschen schwierige Bedingungen mit starkem Wind, der unterhalb der Baumgrenze zu Strahlungen f\u00fchren kann. Wir raten von einem Besuch in den Bergen ab!",
+        "highlights": "Neuschnee und Triebschnee - starker Nordwind im Hochgebirge"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "E",
+            "S",
+            "NE",
+            "N",
+            "SW",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "W",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "E",
+            "S",
+            "NE",
+            "N",
+            "SW",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "0b3b371b-7ba9-4e9b-9557-b2ff3e56d2b2",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-26"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-26T08:48:09+00:00",
+      "regions": [
+        {
+          "regionID": "SI-16",
+          "name": "Javorniker Berge und Schneeberg-Plateau"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Mit dem Durchzug der Kaltfront werden in den Bergen 40-60 cm trockener und leichter Schnee erwartet, der keine gute Strahlung auf die alte Schneedecke bringt. Durch die vorangegangenen Schneef\u00e4lle kann sich \u00f6rtlich eine potenziell gef\u00e4hrliche Schwachschicht aus Graupel gebildet haben. In der Altschneedecke sind die Schneeschichten meist gut miteinander verbunden."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinen- und Wetterbedingungen bleiben schwierig. Insbesondere am Freitag ist mit etwa 10 cm Neuschnee zu rechnen. Es weht weiterhin ein starker Nordwind, der Neuschnee mit sich bringt.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-26T16:00:00+00:00",
+            "endTime": "2026-03-27T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-03-25T16:00:00+00:00",
+        "endTime": "2026-03-26T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Bew\u00f6lkt und neblig mit Schneeschauern, am st\u00e4rksten am Morgen und Nachmittag. Starke Windst\u00e4rken aus n\u00f6rdlichen Richtungen mit B\u00f6en von 70-100 km/h. Die Strahlung wird sich deutlich abk\u00fchlen. Bis zum Mittag wird die Temperatur auf 1500 m um -4 \u00b0C liegen. In Verbindung mit den niedrigen Temperaturen wird das K\u00e4ltegef\u00fchl in den Bergen sehr ausgepr\u00e4gt sein!"
+      }
+    }
+  ]
+}

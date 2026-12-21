@@ -1,0 +1,211 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die gr\u00f6\u00dfte Gefahr geht von Schneeverwehungen aus. Die Schneedeckenstabilit\u00e4t wird vor allem an H\u00e4ngen und in Schluchten verringert, wo die Neuschneedicke aufgrund von Schneeverwehungen gr\u00f6\u00dfer ist.\n\n\u00d6rtlich k\u00f6nnen Schwachschichten in der Schneedecke in tieferen Lagen ein Problem darstellen. Diese Schwachschichten sind in der Achse oberhalb des Waldes h\u00e4ufiger anzutreffen. Eine mittlere Lawine kann durch eine gro\u00dfe Strahlung ausgel\u00f6st werden, die insbesondere die Tragf\u00e4higkeit dieser Schichten \u00fcbersteigt.",
+        "highlights": "Verwehter Schnee"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "SE",
+            "S",
+            "N",
+            "E",
+            "SW",
+            "W",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "b3f370db-a057-4692-a4da-6deedab095e6",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-08"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-07T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Eine k\u00e4ltere Luftmasse wird die Schneedecke \u00fcber Nacht gefrieren lassen. Im Laufe des Tages wird die Strahlung des Gebundenen Schnees auf den Sonnseiten zunehmen, aber nicht mehr so stark wie in den letzten Tagen. Von den letzten Schneef\u00e4llen gibt es noch einige Verwehungen, die instabil sein k\u00f6nnen. Im Laufe des Tages sind einige Lawinen von S\u00fcdschnee m\u00f6glich.\n\nIn der Altschneedecke sind die Schneeschichten meist gut miteinander verbunden. Tief unter der Oberfl\u00e4che treten mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee und diskontinuierlichen Schneeumwandlungen auf, die in den axialen H\u00e4ngen h\u00e4ufiger sind."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Gefahr von Lawinen aus S\u00fcdschnee wird aufgrund der k\u00e4lteren Witterung strahlen. Der Donnerstag wird sonnig, kann aber vor allem im Hochgebirge recht windig sein. Am Freitag gibt es ein paar mehr Wolken und es sind Schneeschauer m\u00f6glich.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2026-04-08T15:00:00+00:00",
+            "endTime": "2026-04-09T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-07T15:00:00+00:00",
+        "endTime": "2026-04-08T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Mittwoch wird es ziemlich klar sein. Im Mittelgebirge weht meist leichter Ost- und S\u00fcdwind, im Hochgebirge leichter bis m\u00e4\u00dfiger Nordwestwind. Die Temperaturen liegen in 1500 m H\u00f6he tags\u00fcber zwischen 4 und 9 \u00b0C, in 2500 m H\u00f6he zwischen -3 und 0 \u00b0C. Im \u00f6stlichen Bergland wird es k\u00fchler sein."
+      }
+    }
+  ]
+}

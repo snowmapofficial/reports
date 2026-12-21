@@ -1,0 +1,234 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr steigt im Tagesverlauf oberhalb von 1800 m auf m\u00e4\u00dfig an, ansonsten ist sie gering. Nassschnee ist problematisch. An sehr steilen, noch nicht ausgeaperten H\u00e4ngen mit glattem Untergrund, wie z.B. auf Wiesenh\u00e4ngen oder Felsplatten, k\u00f6nnen Gleitschneelawinen abgehen. Wenn der Harschdeckel in der Sonne aufgeweicht ist, k\u00f6nnen sich in extrem steilem Gel\u00e4nde nasse Lockerschneelawinen von selbst l\u00f6sen. Lawinen erreichen vereinzelt mittlere Gr\u00f6\u00dfe.",
+        "highlights": "S\u00fcdseiten sind bis weit hinauf schneefrei."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "NW",
+            "W",
+            "N",
+            "E",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "5d389a4e-37d4-4ded-84f8-eca06f88ebf0",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-24"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-23T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Mit der Abstrahlung \u00fcber Nacht bildet sich an der Oberfl\u00e4che ein tragf\u00e4higer Harschdeckel, der im Tagesverlauf in der Sonne wieder aufweicht. Die Schneedecke ist bis in die Hochlagen vielerorts durchfeuchtet und besteht \u00fcberwiegend aus Schmelzformen. In nordexponierten H\u00e4ngen h\u00f6herer Lagen sind tief in der Schneedecke zum Teil noch Schichten aus kantigen Kristallen vorhanden. Unterhalb von 1500 m liegt kaum mehr Schnee, die S\u00fcdseiten sind weitestgehend aper."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Vorerst keine \u00c4nderung.",
+          "validTime": {
+            "startTime": "2026-04-24T15:00:00+00:00",
+            "endTime": "2026-04-25T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-23T15:00:00+00:00",
+        "endTime": "2026-04-24T15:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Vereinzelt k\u00f6nnen sich an sehr steilen H\u00e4ngen mit glattem Untergrund kleine Gleitschneelawinen von selbst l\u00f6sen.",
+        "highlights": "Die Voralpen sind vielerorts schneefrei."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "bfcb5137-2124-4cfc-b52b-e3171ebcf418",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-24"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-23T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Nachts bildet sich ein tragf\u00e4higer Harschdeckel, der tags\u00fcber in der Sonne wieder aufweicht. Ansonsten ist die verbliebene Schneedecke l\u00fcckig, durchn\u00e4sst und besteht \u00fcberwiegend aus Schmelzformen. Die S\u00fcdseiten sind bis auf einzelne Schneefelder in Gipfel- und Kammlagen weitestgehend schneefrei."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Vorerst keine \u00c4nderung.",
+          "validTime": {
+            "startTime": "2026-04-24T15:00:00+00:00",
+            "endTime": "2026-04-25T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-23T15:00:00+00:00",
+        "endTime": "2026-04-24T15:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Im Schatten bleibt der Schnee hart und eisig. Vorsicht: Sturzgefahr!"
+    }
+  }
+}

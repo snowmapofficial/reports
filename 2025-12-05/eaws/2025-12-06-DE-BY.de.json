@@ -1,0 +1,235 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb von 1800 m m\u00e4\u00dfig, darunter ist sie gering. Triebschnee ist das Hauptproblem. Gefahrenstellen sind im kammnahen Steilgel\u00e4nde der Expositionen Nordwest \u00fcber Nord bis S\u00fcdost sowie in eingewehten Rinnen und Mulden. Der Triebschnee kann mit geringer Zusatzbelastung als meist kleine Schneebrettlawine ausgel\u00f6st werden.\n\nZudem sind unterhalb von 2000 m meist kleine, spontane Gleitschneelawinen m\u00f6glich. Betroffen sind sehr steile H\u00e4nge mit glattem Untergrund wie Wiesen, Waldschneisen und Felsplatten. Bereiche unterhalb von Gleitschneerissen sollten gemieden werden.",
+        "highlights": "In den h\u00f6heren Lagen wird lockerer Schnee verfrachtet."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "N",
+            "SE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "E",
+            "SW",
+            "S",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "a64e52cc-ce51-489a-8999-009b0bdb444c",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-06"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-05T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Lockerer Schnee und etwas Neuschnee wird von teils starkem Wind aus s\u00fcdwestlicher Richtung verfrachtet. Frischer und \u00e4lterer Triebschnee liegt vor allem schattseitig auf einer kantig aufgebauten Altschneeoberfl\u00e4che oder Oberfl\u00e4chenreif und ist st\u00f6ranf\u00e4llig. An Schattenh\u00e4ngen der Hochlagen sind in der Schneedecke stellenweise tieferliegende Schichten aus kantigen Kristallen zu finden. In den mittleren Lagen ist die Schneedecke am \u00dcbergang zum Boden verbreitet nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Nass- und Gleitschnee r\u00fccken mit milden Temperaturen in den Vordergrund.",
+          "validTime": {
+            "startTime": "2025-12-06T16:00:00+00:00",
+            "endTime": "2025-12-07T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-05T16:00:00+00:00",
+        "endTime": "2025-12-06T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Oberhalb der Waldgrenze kann Triebschnee problematisch sein. Die wenigen Gefahrenstellen sind im kammnahen Steilgel\u00e4nde der Expositionen Nordwest \u00fcber Nord bis S\u00fcdost. Der Triebschnee kann mit geringer Zusatzbelastung als kleine Schneebrettlawine ausgel\u00f6st werden.\n\nZudem sind unterhalb von 1800 m kleine, spontane Gleitschneelawinen auf sehr steilen H\u00e4ngen mit glattem Untergrund m\u00f6glich. Bereiche unterhalb von Gleitschneerissen sollten gemieden werden.",
+        "highlights": "Stellenweise kann Triebschnee problematisch sein."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "N",
+            "SE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "E",
+            "SW",
+            "S",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "371341e7-e98b-4fee-8454-08c7f3ba2689",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-06"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-05T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Lockerer Schnee wird von Wind aus s\u00fcdwestlicher Richtung verfrachtet. Frischer und \u00e4lterer Triebschnee liegt vor allem schattseitig auf einer kantig aufgebauten Altschneeoberfl\u00e4che oder Oberfl\u00e4chenreif. Triebschneeansammlungen bleiben klein, sind aber stellenweise st\u00f6ranf\u00e4llig. An Schattenh\u00e4ngen der Hochlagen sind in der Schneedecke vereinzelt tieferliegende Schichten aus kantigen Kristallen zu finden. In den mittleren Lagen ist die Schneedecke am \u00dcbergang zum Boden verbreitet nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Nass- und Gleitschnee r\u00fccken mit milden Temperaturen in den Vordergrund.",
+          "validTime": {
+            "startTime": "2025-12-06T16:00:00+00:00",
+            "endTime": "2025-12-07T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-05T16:00:00+00:00",
+        "endTime": "2025-12-06T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Der Wind wird im Tagesverlauf st\u00e4rker: Die Anzahl der Gefahrenstellen nimmt zu."
+    }
+  }
+}

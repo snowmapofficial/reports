@@ -1,0 +1,234 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr wird oberhalb von 1800 m mit m\u00e4\u00dfig beurteilt. Nasse Lockerschneelawinen aus noch nicht entladenen H\u00e4ngen sind weiterhin m\u00f6glich. Die Endladungsh\u00e4ufigkeit hat abgenommen. \nIm Nordsektor herrscht noch ein Altschneeproblem: In sehr steilen schattseitigen Rinnen und Mulden sind Ausl\u00f6sungen von trockenen Schneebrettlawinen bei gro\u00dfer Zusatzbelastung m\u00f6glich. Die Lawinen k\u00f6nnen im Nordsektor bis zum Boden durchrei\u00dfen.",
+        "highlights": "Altschneeproblem in schattigen Hochlagen!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SW",
+            "E",
+            "W",
+            "S",
+            "SE"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "61909549-70a2-4f2d-ae31-c2e24be7ca38",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-02"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-02",
+          "name": "Totes Gebirge S\u00fcd"
+        },
+        {
+          "regionID": "AT-06-01",
+          "name": "Dachsteingebiet"
+        },
+        {
+          "regionID": "AT-06-11",
+          "name": "M\u00fcrzsteger Alpen"
+        },
+        {
+          "regionID": "AT-06-10",
+          "name": "Hochschwabgebiet"
+        },
+        {
+          "regionID": "AT-06-09",
+          "name": "Eisenerzer Alpen"
+        },
+        {
+          "regionID": "AT-06-08-01",
+          "name": "Triebener Tauern"
+        },
+        {
+          "regionID": "AT-06-07",
+          "name": "W\u00f6lzer Tauern S\u00fcd"
+        },
+        {
+          "regionID": "AT-06-06",
+          "name": "Rottenmanner Tauern"
+        },
+        {
+          "regionID": "AT-06-04-01",
+          "name": "Schladminger Tauern Nord"
+        },
+        {
+          "regionID": "AT-06-05",
+          "name": "W\u00f6lzer Tauern Nord"
+        },
+        {
+          "regionID": "AT-06-03",
+          "name": "Ennstaler Alpen"
+        },
+        {
+          "regionID": "AT-06-04-02",
+          "name": "Schladminger Tauern S\u00fcd"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In der Nacht nimmt die Festigkeit der Schneedeckenoberfl\u00e4che wieder kurzzeitig zu. Der erwartete Neuschnee ist nicht Lawinen relevant.  In den Nordh\u00e4ngen schw\u00e4cht nach wie vor die aufbauende Umwandlung (Becherkristalle in der bodennahen Schneeschicht!) die Schneedecke."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Dienstag und am Mittwoch bleiben wir in schwachem St\u00f6rungseinfluss. Jeweils an den Nachmittag ist die Schauerbereitschaft erh\u00f6ht, besonders von den Gurktaler bis zu den Eisenerzer Alpen kann es f\u00fcr ein paar Zentimeter Neuschnee reichen. Allerdings nur oberhalb von 1600 Metern, denn das Temperaturniveau bleibt hoch. Keine wesentliche \u00c4nderung der Lawinengefahr wird erwartet.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-02T16:00:00+00:00",
+            "endTime": "2026-03-03T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-01T16:00:00+00:00",
+        "endTime": "2026-03-02T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Dichte Wolken begleiten uns in den Bergen durch die Nacht auf Montag, es bleibt dabei aber trocken. Am Montag sorgen St\u00f6rungsreste f\u00fcr \u00fcberwiegend bew\u00f6lktes Wetter. Vor allem in der Obersteiermark halten sich dichte Schichtwolken bis weit in den Tag hinein, nur die h\u00f6chsten Gipfel sollten dabei allerdings in Nebel geraten. Zum Abend hin kann es zwischen Hochschwab und Wechsel auch ein wenig regnen, Schneeflocken fallen oberhalb von 1700 Metern vom Himmel. Sonst lockern die Wolken zumindest am Nachmittag zusehends auf und lassen die Sonne durch."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Nasse Lockerschneelawinen k\u00f6nnen vereinzelt in extrem steilem Gel\u00e4nde nicht ausgeschlossen werden. In den Gurk- und Seetaler Alpen ist in extrem steilen H\u00e4ngen eine Ausl\u00f6sung eines Schneebrettes im Nordsektor nicht ausgeschlossen.",
+        "highlights": "Altschneeproblem im Nordsektor!"
+      },
+      "bulletinID": "9a0ed14a-60f9-4f9b-adbe-efdfb68b75da",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-02"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-13",
+          "name": "Fischbacher Alpen Ost, Wechselgebiet"
+        },
+        {
+          "regionID": "AT-06-08-02",
+          "name": "Gaaler Alpen"
+        },
+        {
+          "regionID": "AT-06-18",
+          "name": "Murberge, Gurktaler Alpen"
+        },
+        {
+          "regionID": "AT-06-17",
+          "name": "Seetaler Alpen"
+        },
+        {
+          "regionID": "AT-06-16",
+          "name": "Koralpe Ost"
+        },
+        {
+          "regionID": "AT-06-15",
+          "name": "Stub- und Gleinalpe"
+        },
+        {
+          "regionID": "AT-06-14",
+          "name": "Fischbacher Alpen West, Grazer Bergland"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In der Nacht legt die Schneedecke an Festigkeit etwas zu. Der Schnee wird je nach Exposition im Tagesverlauf bis in hohe Lagen feucht bzw. nass was zu einem Festigkeitsverlust und einer Destabilisierung der Schneedecke f\u00fchrt. Die Ausaperrung schreitet voran! Im Nordsektor liegt in den Gruk- und Seetaler Alpen oberhalb von 1900 m noch ein Altschneeproblem vor."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Dienstag und am Mittwoch bleiben wir in schwachem St\u00f6rungseinfluss. Jeweils an den Nachmittag ist die Schauerbereitschaft erh\u00f6ht, besonders von den Gurktaler bis zu den Eisenerzer Alpen kann es f\u00fcr ein paar Zentimeter Neuschnee reichen. Allerdings nur oberhalb von 1600 Metern, denn das Temperaturniveau bleibt hoch. Keine wesentliche \u00c4nderung der Lawinengefahr wird erwartet.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-02T16:00:00+00:00",
+            "endTime": "2026-03-03T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-01T16:00:00+00:00",
+        "endTime": "2026-03-02T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Dichte Wolken begleiten uns in den Bergen durch die Nacht auf Montag, es bleibt dabei aber trocken. Am Montag sorgen St\u00f6rungsreste f\u00fcr \u00fcberwiegend bew\u00f6lktes Wetter. Sonst lockern die Wolken zumindest am Nachmittag zusehends auf und lassen die Sonne durch."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Schwachschichten im Nordsektor."
+    }
+  }
+}

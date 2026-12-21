@@ -1,0 +1,263 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist m\u00e4\u00dfig. Der in den letzten Tagen gefallene Schnee ist das Hauptproblem. Schneebrettlawinen k\u00f6nnen in Steilh\u00e4ngen h\u00f6herer Lagen stellenweise mit geringer Zusatzbelastung ausgel\u00f6st werden. An schattigen H\u00e4ngen der Hochlagen k\u00f6nnen tieferliegende Schwachschichten gest\u00f6rt werden und Lawinen mittlere Gr\u00f6\u00dfe erreichen. \n\nNassschnee wird unterhalb ca. 1800 m zum Problem. An felsdurchsetzten Steilh\u00e4ngen, in sehr steilen Waldschneisen und bei Sonneneinstrahlung l\u00f6sen sich vermehrt kleine feuchte und nasse Lockerschneelawinen spontan.\n\nAuf sehr steilen, glatten Wiesenh\u00e4ngen aller H\u00f6henlagen und Expositionen k\u00f6nnen sich zudem kleinere Gleitschneelawinen von selbst l\u00f6sen.",
+        "highlights": "Gefahrenstellen sind schwer zu erkennen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "W",
+            "E",
+            "NW",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "N",
+            "W",
+            "E",
+            "SW",
+            "SE",
+            "S",
+            "NW",
+            "NE"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "N",
+            "W",
+            "E",
+            "SW",
+            "SE",
+            "S",
+            "NW",
+            "NE"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "fdc00746-9a8c-4d3b-9e62-0439eb6f581b",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-11-29"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-11-28T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der in den letzten Tagen gefallene Schnee setzt sich bei milden Temperaturen deutlich. In h\u00f6heren Lagen finden sich stellenweise schwache Zwischenschichten im oberen halben Meter der Schneedecke. Unter \u00e4lteren Triebschneeansammlungen sind teilweise weiche, st\u00f6ranf\u00e4llige Schneeschichten erhalten geblieben. Nur hier ist eine Bruchausbreitung \u00fcber gr\u00f6\u00dfere Bereiche m\u00f6glich. Bis ca. 1800 m wird der Schnee mit einsetzendem Niederschlag, milden Temperaturen und Sonne im Tagesverlauf feucht und verliert an Festigkeit. Der Boden ist nicht gefroren und die Schneedeckenbasis h\u00e4ufig nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Mit der angek\u00fcndigten Abk\u00fchlung wird sich das Nassschneeproblem Anfang n\u00e4chster Woche wieder abschw\u00e4chen.",
+          "validTime": {
+            "startTime": "2025-11-29T16:00:00+00:00",
+            "endTime": "2025-11-30T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-11-28T16:00:00+00:00",
+        "endTime": "2025-11-29T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 1800 m m\u00e4\u00dfig, darunter gering. Der in den letzten Tagen gefallene Schnee ist das Hauptproblem. Schneebrettlawinen k\u00f6nnen an sehr steilen H\u00e4ngen stellenweise mit geringer Zusatzbelastung ausgel\u00f6st werden. An schattigen H\u00e4ngen der Hochlagen k\u00f6nnen tieferliegende Schwachschichten gest\u00f6rt werden und Lawinen mittlere Gr\u00f6\u00dfe erreichen. \n\nNassschnee wird unterhalb ca. 1500 m zum Problem. Hier l\u00f6sen sich im felsigen Steilgel\u00e4nde und in sehr steilen Waldschneisen einzelne feuchte und nasse Lockerschneelawinen spontan. Vereinzelt geht der nasse Schnee auch am Boden ab.",
+        "highlights": "Bodenkontakt und Sturzgefahr beachten!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "W",
+            "NE",
+            "NW",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "N",
+            "W",
+            "SE",
+            "NE",
+            "NW",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "b0747911-d625-4418-a7b3-c1e4912d7ee2",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-11-29"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-11-28T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der in den letzten Tagen gefallene Schnee setzt sich bei milden Temperaturen deutlich. In h\u00f6heren Lagen finden sich stellenweise schwache Zwischenschichten im oberen halben Meter der Schneedecke. Unterhalb \u00e4lterer Triebschneeansammlungen sind teilweise weiche, st\u00f6ranf\u00e4llige Schneeschichten erhalten geblieben. Bis 1500 m wird der Schnee mit einsetzendem Niederschlag und milden Temperaturen feucht und verliert an Festigkeit. Der Boden ist nicht gefroren und die Schneedeckenbasis h\u00e4ufig nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Keine wesentliche \u00c4nderung der Lawinengefahr.",
+          "validTime": {
+            "startTime": "2025-11-29T16:00:00+00:00",
+            "endTime": "2025-11-30T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-11-28T16:00:00+00:00",
+        "endTime": "2025-11-29T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Erw\u00e4rmung bringt in tieferen Lagen Bewegung in die Schneedecke."
+    }
+  }
+}

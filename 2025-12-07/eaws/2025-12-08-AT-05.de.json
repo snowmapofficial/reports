@@ -1,0 +1,434 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist \u00fcber 2000 m erheblich, darunter m\u00e4\u00dfig. Mit  Regeneintrag und Schneefall steigt die Lawinengefahr in allen H\u00f6henlagen an. Kleine bis mittelgro\u00dfe Schneebretter und Lockerschneelawinen k\u00f6nnen sich w\u00e4hrend des Niederschlags spontan l\u00f6sen. Zudem k\u00f6nnen Schneebrettlawinen auch mit geringer Zusatzbelastung von einzelnen Wintersportlern ausgel\u00f6st werden. Gefahrenstellen daf\u00fcr befinden sich besonders an steilen H\u00e4ngen der Expositionen von West \u00fcber Nord nach Ost, hier besonders an den \u00dcberg\u00e4ngen von wenig zu viel Schnee sowie hinter Gel\u00e4ndekanten und in Kammn\u00e4he. Schneebrettlawinen im frischen und \u00e4lteren Triebschnee k\u00f6nnen beim Durchbrechen in tiefere Schichten mittelgro\u00df werden. Die Gefahrenstellen sind zum Teil \u00fcberschneit und schlecht zu erkennen!\nMit dem Regen sind wieder vermehrt kleine Gleitschneelawinen m\u00f6glich. Bereiche unter Gleitschneem\u00e4ulern sollten gemieden werden. Neben der Versch\u00fcttungsgefahr sollte auch die Mitrei\u00df- und Absturzgefahr ber\u00fccksichtigt werden!",
+        "highlights": "Regen bis auf 2500 m f\u00fchrt zu einem Anstieg der Lawinengefahr"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "N",
+            "E",
+            "NW",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "NE",
+            "N",
+            "SE",
+            "E",
+            "NW",
+            "SW",
+            "S",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "2500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "411169fe-69c2-4c6d-ab76-4afc2ab01bcd",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-08"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-07T16:28:17+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-11",
+          "name": "Venedigergruppe Nord"
+        },
+        {
+          "regionID": "AT-05-10",
+          "name": "Glocknergruppe Nord"
+        },
+        {
+          "regionID": "AT-05-07",
+          "name": "Venedigergruppe Mitte"
+        },
+        {
+          "regionID": "AT-05-06",
+          "name": "Glocknergruppe Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Eine Warmfront bringt Niederschlag, dabei regnet es bis auf etwa 2500 m. Zum einen bringt der Niederschlag zus\u00e4tzliche Belastung f\u00fcr bestehende Schwachschichten, zum anderen bildet sich durch den Regen das Schneebrett auf der Schwachschicht besser aus, wodurch diese f\u00fcr Wintersportler st\u00f6ranf\u00e4lliger wird. Die Altschneedecke beinhaltet mehrere Schichten aus kantigen Kristallen, welche st\u00f6ranf\u00e4llig sind. Diese findet man insbesondere an den West-, Nord und Osth\u00e4ngen oberhalb von 2400 m. Zudem lagern kammnah frische und \u00e4ltere Triebschneeansammlungen auf weichen, st\u00f6ranf\u00e4lligen Schichten. Im steilen Grasmattengel\u00e4nde gleitet die gesamte Schneedecke am Boden ab."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Langsamer R\u00fcckgang der Lawinengefahr, Schwachschichten im Altschnee bleiben weiterhin st\u00f6ranf\u00e4llig.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2025-12-08T16:00:00+00:00",
+            "endTime": "2025-12-09T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2025-12-07T16:00:00+00:00",
+        "endTime": "2025-12-08T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Warmfrontaufzug. In der Nacht auf Montag regnet und schneit es. Die Schneefallgrenze steigt rasch von 1500 m auf 2500 m. Es fallen ungef\u00e4hr 15 \u2013 20 mm Niederschlag, meist in Form von Regen. Nur oberhalb von etwa 2500 m wird der Gro\u00dfteil als Schnee fallen (etwa 15 cm). Der Montag startet dann mit schlechter Sicht. Bis Mittag klingt der Niederschlag weitgehend ab und die Wolken beginnen aufzulockern. Am Nachmittag ist die Sicht meist gut und auch die Sonne kann sich zeigen. Der Wind weht teils lebhaft aus S\u00fcd bis West und erreicht Spitzen um 50 km/h, tags\u00fcber schw\u00e4cht sich der Wind ab. In 2000 m steigen die Temperaturen auf +4 Grad an, in 3000 m auf -1 Grad."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist m\u00e4\u00dfig. Mit dem Regeneintrag l\u00f6sen sich vermehrt kleine, nasse Lockerschneelawinen spontan aus extrem steilem Gel\u00e4nde. In steilem Grasmattengel\u00e4nde kommt es wieder vermehrt zu Gleitschneelawinen. Die Lawinen bleiben meist klein, vereinzelt k\u00f6nnen sie mittelgro\u00df sein. Gel\u00e4ndebereiche unter Schneem\u00e4ulern sollten gemieden werden.",
+        "highlights": "Kleine Nassschnee- und Gleitschneelawinen bilden die Hauptgefahr"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "N",
+            "S",
+            "W",
+            "NE",
+            "SE",
+            "E",
+            "NW",
+            "SW"
+          ],
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "N",
+            "S",
+            "W",
+            "NE",
+            "SE",
+            "E",
+            "NW",
+            "SW"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "196f9d97-96df-402f-8245-f554d8f3ed16",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-08"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-07T16:28:17+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-12",
+          "name": "Pongauer Grasberge"
+        },
+        {
+          "regionID": "AT-05-21",
+          "name": "Chiemgauer Alpen S\u00fcd"
+        },
+        {
+          "regionID": "AT-05-20",
+          "name": "Untersbergstock"
+        },
+        {
+          "regionID": "AT-05-08",
+          "name": "Niedere Tauern Nord"
+        },
+        {
+          "regionID": "AT-05-19",
+          "name": "Osterhorngruppe, Gamsfeldgruppe"
+        },
+        {
+          "regionID": "AT-05-16",
+          "name": "Tennengebirge, Gosaukamm"
+        },
+        {
+          "regionID": "AT-05-15",
+          "name": "Kitzb\u00fcheler Alpen Oberpinzgau"
+        },
+        {
+          "regionID": "AT-05-14",
+          "name": "Kitzb\u00fcheler Alpen Glemmtal"
+        },
+        {
+          "regionID": "AT-05-13",
+          "name": "Dientner Grasberge"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der Regen bis in die Gipfelbereiche schw\u00e4cht die bestehende, meist d\u00fcnne Schneedecke. Auf steilem Grasmattengel\u00e4nde kann die Schneedecke abgleiten."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Nach Ende des Niederschlags nehmen spontane Lockerschneelawinen rasch wieder ab, die Gleitschneeaktivit\u00e4t bleibt bestehen.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2025-12-08T16:00:00+00:00",
+            "endTime": "2025-12-09T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2025-12-07T16:00:00+00:00",
+        "endTime": "2025-12-08T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Warmfrontaufzug. In der Nacht auf Montag regnet und schneit es. Die Schneefallgrenze steigt rasch von 1500 m auf 2500 m. Es fallen ungef\u00e4hr 15 -20 mm Niederschlag, meist in Form von Regen. Der Montag startet dann mit schlechter Sicht. Bis Mittag klingt der Niederschlag weitgehend ab. Am Nachmittag kann dann vor\u00fcbergehend auch die Sonne zum Vorschein kommen und die Sicht bessert sich etwas. Der Wind weht teils lebhaft aus S\u00fcd bis West und erreicht Spitzen um 50 km/h, tags\u00fcber schw\u00e4cht sich der Wind ab. In 2000 m steigen die Temperaturen auf +4 Grad an."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist m\u00e4\u00dfig. W\u00e4hrend des Hauptniederschlags k\u00f6nnen sich kleine Schneebretter und Lockerschneelawinen spontan l\u00f6sen. Zudem k\u00f6nnen Schneebrettlawinen auch mit geringer Zusatzbelastung von einzelnen Wintersportlern ausgel\u00f6st werden. Gefahrenstellen daf\u00fcr befinden sich besonders an steilen H\u00e4ngen der Expositionen von West \u00fcber Nord nach Ost, hier besonders an den \u00dcberg\u00e4ngen von wenig zu viel Schnee sowie hinter Gel\u00e4ndekanten und in Kammn\u00e4he. Schneebrettlawinen im frischen und \u00e4lteren Triebschnee k\u00f6nnen beim Durchbrechen in tiefere Schichten vereinzelt auch mittelgro\u00df werden. Die Gefahrenstellen sind zum Teil \u00fcberschneit und schlecht zu erkennen!\n\nMit dem Regen sind wieder vermehrt kleine Gleitschneelawinen m\u00f6glich. Bereiche unter Gleitschneem\u00e4ulern sollten gemieden werden. Neben der Versch\u00fcttungsgefahr sollte auch die Mitrei\u00df- und Absturzgefahr ber\u00fccksichtigt werden!",
+        "highlights": "Regen bis auf 2500 m f\u00fchrt zu einem Anstieg der Lawinengefahr"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "N",
+            "E",
+            "NW",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "2400"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "E",
+            "SW",
+            "S",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "2500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "2f8f155c-33f1-4669-99d1-b044db847d99",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-08"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-07T16:28:17+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-09",
+          "name": "Goldberggruppe Nord"
+        },
+        {
+          "regionID": "AT-05-18",
+          "name": "Loferer und Leoganger Steinberge"
+        },
+        {
+          "regionID": "AT-05-17",
+          "name": "Steinernes Meer, Hochk\u00f6nig, Hagengebirge, G\u00f6llstock"
+        },
+        {
+          "regionID": "AT-05-05",
+          "name": "Goldberggruppe Mitte"
+        },
+        {
+          "regionID": "AT-05-04",
+          "name": "Niedere Tauern Alpenhauptkamm"
+        },
+        {
+          "regionID": "AT-05-03",
+          "name": "Weisseck, Muhrtal"
+        },
+        {
+          "regionID": "AT-05-02",
+          "name": "Niedere Tauern S\u00fcd"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Eine Warmfront bringt Niederschlag, dabei regnet es bis auf etwa 2500 m. Zum einen bringt der Niederschlag zus\u00e4tzliche Belastung f\u00fcr bestehende Schwachschichten, zum anderen bildet sich das Schneebrett auf der Schwachschicht besser aus, wodurch diese f\u00fcr Wintersportler st\u00f6ranf\u00e4lliger wird. Die Altschneedecke beinhaltet mehrere Schichten aus kantigen Kristallen, welche st\u00f6ranf\u00e4llig sind. Diese findet man insbesondere an den West-, Nord und Osth\u00e4ngen oberhalb von 2400 m. Zudem lagern kammnah frische und \u00e4ltere Triebschneeansammlungen auf weichen, st\u00f6ranf\u00e4lligen Schichten. Im steilen Grasmattengel\u00e4nde gleitet die gesamte Schneedecke am Boden ab."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Langsamer R\u00fcckgang der Lawinengefahr, Schwachschichten im Altschnee bleiben weiterhin st\u00f6ranf\u00e4llig.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2025-12-08T16:00:00+00:00",
+            "endTime": "2025-12-09T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2025-12-07T16:00:00+00:00",
+        "endTime": "2025-12-08T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Warmfrontaufzug. In der Nacht auf Montag regnet und schneit es. Die Schneefallgrenze steigt rasch von 1500 m auf 2500 m. In den Nordalpen fallen ungef\u00e4hr 20 \u2013 30 mm Niederschlag, in den Tauern etwa 15 - 20 mm. Der Niederschlag f\u00e4llt meist in Form von Regen. Der Montag startet dann mit schlechter Sicht. Bis Mittag klingt der Niederschlag weitgehend ab. Am Nachmittag kann dann vor\u00fcbergehend auch die Sonne zum Vorschein kommen und die Sicht bessert sich etwas. Der Wind weht teils lebhaft aus S\u00fcd bis West und erreicht Spitzen um 50 km/h, tags\u00fcber schw\u00e4cht sich der Wind ab. In 2000 m steigen die Temperaturen auf +4 Grad an, in 3000 m auf -1 Grad."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Mit der Erw\u00e4rmung und dem Regen kommt es besonders bis zum Vormittag zu kleinen Locker- und Gleitschneerutschen. Zudem k\u00f6nnen vereinzelt kleine Schneebretter durch Wintersportler sehr und extrem steilem, schattseitigen Gel\u00e4nde ausgel\u00f6st werden. Die Verletzungs- und Mitrei\u00dfgefahr \u00fcbersteigt die Versch\u00fcttungsgefahr.",
+        "highlights": "Erw\u00e4rmung und Regen bringen einen leichten Anstieg der Lawinengefahr"
+      },
+      "bulletinID": "d036eeba-0219-421e-b371-0038c2fd1c5a",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-08"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-07T16:28:17+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-01",
+          "name": "Nockberge"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der Regen schw\u00e4cht die bestehende Schneedecke, welche zum Teil die Bindung verliert oder am Boden abgleiten kann. In den schattigen Hochlagen lagert Triebschnee stellenweise auf einer ung\u00fcnstig aufgebauten Altschneedecke mit weichen Schichten aus kantigen Kristallen, welche vereinzelt noch st\u00f6ranf\u00e4llig sind. Insgesamt liegt noch wenig Schnee im Gel\u00e4nde."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Wenig Ver\u00e4nderung.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2025-12-08T16:00:00+00:00",
+            "endTime": "2025-12-09T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2025-12-07T16:00:00+00:00",
+        "endTime": "2025-12-08T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Eine Warmfront bringt in der Nacht auf Montag unergiebigen Niederschlag. Dabei steigt die Schneefallgrenze rasch auf etwa 2500 m, wodurch der meiste Niederschlag als Regen f\u00e4llt. Der Montag startet dann mit schlechter Sicht. Bis Mittag klingt der Niederschlag weitgehend ab und auch die Sonne kann sich immer wieder zeigen. Der Wind weht teils lebhaft aus westlichen Richtungen und erreicht Spitzen um 50 km/h, tags\u00fcber schw\u00e4cht sich der Wind ab. In 2000 m steigen die Temperaturen auf +4 Grad an, in 3000 m auf -1 Grad."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Eine Warmfront bringt Regen bis auf 2500 m und einen Anstieg der Lawinengefahr."
+    }
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist m\u00e4\u00dfig. An noch nicht entladenen H\u00e4ngen unterhalb von rund 1800 m sind mit dem Regeneintrag in allen Expositionen nasse Lockerschnee- und Schneebrettlawinen m\u00f6glich. Die Lawinen k\u00f6nnen spontan abgehen oder von Einzelpersonen ausgel\u00f6st werden und mittlere Gr\u00f6\u00dfe erreichen. In h\u00f6heren Lagen (meist oberhalb von 1800 m) bilden sich frische, st\u00f6ranf\u00e4llige Triebschneeansammlungen, deren Anzahl und Umfang mit der H\u00f6he zunehmen. Schneebrettlawinen im frischen Triebschnee bleiben meist klein. In extrem steilen, schattigen Bereichen \u00fcber 2200 m k\u00f6nnen vereinzelt noch kleine bis mittelgro\u00dfe Schneebrettlawinen von einzelnen Personen ausgel\u00f6st werden (Altschneeproblem).",
+        "highlights": "Frischer Triebschnee in h\u00f6heren Lagen, teils spontane Nassschneelawinen darunter!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "SE",
+            "S",
+            "N",
+            "E",
+            "W",
+            "NE",
+            "SW"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "S",
+            "E",
+            "NE",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "4f6d4f71-0666-4b7d-be1d-50ba0f353b67",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-10"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-09T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-09",
+          "name": "Eisenerzer Alpen"
+        },
+        {
+          "regionID": "AT-06-07",
+          "name": "W\u00f6lzer Tauern S\u00fcd"
+        },
+        {
+          "regionID": "AT-06-06",
+          "name": "Rottenmanner Tauern"
+        },
+        {
+          "regionID": "AT-06-05",
+          "name": "W\u00f6lzer Tauern Nord"
+        },
+        {
+          "regionID": "AT-06-03",
+          "name": "Ennstaler Alpen"
+        },
+        {
+          "regionID": "AT-06-02",
+          "name": "Totes Gebirge S\u00fcd"
+        },
+        {
+          "regionID": "AT-06-01",
+          "name": "Dachsteingebiet"
+        },
+        {
+          "regionID": "AT-06-11",
+          "name": "M\u00fcrzsteger Alpen"
+        },
+        {
+          "regionID": "AT-06-10",
+          "name": "Hochschwabgebiet"
+        },
+        {
+          "regionID": "AT-06-08-02",
+          "name": "Gaaler Alpen"
+        },
+        {
+          "regionID": "AT-06-08-01",
+          "name": "Triebener Tauern"
+        },
+        {
+          "regionID": "AT-06-04-01",
+          "name": "Schladminger Tauern Nord"
+        },
+        {
+          "regionID": "AT-06-04-02",
+          "name": "Schladminger Tauern S\u00fcd"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die n\u00e4chtliche Abstrahlung ist eingeschr\u00e4nkt, nur in den Gipfelniveaus kann sich eine d\u00fcnne Schmelzharschkruste an der Schneeoberfl\u00e4che bilden. Mit dem einsetzenden Regen wird die Schneedecke zunehmend durchfeuchtet. Im Westen liegt die Schneefallgrenze teils oberhalb von 1800 m, im Osten auch oft darunter. In h\u00f6heren Lagen bilden sich kleinr\u00e4umige Triebschneeablagerungen. Schwachschichten gibt es innerhalb des Triebschnees und im \u00dcbergang zur Altschneedecke. In sehr schattigen Bereichen \u00fcber 2200 m hat die Schneedecke noch K\u00e4ltereserven und teilweise noch st\u00f6ranf\u00e4llige Schwachschichten im Altschnee."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Samstag setzt sich im Tagesverlauf wieder recht sonniges Wetter durch und es wird wieder milder. Das Triebschneeproblem nimmt ab, mit Nassschneelawinen ist weiterhin zu rechnen.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-10T15:00:00+00:00",
+            "endTime": "2026-04-11T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-09T15:00:00+00:00",
+        "endTime": "2026-04-10T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Nacht auf Freitag verl\u00e4uft anfangs klar, danach ziehen von Westen her Wolken auf. Es bleibt aber noch niederschlagsfrei. In den Morgenstunden beginnt es im Dachsteingebiet zu schneien, unterhalb von rund 1800 m f\u00e4llt Regen. Dieser breitet sich im Tagesverlauf nach Westen und S\u00fcden aus. Die Schneefallgrenze liegt im Hochschabgebiet zuerst noch in tiefen Lagen, steigt aber rasch auf 1800 m an. Im Nordwesten kann es nachmittags bis auf 2200 m hinaufregnen. In h\u00f6heren Lagen kommen verbreitet 5 bis 10 cm zusammen. In Staulagen k\u00f6nnen lokal auch um die 20 cm Neuschnee fallen. S\u00fcdlich der Niederen Tauern f\u00e4llt wesentlich weniger Niederschlag. Die Temperatur liegt in 2000 m zwischen -1 und +1 Grad, in 1500 m H\u00f6he zwischen 2 und 5 Grad. Es west starker bis teils st\u00fcrmischer Wind mit B\u00f6en zwischen 40 und 70 km/h."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Durch Regeneintrag kann es vereinzelt zu kleinen Nassschneerutschen kommen, vor allem aus noch nicht vollst\u00e4ndig entladenen Einzugsgebieten. Die Mitrei\u00df- und Absturzgefahr sollte beachtet werden.",
+        "highlights": "Geringe Lawinengefahr, vereinzelt kleine Nassschneerutsche!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "S",
+            "SW",
+            "SE",
+            "W",
+            "N",
+            "E",
+            "NE"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "38eb28af-8fb7-44dd-a348-80ceb80d52d9",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-10"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-09T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-18",
+          "name": "Murberge, Gurktaler Alpen"
+        },
+        {
+          "regionID": "AT-06-17",
+          "name": "Seetaler Alpen"
+        },
+        {
+          "regionID": "AT-06-16",
+          "name": "Koralpe Ost"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Durch n\u00e4chtliche Ausstrahlung kann sich die Schneeoberfl\u00e4che etwas verfestigen. Die geringm\u00e4chtige Schneedecke wird im Tagesverlauf in allen Lagen feucht, mit Regeneintrag auch teils nass und verliert an Festigkeit. Nur in sehr schattigen Bereichen \u00fcber 2000 m hat die Schneedecke noch kleine K\u00e4ltereserven und vereinzelt Schwachschichten im Altschnee. \nGenerell liegt sehr wenig Schnee und die Ausaperung schreitet voran."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Samstag wird es wieder milder. Nach Auflockerung der Wolken und Sonneneinstrahlung steigt die Gefahr von nassen Rutschen im Tagesverlauf wieder leicht an.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-10T15:00:00+00:00",
+            "endTime": "2026-04-11T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-09T15:00:00+00:00",
+        "endTime": "2026-04-10T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Nacht auf Freitag verl\u00e4uft meist klar. In den fr\u00fchen Morgenstunden nimmt die Bew\u00f6lkung von Westen her zu. Tags\u00fcber zeigt sich die Sonne nur zeitweise und von Nordwesten k\u00f6nnen vor allem nachmittags einzelne Regenschauer \u00fcbergreifen. Oberhalb von rund 2000 m sind es Schneeschauer. Der Wind weht m\u00e4\u00dfig bis teils lebhaft mit B\u00f6en zwischen 30 und 50 km/h aus Nordwest. Die Temperatur liegt in 2000 m H\u00f6he um +1 Grad, in 1500 m H\u00f6he zwischen 2 und 5 Grad."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Frischer Triebschnee in h\u00f6heren Lagen im Nordstau, in mittleren H\u00f6hen Nassschneeproblem!"
+    }
+  }
+}

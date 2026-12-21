@@ -1,0 +1,137 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "In den Bergen hat es in den letzten Tagen zwischen 5 und 15 cm geschneit, in den Kamnik-Savinja-Alpen und in den Karawanken etwas mehr. Gleichzeitig weht ein starker Nordostwind, der Neuschnee mit sich f\u00fchrt und im S\u00fcden und Westen neue Schneeschichten aufbaut. Der Neuschnee ist weniger in der Lage, die Strahlung auf der \u00e4lteren Schneedecke zu halten. Die Gefahr ist vor allem an H\u00e4ngen und in Rinnen erh\u00f6ht, wo die Neuschneeh\u00f6he durch die Schneeschichten gr\u00f6\u00dfer ist.\n\nNeben dem Neuschnee sind auch Schwachschichten in der Schneedecke in tieferen Lagen ein Problem. Diese Schwachschichten sind in der Achse oberhalb des Waldes besonders zahlreich. Insbesondere wenn die Strahlung die Tragf\u00e4higkeit dieser Schichten \u00fcbersteigt, kann eine grosse Lawine ausgel\u00f6st werden.",
+        "highlights": "Frisch getriebener Schnee"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "W",
+            "SW",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "df7410f4-7730-42fa-87c5-012cd6ec95ff",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-21"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP6"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-20T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Als sich das Wetter abk\u00fchlte, gefror die \u00e4ltere Schneedecke. Trockener und leichter Schnee ist auf h\u00e4rteren Boden gefallen und wird nun vom Wind getragen. W\u00e4hrend des Schneefalls kann auch der \u00f6rtliche Fall von Graupel f\u00fcr eine neue Schwachschicht gesorgt haben. In sonnseitigem Gel\u00e4nde wird der Schnee durch die Sonneneinstrahlung bereits etwas d\u00fcnner geworden sein.\n\nIn der Altschneedecke sind die Schneeschichten meist gut miteinander verbunden, mit einem Harsch an der Spitze, der das Gewicht des Skifahrers weitgehend tr\u00e4gt. Tief unter der Oberfl\u00e4che befinden sich mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee und abbauenden Schneeumwandlungen."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Sonntag ist es \u00fcberwiegend bew\u00f6lkt, wobei anfangs leichte Schauer m\u00f6glich sind. Es bleibt relativ k\u00fchl und windig. Die Gefahr von Lawinen wird \u00e4hnlich bleiben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-21T16:00:00+00:00",
+            "endTime": "2026-03-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-20T16:00:00+00:00",
+        "endTime": "2026-03-21T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Samstag ist es meist bew\u00f6lkt und vielerorts neblig. Unterhalb einer H\u00f6henlage von etwa 1200 m f\u00e4llt zeitweise leichter Schnee und leichter Regen. Die Niederschlagsmengen werden gering sein. Leichter bis m\u00e4\u00dfiger Wind aus Ost. Die Temperaturen liegen bei -1 \u00b0C in 1500 m und -8 \u00b0C in 2500 m H\u00f6he."
+      }
+    }
+  ]
+}

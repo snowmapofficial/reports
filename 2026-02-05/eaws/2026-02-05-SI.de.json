@@ -1,0 +1,476 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "In den Bergen ist in den letzten beiden Tagen oberhalb von etwa 1500 m eine betr\u00e4chtliche Menge Neuschnee gefallen. In tieferen Lagen hat es teilweise geschneit (Nassschnee) und teilweise geregnet. Gef\u00e4hrlicher sind die Stellen, an denen S\u00fcdwinde gro\u00dfe Schneeverwehungen aufget\u00fcrmt haben. In schattigen Lagen liegt eine Schwachschicht bis tief in die Schneedecke hinein.\nSpontane Lawinenabg\u00e4nge sind nach wie vor m\u00f6glich, eventuell auch gr\u00f6\u00dfere. Gleitschneelawinen sind m\u00f6glich. Von einem Besuch des Hochgebirges wird bei den derzeitigen Verh\u00e4ltnissen abgeraten!",
+        "highlights": "Gro\u00dfe Neuschneemengen, Triebschneeansammlungen und eine Schwachschicht in der Altschneedecke."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "N",
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NW",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NW",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "N",
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "d3719f6d-95ec-4bb1-b9b8-61bbfaba2810",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-05"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1",
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "high",
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "highlights": "Die derzeitige Schneedecke ist ungew\u00f6hnlich und erfordert besondere Aufmerksamkeit und Vorsicht!",
+      "lang": "de",
+      "publicationTime": "2026-02-05T10:51:22+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die schwache Schneedecke der vorangegangenen Schneef\u00e4lle hat eine gr\u00f6\u00dfere Schneemenge erhalten, und der Neuschnee ist nur schlecht auf dem alten Untergrund verankert. In der letzten zweit\u00e4gigen Schneepisode fielen im Hochgebirge 70-100 cm Neuschnee, m\u00f6glicherweise mehr als ein Meter. S\u00fcdwinde haben an den Leeseiten der Grate neue gro\u00dfe Verwehungen entstehen lassen. In der Altschneedecke sind tiefe und anhaltende Schwachschichten vorhanden. Die Schneedecke ist destabilisiert."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Bedingungen werden auch in den kommenden Tagen schwierig bleiben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-05T16:00:00+00:00",
+            "endTime": "2026-02-06T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-02-04T16:00:00+00:00",
+        "endTime": "2026-02-05T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Bew\u00f6lkt, einige Schneeschauer m\u00f6glich. \u00dcberwiegend leichter Ostwind. Die Temperaturen liegen in 1500 m um 0 \u00b0C, in 2500 m um -5 \u00b0C."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "In den Bergen ist in den letzten beiden Tagen oberhalb von etwa 1500 m eine betr\u00e4chtliche Menge Neuschnee gefallen. In tieferen Lagen hat es teilweise geschneit (Nassschnee) und teilweise geregnet. Gef\u00e4hrlicher sind die Stellen, an denen der S\u00fcdwind gro\u00dfe Schneeverwehungen gebildet hat. Spontane Lawinenkegel sind m\u00f6glich. Gleitschneelawinen sind m\u00f6glich. Die aktuellen Bedingungen in den Bergen sind anspruchsvoll.",
+        "highlights": "Neuschnee, Triebschnee und Schwachschichten in der Schneedecke im Hochgebirge"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "N",
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NW",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NW",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "N",
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "cc149d0e-9c2d-437b-b1c0-ddbbbf7fd992",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-05"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1",
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "highlights": "Die derzeitige Schneedecke ist ungew\u00f6hnlich und erfordert besondere Aufmerksamkeit und Vorsicht!",
+      "lang": "de",
+      "publicationTime": "2026-02-05T10:51:22+00:00",
+      "regions": [
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die schwache Schneedecke der vorangegangenen Schneef\u00e4lle hat eine gr\u00f6\u00dfere Schneemenge erhalten, und der Neuschnee ist schlecht auf dem alten Untergrund verankert. W\u00e4hrend der letzten zweit\u00e4gigen Schneef\u00e4lle fielen im Hochgebirge etwa 50 cm Neuschnee, lokal auch mehr. S\u00fcdwinde haben an den Leeseiten der Grate neue gro\u00dfe Verwehungen gebildet. In der Altschneedecke sind tiefe und anhaltende Schwachschichten vorhanden. Die Schneedecke ist vielerorts destabilisiert."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Bedingungen werden auch in den kommenden Tagen schwierig bleiben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-05T16:00:00+00:00",
+            "endTime": "2026-02-06T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-02-04T16:00:00+00:00",
+        "endTime": "2026-02-05T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Bew\u00f6lkt, einige Schneeschauer m\u00f6glich. \u00dcberwiegend leichter Ostwind. Die Temperaturen liegen in 1500 m um 0 \u00b0C, in 2500 m um -5 \u00b0C."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "In den Bergen ist in den letzten beiden Tagen oberhalb von etwa 1500 m eine betr\u00e4chtliche Menge Neuschnee gefallen. In tieferen Lagen hat es teilweise geschneit (Nassschnee) und teilweise geregnet. Der Wind aus S\u00fcd und S\u00fcdost hat auf der Leeseite Schneeverwehungen entstehen lassen, die gef\u00e4hrlich sein k\u00f6nnen.",
+        "highlights": "Mehr Neuschnee und Triebschneeansammlungen in den h\u00f6chsten Lagen der Mittelgebirge"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "NE",
+            "E",
+            "NW",
+            "SE",
+            "W",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "E",
+            "NW",
+            "W",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "NE",
+            "E",
+            "NW",
+            "SE",
+            "W",
+            "N"
+          ],
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "1e1ec42f-8c1d-4342-b1bc-294ac985f1b1",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-05"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "highlights": "Vermehrte Neuschneemengen in den h\u00f6chsten Lagen der Mittelgebirge, Triebschneeansammlungen",
+      "lang": "de",
+      "publicationTime": "2026-02-05T10:51:22+00:00",
+      "regions": [
+        {
+          "regionID": "SI-9",
+          "name": "S\u00fcdliche Julische Voralpen"
+        },
+        {
+          "regionID": "SI-11",
+          "name": "\u00d6stliche Julische Voralpen"
+        },
+        {
+          "regionID": "SI-16",
+          "name": "Javorniker Berge und Schneeberg-Plateau"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die meist sp\u00e4rliche Altschneedecke erhielt oberhalb von etwa 1500 m H\u00f6he 50-60 cm Neuschnee, lokal auch mehr, vor allem im S\u00fcden des Landes. Winde aus S\u00fcd und S\u00fcdost haben an den Leeseiten der Grate Verwehungen gebildet."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Situation wird auch in den kommenden Tagen \u00e4hnlich sein.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-02-05T16:00:00+00:00",
+            "endTime": "2026-02-06T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-02-04T16:00:00+00:00",
+        "endTime": "2026-02-05T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Bew\u00f6lkt, einige Schneeschauer m\u00f6glich. \u00dcberwiegend leichter Ostwind. Die Temperaturen liegen in 1500 m um 0 \u00b0C, in 2500 m um -5 \u00b0C."
+      }
+    }
+  ]
+}

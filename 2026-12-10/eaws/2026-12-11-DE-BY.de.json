@@ -1,0 +1,476 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist in den Expositionen Nordwest \u00fcber Nord bis S\u00fcdost oberhalb 1600 m gro\u00df (Stufe 4), sonst niedriger. Der Neuschnee ist das Hauptproblem. Schneebrettlawinen k\u00f6nnen sich vor allem an neuschneereichen, eingefrachteten Steilh\u00e4ngen der Hochlagen von selbst l\u00f6sen. Spontane Lockerschneelawinen sind aus dem felsdurchsetzten Steilgel\u00e4nde zu erwarten. Einzelne Wintersportler k\u00f6nnen Schneebrettlawinen sehr leicht ausl\u00f6sen. Dies besonders oberhalb 1600 m im nord- und ostseitigen kammnahen Steilgel\u00e4nde aber auch kammfern sowie in Rinnen und Mulden. Lawinen k\u00f6nnen gro\u00df werden und exponierte Verkehrswege gef\u00e4hrden, wenn tieferliegende Schwachschichten in der Altschneedecke gest\u00f6rt werden. Ein ausgepr\u00e4gtes Altschneeproblem findet sich schattseitig oberhalb 1800 m.\n\nAuf glattem Untergrund, zum Beispiel an steilen Wiesenh\u00e4ngen steigt die Gefahr durch Gleitschneelawinen an. Diese l\u00f6sen sich von selbst und sind in allen Expositionen zu erwarten. Gleitschneelawinen k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "Neuschneemengen f\u00fcr gro\u00dfe Lawinenabg\u00e4nge werden erreicht."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "NE",
+            "N",
+            "SE",
+            "SW",
+            "S",
+            "E",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "N",
+            "E",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "NE",
+            "N",
+            "SE",
+            "SW",
+            "S",
+            "E",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "9d50592b-5dc3-4c67-bf07-0389a6604a14",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-11",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07",
+              "2026-12-08",
+              "2026-12-09",
+              "2026-12-10"
+            ],
+            "dangerRatings": {
+              "DE-BY-30": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable"
+              ],
+              "DE-BY-60": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-12": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/WerdenfelserAlpen-2026-12-10-lolaSimpleObservation-7ac52734-28c2-4738-a39b-c7f2097bd7b4.jpeg",
+              "copyright": "Lawinenwarnzentrale",
+              "date": "2026-12-10",
+              "microRegionId": "DE-BY-30",
+              "locationName": "Schneefall und Wind, Zugspitzplatt, 2550 m"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "high",
+                  "N": "high",
+                  "NE": "high",
+                  "NW": "high",
+                  "S": "considerable",
+                  "SE": "high",
+                  "SW": "considerable",
+                  "W": "considerable"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "moderate",
+                  "N": "moderate",
+                  "NE": "moderate",
+                  "NW": "moderate",
+                  "S": "moderate",
+                  "SE": "moderate",
+                  "SW": "moderate",
+                  "W": "moderate"
+                }
+              },
+              "elevationLow": "1600"
+            }
+          ]
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "high",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-10T16:23:36+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der Neuschnee f\u00e4llt mit starkem Wind aus westlichen Richtungen. In eingefrachteten Bereichen der Hochlagen haben sich bis zu zwei Meter Schnee abgelagert. Neu- und Triebschnee liegen nordseitig auf aufbauend umgewandeltem Schnee oder Oberfl\u00e4chenreif und sind st\u00f6ranf\u00e4llig. Tiefer in der Schneedecke finden sich stellenweise Schichten aus gro\u00dfen, kantigen Kristallen. S\u00fcdseitig liegt der Schnee in tieferen Lagen auf dem aperen Boden und wird von unten zunehmend feucht."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinenlage bleibt \u00fcbers Wochenende angespannt.",
+          "validTime": {
+            "startTime": "2026-12-11T16:00:00+00:00",
+            "endTime": "2026-12-12T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-12-10T16:00:00+00:00",
+        "endTime": "2026-12-11T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist in den Expositionen Nordwest \u00fcber Nord bis Ost oberhalb 1600 m erheblich, ansonsten m\u00e4\u00dfig. Der Neuschnee ist das Hauptproblem. Einzelne Wintersportler k\u00f6nnen Schneebrettlawinen im kammnahen Steilgel\u00e4nde, in Rinnen und Mulden besonders nord- und ostseitig oberhalb ca. 1600 m sehr leicht ausl\u00f6sen. Lockerschneelawinen sind aus dem felsdurchsetzten Steilgel\u00e4nde aller Expositionen zu erwarten. Lawinen erreichen mittlere Gr\u00f6\u00dfe.\n\nAn steilen Wiesenh\u00e4ngen steigt die Gefahr durch Gleitschneelawinen an. Diese l\u00f6sen sich von selbst und sind in allen Expositionen zu erwarten. Gleitschneelawinen k\u00f6nnen vereinzelt mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "Achtung: Schneebrettgefahr!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "NE",
+            "N",
+            "SE",
+            "SW",
+            "S",
+            "E",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "NE",
+            "N",
+            "SE",
+            "SW",
+            "S",
+            "E",
+            "W",
+            "NW"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "24c88263-f097-4161-a2b2-f0d8f23e18d7",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-11",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07",
+              "2026-12-08",
+              "2026-12-09",
+              "2026-12-10"
+            ],
+            "dangerRatings": {
+              "DE-BY-41": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low"
+              ],
+              "DE-BY-52": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low"
+              ],
+              "DE-BY-51": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low"
+              ],
+              "DE-BY-11": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "DE-BY-43": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low"
+              ],
+              "DE-BY-20": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "DE-BY-42": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-10-laDokDetailedObservations-86fe578b-a6c1-41f4-8957-a30b3738fdac.jpeg",
+              "copyright": "Lawinenwarnzentrale",
+              "date": "2026-12-10",
+              "microRegionId": "DE-BY-11",
+              "locationName": "Risse beim Spuren, 1600 m, S\u00fcd"
+            },
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-10-laDokDetailedObservations-cd3f97e2-391a-4ab1-8253-5482050688d5.jpg",
+              "copyright": "Lawinenwarnzentrale",
+              "date": "2026-12-10",
+              "microRegionId": "DE-BY-52",
+              "locationName": "Schneelage, Winklmoosalm"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "considerable",
+                  "N": "considerable",
+                  "NE": "considerable",
+                  "NW": "considerable",
+                  "S": "moderate",
+                  "SE": "considerable",
+                  "SW": "moderate",
+                  "W": "moderate"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "moderate",
+                  "N": "moderate",
+                  "NE": "moderate",
+                  "NW": "moderate",
+                  "S": "moderate",
+                  "SE": "moderate",
+                  "SW": "moderate",
+                  "W": "moderate"
+                }
+              },
+              "elevationLow": "1600"
+            }
+          ]
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-10T16:23:36+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der Neuschnee f\u00e4llt mit starkem Wind aus westlichen Richtungen. In eingefrachteten Bereichen hat sich bis zu einem Meter Schnee abgelagert. Neu- und Triebschnee liegen nordseitig auf aufbauend umgewandeltem Schnee oder stellenweise Oberfl\u00e4chenreif und sind st\u00f6ranf\u00e4llig. S\u00fcdseitig liegt der Schnee in tieferen Lagen auf dem aperen Boden und wird von unten zunehmend feucht."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinenlage bleibt \u00fcbers Wochenende angespannt.",
+          "validTime": {
+            "startTime": "2026-12-11T16:00:00+00:00",
+            "endTime": "2026-12-12T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-12-10T16:00:00+00:00",
+        "endTime": "2026-12-11T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Gro\u00dfe Lawinen sind zu erwarten."
+    }
+  }
+}

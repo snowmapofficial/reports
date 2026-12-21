@@ -1,0 +1,709 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Lawinen k\u00f6nnen im Altschnee ausgel\u00f6st werden und gro\u00df werden. Dies bereits durch einzelne Wintersportler. Die Gefahrenstellen liegen besonders an West-, Nord- und Osth\u00e4ngen oberhalb von rund 2000 m sowie an allen Expositionen in der H\u00f6he. Vorsicht vor allem an \u00dcberg\u00e4ngen von wenig zu viel Schnee. Wummger\u00e4usche k\u00f6nnen auf die Gefahr hinweisen. Fernausl\u00f6sungen sind m\u00f6glich. In der Sturzbahn k\u00f6nnen Lawinen den nassen Schnee mitrei\u00dfen. Dies verl\u00e4ngert die Auslaufstrecken der Lawinen. <br/> <br/> Die n\u00e4chtliche Abstrahlung ist stark eingeschr\u00e4nkt. Es sind unterhalb von rund 2200 m einzelne kleine und vereinzelt mittlere nasse Lawinen m\u00f6glich.",
+        "highlights": "Vorsicht vor schwachem Altschnee und Nassschnee."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "E",
+            "NW",
+            "W",
+            "N",
+            "NE"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "frequency": "some",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "E",
+            "SE",
+            "W",
+            "S",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "f311c45a-fad8-4e5c-a7ea-414c541cd416",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-02"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1",
+            "DP10"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-02-01-02-01",
+          "name": "Goldberggruppe S\u00fcd"
+        },
+        {
+          "regionID": "AT-02-01-02-02",
+          "name": "Sadniggruppe"
+        },
+        {
+          "regionID": "AT-02-02",
+          "name": "Schobergruppe Ost"
+        },
+        {
+          "regionID": "AT-02-03-01-01",
+          "name": "Ankogel- Hochalmgruppe"
+        },
+        {
+          "regionID": "AT-02-03-02",
+          "name": "Hafnergruppe"
+        },
+        {
+          "regionID": "AT-02-01-01",
+          "name": "Glocknergruppe Pasterze"
+        },
+        {
+          "regionID": "AT-07-14-01",
+          "name": "Kaunergrat"
+        },
+        {
+          "regionID": "AT-07-23-02",
+          "name": "Zillertaler Alpen Nordwest"
+        },
+        {
+          "regionID": "AT-07-23-01",
+          "name": "Zillertaler Alpen Nordost"
+        },
+        {
+          "regionID": "AT-07-09",
+          "name": "Grieskogelgruppe"
+        },
+        {
+          "regionID": "AT-07-26-02",
+          "name": "Goldried"
+        },
+        {
+          "regionID": "AT-07-26-01",
+          "name": "Glocknergruppe S\u00fcd"
+        },
+        {
+          "regionID": "AT-07-13",
+          "name": "Samnaungruppe"
+        },
+        {
+          "regionID": "AT-07-15",
+          "name": "Tuxer Alpen West"
+        },
+        {
+          "regionID": "AT-07-16",
+          "name": "Tuxer Alpen Ost"
+        },
+        {
+          "regionID": "AT-07-19",
+          "name": "Glockturmgruppe"
+        },
+        {
+          "regionID": "AT-07-29-01",
+          "name": "Karnische Alpen Osttirol"
+        },
+        {
+          "regionID": "AT-07-20",
+          "name": "Wei\u00dfkugelgruppe"
+        },
+        {
+          "regionID": "AT-07-17-02",
+          "name": "Kitzb\u00fcheler Alpen Brixental"
+        },
+        {
+          "regionID": "AT-07-17-01",
+          "name": "Kitzb\u00fcheler Alpen Wildsch\u00f6nau"
+        },
+        {
+          "regionID": "AT-07-21",
+          "name": "Gurgler Gruppe"
+        },
+        {
+          "regionID": "AT-07-22",
+          "name": "Stubaier Alpen Mitte"
+        },
+        {
+          "regionID": "AT-07-24",
+          "name": "Venedigergruppe S\u00fcd"
+        },
+        {
+          "regionID": "AT-07-25",
+          "name": "Las\u00f6rlinggruppe"
+        },
+        {
+          "regionID": "AT-07-27",
+          "name": "Deferegger Alpen Ost"
+        },
+        {
+          "regionID": "AT-07-28",
+          "name": "Schobergruppe West"
+        },
+        {
+          "regionID": "AT-07-14-04",
+          "name": "Kalkk\u00f6gel"
+        },
+        {
+          "regionID": "AT-07-14-05",
+          "name": "Serleskamm"
+        },
+        {
+          "regionID": "AT-07-14-02",
+          "name": "K\u00fchtai - Geigenkamm"
+        },
+        {
+          "regionID": "AT-07-14-03",
+          "name": "Sellrain - Alpeiner Berge"
+        },
+        {
+          "regionID": "IT-32-BZ-20",
+          "name": "Sextner Dolomiten"
+        },
+        {
+          "regionID": "IT-32-BZ-04-02",
+          "name": "Ratschings"
+        },
+        {
+          "regionID": "IT-32-BZ-04-01",
+          "name": "Stubaier Alpen S\u00fcd"
+        },
+        {
+          "regionID": "IT-32-BZ-07-01",
+          "name": "Hinteres Passeiertal"
+        },
+        {
+          "regionID": "IT-32-BZ-07-02",
+          "name": "Texelgruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-18-02",
+          "name": "Gr\u00f6dner Dolomiten"
+        },
+        {
+          "regionID": "IT-32-BZ-18-01",
+          "name": "L\u00fcsner Berge"
+        },
+        {
+          "regionID": "IT-32-BZ-05-03",
+          "name": "Hinteres Ahrntal"
+        },
+        {
+          "regionID": "IT-32-BZ-05-02",
+          "name": "Zillertaler Alpen S\u00fcd"
+        },
+        {
+          "regionID": "IT-32-BZ-05-01",
+          "name": "Pfitsch"
+        },
+        {
+          "regionID": "IT-32-BZ-01-02",
+          "name": "Sesvenna Gruppe S\u00fcd"
+        },
+        {
+          "regionID": "IT-32-BZ-03",
+          "name": "Schnalser Kamm"
+        },
+        {
+          "regionID": "IT-32-BZ-01-01",
+          "name": "Sesvenna Gruppe Nord"
+        },
+        {
+          "regionID": "IT-32-BZ-06",
+          "name": "Saldurn-Mastaun Kamm"
+        },
+        {
+          "regionID": "IT-32-BZ-08-01",
+          "name": "Hirzergruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-09",
+          "name": "Pfunderer Berge West"
+        },
+        {
+          "regionID": "IT-32-BZ-08-02",
+          "name": "Jakobspitzegruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-10",
+          "name": "Pfunderer Berge Ost"
+        },
+        {
+          "regionID": "IT-32-BZ-11",
+          "name": "Durreckgruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-02-01",
+          "name": "Langtaufers"
+        },
+        {
+          "regionID": "IT-32-BZ-12",
+          "name": "Rieserfernergruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-13",
+          "name": "Deferegger Alpen West"
+        },
+        {
+          "regionID": "IT-32-BZ-14",
+          "name": "Ortlergruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-15",
+          "name": "Ultental"
+        },
+        {
+          "regionID": "IT-32-BZ-02-02",
+          "name": "Planeilerberge"
+        },
+        {
+          "regionID": "IT-32-BZ-19",
+          "name": "Pragser Dolomiten"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Schattenh\u00e4nge: In der Altschneedecke sind vor allem an West-, Nord- und Osth\u00e4ngen ausgepr\u00e4gte Schwachschichten vorhanden. <br/> <br/> Die Schneeoberfl\u00e4che gefriert nur knapp. Die Wetterbedingungen f\u00fchrten unterhalb von rund 2200 m zu einer Durchn\u00e4ssung der Schneedecke."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD K\u00e4rnten",
+          "website": "https://lawinenwarndienst.ktn.gv.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Schwachen Altschnee vorsichtig beurteilen. Leichter Anstieg der Gefahr von nassen Lawinen mit der tageszeitlichen Erw\u00e4rmung und der Sonneneinstrahlung.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-02T16:00:00+00:00",
+            "endTime": "2026-03-03T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-01T16:00:00+00:00",
+        "endTime": "2026-03-02T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Lawinen k\u00f6nnen im Altschnee ausgel\u00f6st werden und an West-, Nord- und Osth\u00e4ngen recht gro\u00df werden. Dies teilweise schon durch einzelne Wintersportler. Die Gefahrenstellen liegen vor allem oberhalb von rund 2000 m. Vorsicht vor allem an \u00dcberg\u00e4ngen von wenig zu viel Schnee wie z.B. bei der Einfahrt in Rinnen und Mulden. In der Sturzbahn k\u00f6nnen Lawinen den nassen Schnee mitrei\u00dfen. Dies verl\u00e4ngert die Auslaufstrecken der Lawinen. <br/> <br/> Die n\u00e4chtliche Abstrahlung ist stark eingeschr\u00e4nkt. Es sind unterhalb von rund 2200 m einzelne kleine und vereinzelt mittlere nasse Lawinen m\u00f6glich.",
+        "highlights": "Schwacher Altschnee und Nassschnee sind die Hauptgefahr."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "E",
+            "NW",
+            "W",
+            "N",
+            "NE"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "E",
+            "SE",
+            "W",
+            "S",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "360015ce-9344-469f-957d-744fa2c1b27d",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-02"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1",
+            "DP10"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-02-03-01-02",
+          "name": "Reisseckgruppe"
+        },
+        {
+          "regionID": "AT-02-09",
+          "name": "Kreuzeckgruppe"
+        },
+        {
+          "regionID": "AT-02-14",
+          "name": "Karnische Alpen Lesachtal"
+        },
+        {
+          "regionID": "AT-02-10",
+          "name": "Gailtaler Alpen West"
+        },
+        {
+          "regionID": "AT-02-15-01",
+          "name": "Karnische Alpen Pl\u00f6ckenpass"
+        },
+        {
+          "regionID": "AT-07-29-02",
+          "name": "Lienzer Dolomiten"
+        },
+        {
+          "regionID": "AT-07-29-03",
+          "name": "Kreuzeckgruppe Osttirol"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Schattenh\u00e4nge: In der Altschneedecke sind vor allem an West-, Nord- und Osth\u00e4ngen ausgepr\u00e4gte Schwachschichten vorhanden. Dies besonders oberhalb von rund 2000 m. <br/> <br/> Die Schneeoberfl\u00e4che gefriert nur knapp. Die Wetterbedingungen f\u00fchrten unterhalb von rund 2200 m zu einer Durchn\u00e4ssung der Schneedecke."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD K\u00e4rnten",
+          "website": "https://lawinenwarndienst.ktn.gv.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Schwachen Altschnee beachten. Leichter Anstieg der Gefahr von nassen Lawinen mit der tageszeitlichen Erw\u00e4rmung und der Sonneneinstrahlung.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-02T16:00:00+00:00",
+            "endTime": "2026-03-03T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-01T16:00:00+00:00",
+        "endTime": "2026-03-02T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die n\u00e4chtliche Abstrahlung ist stark eingeschr\u00e4nkt. Es sind unterhalb von rund 2000 m nur noch vereinzelt meist kleine nasse Lawinen m\u00f6glich. <br/> <br/> Zudem k\u00f6nnen sehr vereinzelt Lawinen auch im Altschnee ausgel\u00f6st werden und mittlere Gr\u00f6\u00dfe erreichen. Dies vereinzelt schon durch einzelne Wintersportler, besonders in der H\u00f6he an Nordwest-, Nord- und Nordosth\u00e4ngen. In der Sturzbahn k\u00f6nnen Lawinen den nassen Schnee mitrei\u00dfen. Dies verl\u00e4ngert die Auslaufstrecken der Lawinen.",
+        "highlights": "Schwachen Altschnee und Nassschnee beachten."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "1900"
+          },
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "E",
+            "SE",
+            "SW",
+            "W",
+            "S"
+          ],
+          "avalancheSize": 1,
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "27bbd779-6f13-4530-82b6-b217ec631769",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-02"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP10",
+            "DP1"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1900"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1900"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-02-04-01",
+          "name": "Nockberge Mitte"
+        },
+        {
+          "regionID": "AT-02-04-02",
+          "name": "Nockberge S\u00fcd"
+        },
+        {
+          "regionID": "AT-02-19",
+          "name": "Karawanken Ost"
+        },
+        {
+          "regionID": "AT-02-18",
+          "name": "Karawanken Mitte"
+        },
+        {
+          "regionID": "AT-02-12-02",
+          "name": "Goldeckgruppe"
+        },
+        {
+          "regionID": "AT-02-12-01",
+          "name": "Gailtaler Alpen Ost"
+        },
+        {
+          "regionID": "AT-02-17",
+          "name": "Karawanken West"
+        },
+        {
+          "regionID": "AT-02-16",
+          "name": "Karnische Alpen Oisternig"
+        },
+        {
+          "regionID": "AT-02-11",
+          "name": "Gailtaler Alpen Mitte"
+        },
+        {
+          "regionID": "AT-02-15-02",
+          "name": "Karnische Alpen Nassfeld"
+        },
+        {
+          "regionID": "AT-02-13",
+          "name": "Villacher Alpe"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneeoberfl\u00e4che gefriert kaum. Die Wetterbedingungen f\u00fchrten zu einer Durchn\u00e4ssung der Schneedecke. <br/> <br/> Schattenh\u00e4nge: In der Altschneedecke sind an West-, Nord- und Osth\u00e4ngen ausgepr\u00e4gte Schwachschichten vorhanden. Dies besonders in der H\u00f6he."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD K\u00e4rnten",
+          "website": "https://lawinenwarndienst.ktn.gv.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Leichter Anstieg der Gefahr von nassen Lawinen mit der tageszeitlichen Erw\u00e4rmung und der Sonneneinstrahlung.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-02T16:00:00+00:00",
+            "endTime": "2026-03-03T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-01T16:00:00+00:00",
+        "endTime": "2026-03-02T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Es sind nur noch vereinzelt meist kleine nasse Lawinen m\u00f6glich. Dies vor allem an sehr steilen H\u00e4ngen. Die Auslaufbereiche sollten beachtet werden.",
+        "highlights": "Geringe Lawinengefahr."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "W",
+            "S",
+            "SE"
+          ],
+          "avalancheSize": 1,
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "7bf7ec83-d39c-47b9-b606-3e70ce503d8e",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-02"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP10",
+            "DP1"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-02-05-02",
+          "name": "Gurktaler Alpen S\u00fcd"
+        },
+        {
+          "regionID": "AT-02-06-02",
+          "name": "Saualpe S\u00fcd"
+        },
+        {
+          "regionID": "AT-02-05-01",
+          "name": "Gurktaler Alpen Mitte"
+        },
+        {
+          "regionID": "AT-02-08",
+          "name": "Koralpe West"
+        },
+        {
+          "regionID": "AT-02-07",
+          "name": "Packalpe"
+        },
+        {
+          "regionID": "AT-02-06-01",
+          "name": "Saualpe Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die n\u00e4chtliche Abstrahlung ist stark eingeschr\u00e4nkt. Die Wetterbedingungen f\u00fchrten zu einer Durchn\u00e4ssung der Schneedecke. In der Altschneedecke sind an Nordwest-, Nord- und Nordosth\u00e4ngen vereinzelt st\u00f6ranf\u00e4llige Schwachschichten vorhanden."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD K\u00e4rnten",
+          "website": "https://lawinenwarndienst.ktn.gv.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Geringe Lawinengefahr.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-02T16:00:00+00:00",
+            "endTime": "2026-03-03T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-01T16:00:00+00:00",
+        "endTime": "2026-03-02T16:00:00+00:00"
+      }
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 1600 m erheblich, unterhalb davon m\u00e4\u00dfig.\nGleitschnee ist das Hauptproblem. Gleitschneelawinen l\u00f6sen sich an H\u00e4ngen mit glattem Untergrund von selbst. Am Allg\u00e4uer Hauptkamm k\u00f6nnen sie vereinzelt gro\u00df werden, ansonsten erreichen sie mittlere Gr\u00f6\u00dfe.\nZudem ist Nassschnee problematisch. Feuchte und nasse Lockerschnee- und Schneebrettlawinen l\u00f6sen sich vor allem sonnseitig aus sehr steilem Gel\u00e4nde von selbst. Sie bleiben meist klein.\nIn der H\u00f6he ist daneben schattseitig schwacher Altschnee zu beachten. Schneebrettlawinen k\u00f6nnen durch gro\u00dfe Zusatzbelastung ausgel\u00f6st werden und gro\u00df werden.",
+        "highlights": "Auch Nass- und Altschneeproblem sind zu beachten."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "N",
+            "SE",
+            "SW",
+            "W",
+            "NE",
+            "NW",
+            "E",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "N",
+            "SE",
+            "SW",
+            "W",
+            "NE",
+            "NW",
+            "E",
+            "S"
+          ],
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "SW",
+            "W",
+            "E",
+            "S"
+          ],
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "W",
+            "NE",
+            "NW",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "fe4f8063-2f25-410f-95c3-8d024e284773",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-16",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-09",
+              "2026-12-10",
+              "2026-12-11",
+              "2026-12-12",
+              "2026-12-13",
+              "2026-12-14",
+              "2026-12-15"
+            ],
+            "dangerRatings": {
+              "DE-BY-41": [
+                "low",
+                "low",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-30": [
+                "moderate",
+                "considerable",
+                "high",
+                "high",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-52": [
+                "low",
+                "low",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-51": [
+                "low",
+                "low",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-60": [
+                "moderate",
+                "moderate",
+                "high",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-12": [
+                "moderate",
+                "considerable",
+                "high",
+                "high",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-11": [
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-43": [
+                "low",
+                "low",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-20": [
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "DE-BY-42": [
+                "low",
+                "low",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-15-lolaSimpleObservation-6458bfbf-132e-4084-b9e5-41cbb3140025.jpg",
+              "copyright": "W. Bartels",
+              "date": "2026-12-15",
+              "microRegionId": "DE-BY-60",
+              "locationName": "Reiteralm"
+            },
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-15-lolaSimpleObservation-f3c30cd4-3c27-414e-ac96-80734c1cc8a3.jpeg",
+              "copyright": "C. Mosmang",
+              "date": "2026-12-15",
+              "microRegionId": "DE-BY-12",
+              "locationName": "Seek\u00f6pfle"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "considerable",
+                  "N": "considerable",
+                  "NE": "considerable",
+                  "NW": "considerable",
+                  "S": "considerable",
+                  "SE": "considerable",
+                  "SW": "considerable",
+                  "W": "considerable"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "moderate",
+                  "N": "moderate",
+                  "NE": "moderate",
+                  "NW": "moderate",
+                  "S": "moderate",
+                  "SE": "moderate",
+                  "SW": "moderate",
+                  "W": "moderate"
+                }
+              },
+              "elevationLow": "1600"
+            }
+          ]
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-15T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneedeckenbasis ist bis weit hinauf nass. An H\u00e4ngen mit glattem Untergrund gleitet die Schneedecke vor allem dort, wo sie m\u00e4chtig ist. An der Oberfl\u00e4che bildet sich \u00fcber Nacht vielerorts eine d\u00fcnne Schmelzkruste, die in der Sonne bald wieder aufweicht. Warme Temperaturen und Sonne f\u00fchren zu einem Setzungsimpuls und vor allem in felsdurchsetztem Steilgel\u00e4nde zu Festigkeitsverlusten durch Schmelzprozesse. Nordseitig sind in h\u00f6heren Lagen bodennah Schichten aus gro\u00dfen, kantigen Kristallen erhalten geblieben."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Langsamer R\u00fcckgang der Lawinengefahr.",
+          "validTime": {
+            "startTime": "2026-12-16T16:00:00+00:00",
+            "endTime": "2026-12-17T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-15T16:00:00+00:00",
+        "endTime": "2026-12-16T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Die Gleitschneeaktivit\u00e4t ist hoch."
+    }
+  }
+}

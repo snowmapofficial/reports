@@ -1,0 +1,412 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr steigt oberhalb von 1400 m im Tagesverlauf von m\u00e4\u00dfig auf erheblich. Unterhalb davon ist sie gering. Am Vormittag ist in mittleren Lagen Gleitschnee das Hauptproblem. Kleine und mittlere Gleitschneelawinen l\u00f6sen sich an wenigen Steilh\u00e4ngen mit glattem Untergrund spontan von selbst. Der Aufenthalt unter Gleitschneem\u00e4ulern sollte gemieden werden.\n\nMit der Sonneneinstrahlung nimmt die Gleitschneeaktivit\u00e4t sonnseitig zu und aus extrem steilem Gel\u00e4nde sind dann auch nasse Lockerschneelawinen bis zu mittlerer Gr\u00f6\u00dfe zu erwarten.\n\nDaneben ist oberhalb von 1500 m schwacher Altschnee problematisch. Mit gro\u00dfer Zusatzbelastung k\u00f6nnen in den Expositionen West \u00fcber Nord bis Ost vereinzelt auch gro\u00dfe Schneebrettlawinen ausgel\u00f6st werden. Vorsicht vor allem an \u00dcbergangsbereichen von wenig zu viel Schnee.",
+        "highlights": "Mit der tageszeitlichen Erw\u00e4rmung steigt die Lawinengefahr in h\u00f6heren Lagen auf erheblich."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "N",
+            "NE",
+            "E",
+            "NW",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "N",
+            "NE",
+            "E",
+            "NW",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "W",
+            "N",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "E",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "E",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "W",
+            "N",
+            "NW",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "8296ddd3-abbd-4b4e-bac1-266a27a83612",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-26"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-25T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der viele Schnee der vergangenen Woche liegt in h\u00f6heren Lagen auf einem schwachen Altschneefundament. Oberfl\u00e4chlich gefriert er \u00fcber Nacht meist tragf\u00e4hig, in der Sonne weicht er tags\u00fcber schnell wieder auf. Die Durchfeuchtung schreitet dann voran. Bis weit in hohe Lagen hinauf ist die Schneedecke ansonsten schwach feucht, in mittleren Lagen ist sie teils bis zum Boden v\u00f6llig durchn\u00e4sst. In Schattenh\u00e4ngen h\u00f6herer Lagen sind tiefer in der Schneedecke kantige Kristalle zu finden."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Weiterhin Fr\u00fchjahrsverh\u00e4ltnisse mit inkludiertem Altschneeproblem.",
+          "validTime": {
+            "startTime": "2026-02-26T16:00:00+00:00",
+            "endTime": "2026-02-27T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-25T16:00:00+00:00",
+        "endTime": "2026-02-26T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb von 1500 m m\u00e4\u00dfig, unterhalb davon ist sie gering. Gleit- und Nassschnee werden im Tagesverlauf zum Hauptproblem. Schon \u00fcber Nacht und vormittags l\u00f6sen sich kleine und mittlere Gleitschneelawinen vereinzelt an Steilh\u00e4ngen mit glattem Untergrund von selbst. Mit der Sonneneinstrahlung nimmt die Gleitschneeaktivit\u00e4t zu und aus extrem steilem Gel\u00e4nde sind dann auch nasse Lockerschneelawinen bis zu mittlerer Gr\u00f6\u00dfe zu erwarten.\n\nDaneben ist oberhalb von 1500 m schwacher Altschnee problematisch. Mit gro\u00dfer Zusatzbelastung k\u00f6nnen in den Expositionen West \u00fcber Nord bis Ost vereinzelt mittlere Schneebrettlawinen ausgel\u00f6st werden. Vorsicht vor allem an \u00dcbergangsbereichen von wenig zu viel Schnee.",
+        "highlights": "Mit der Sonneneinstrahlung steigt die Lawinengefahr."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "E",
+            "N",
+            "NW",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "NE",
+            "E",
+            "N",
+            "NW",
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "E",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "E",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "W",
+            "N",
+            "NW",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "d84ac418-28fb-487e-94e6-37fc39897b21",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-26"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-25T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der Schnee der vergangenen Woche liegt in h\u00f6heren Lagen auf einem schwachen Altschneefundament. Oberfl\u00e4chlich gefriert er \u00fcber Nacht meist tragf\u00e4hig, in der Sonne weicht er tags\u00fcber schnell wieder auf. Die Durchfeuchtung schreitet dann voran. Die Schneedecke ist meist schwach feucht, teils bis zum Boden v\u00f6llig durchn\u00e4sst. In Schattenh\u00e4ngen h\u00f6herer Lagen sind tiefer in der Schneedecke kantige Kristalle zu finden."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Weiterhin Fr\u00fchjahrsverh\u00e4ltnisse mit inkludiertem Altschneeproblem.",
+          "validTime": {
+            "startTime": "2026-02-26T16:00:00+00:00",
+            "endTime": "2026-02-27T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-25T16:00:00+00:00",
+        "endTime": "2026-02-26T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Langsame Entspannung mit Nassschnee, aber: latentes Altschneeproblem!"
+    }
+  }
+}

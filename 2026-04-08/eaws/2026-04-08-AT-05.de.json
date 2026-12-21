@@ -1,0 +1,547 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr steigt unterhalb von 2500 m im Tagesverlauf rasch auf erheblich an.\nFeuchte und nasse Lockerschneelawinen und Schneebretter sind im Tagesverlauf in allen Expositionen unterhalb etwa 2500 m zu erwarten. Die Lawinen k\u00f6nnen spontan abgehen oder auch durch Wintersportler ausgel\u00f6st werden. Sie bleiben meist mittelgro\u00df, k\u00f6nnen aber an wenigen Stellen auch gro\u00df werden. An typischen H\u00e4ngen ist auch mit spontaner Gleitschneelawinenaktivit\u00e4t zu rechnen.\nAn wenigen Stellen \u00fcber 2200 m k\u00f6nnen zudem Schwachschichten im Altschnee angesprochen werden, besonders an west- \u00fcber nord- bis ostschauenden H\u00e4ngen, hochalpin auch s\u00fcdseitig. Die Gefahrenstellen daf\u00fcr sind schwer erkennbar. Schneebretter im Altschnee k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen, vereinzelt k\u00f6nnen Lawinen aber auch bis zum bodennahen Schwimmschnee durchrei\u00dfen und gro\u00df werden.",
+        "highlights": "Im Tagesverlauf steigt die Ausl\u00f6sebereitschaft von nassen Lawinen rasch an."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "E",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "upperBound": "2500"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "upperBound": "2500"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "E",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "e2338026-72ff-455a-a44e-711f3848c1a6",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-08"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "upperBound": "2500"
+          },
+          "validTimePeriod": "later"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2500"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-08T06:18:33+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-11",
+          "name": "Venedigergruppe Nord"
+        },
+        {
+          "regionID": "AT-05-10",
+          "name": "Glocknergruppe Nord"
+        },
+        {
+          "regionID": "AT-05-07",
+          "name": "Venedigergruppe Mitte"
+        },
+        {
+          "regionID": "AT-05-06",
+          "name": "Glocknergruppe Mitte"
+        },
+        {
+          "regionID": "AT-05-05",
+          "name": "Goldberggruppe Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die n\u00e4chtliche Abstrahlung ist gut. Es entsteht ein Harschdeckel, der untertags rasch wieder aufweicht. W\u00e4rme und Feuchtigkeit dringen zunehmend in die Schneedecke ein, nur in schattigen hohen und hochalpinen Lagen findet man an der Oberfl\u00e4che noch trockenen Schnee. Mittlere Lagen sind bereits verbreitet weit hinunter oder bis zum Boden durchfeuchtet. In schattigen H\u00e4ngen ab etwa 2200 m befinden sich in der Altschneedecke kantige Formen und Tiefenreif, s\u00fcdseitig ab etwa 2400 m. Br\u00fcche erfolgen am ehesten an einer der obersten Krusten und nur vereinzelt im bodennahen Schwimmschnee. Teilweise gleitet der Schnee am Boden ab."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Wenig \u00c4nderung.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-08T15:00:00+00:00",
+            "endTime": "2026-04-09T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-04-07T15:00:00+00:00",
+        "endTime": "2026-04-08T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Nacht verl\u00e4uft sternenklar. Am Mittwoch scheint meist ungetr\u00fcbt die Sonne und es herrscht ausgezeichnete Fernsicht. Im Tagesverlauf entstehen h\u00f6chstens einzelne harmlose Quellwolken. In den h\u00f6heren Lagen weht m\u00e4\u00dfiger bis lebhafter Nordwestwind mit Spitzen um 40 km/h. Temperaturen in 2000 m zwischen 0 und 4 Grad, in 3000 m um -2 Grad."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Ab etwa 2200 m herrscht m\u00e4\u00dfige Lawinengefahr, darunter steigt sie im Tagesverlauf rasch von gering auf m\u00e4\u00dfig an. Feuchte und nasse Lockerschneelawinen und Schneebretter sind im Tagesverlauf in allen Expositionen zu erwarten. Die Lawinen k\u00f6nnen spontan abgehen oder auch durch Wintersportler ausgel\u00f6st werden. Sie bleiben meist klein bis mittelgro\u00df. An typischen H\u00e4ngen ist auch mit Gleitschneelawinenaktivit\u00e4t zu rechnen.\nAn wenigen Stellen \u00fcber 2200 m k\u00f6nnen im erweiterten Nordsektor zudem Schwachschichten im Altschnee angesprochen werden, die Schneebretter k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "Im Tagesverlauf steigt die Ausl\u00f6sebereitschaft von nassen Lawinen rasch an."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NE",
+            "N"
+          ],
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NE",
+            "N"
+          ],
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "13b0e1a8-c5bd-4e77-a1c8-c70ea07a1f32",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-08"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-08T06:18:33+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-09",
+          "name": "Goldberggruppe Nord"
+        },
+        {
+          "regionID": "AT-05-08",
+          "name": "Niedere Tauern Nord"
+        },
+        {
+          "regionID": "AT-05-18",
+          "name": "Loferer und Leoganger Steinberge"
+        },
+        {
+          "regionID": "AT-05-17",
+          "name": "Steinernes Meer, Hochk\u00f6nig, Hagengebirge, G\u00f6llstock"
+        },
+        {
+          "regionID": "AT-05-16",
+          "name": "Tennengebirge, Gosaukamm"
+        },
+        {
+          "regionID": "AT-05-15",
+          "name": "Kitzb\u00fcheler Alpen Oberpinzgau"
+        },
+        {
+          "regionID": "AT-05-04",
+          "name": "Niedere Tauern Alpenhauptkamm"
+        },
+        {
+          "regionID": "AT-05-14",
+          "name": "Kitzb\u00fcheler Alpen Glemmtal"
+        },
+        {
+          "regionID": "AT-05-03",
+          "name": "Weisseck, Muhrtal"
+        },
+        {
+          "regionID": "AT-05-13",
+          "name": "Dientner Grasberge"
+        },
+        {
+          "regionID": "AT-05-02",
+          "name": "Niedere Tauern S\u00fcd"
+        },
+        {
+          "regionID": "AT-05-12",
+          "name": "Pongauer Grasberge"
+        },
+        {
+          "regionID": "AT-05-21",
+          "name": "Chiemgauer Alpen S\u00fcd"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die n\u00e4chtliche Abstrahlung ist gut. \u00dcber Nacht entsteht ein  Harschdeckel, der untertags rasch wieder aufweicht. W\u00e4rme und Feuchtigkeit dringen zunehmend in die Schneedecke ein, nur in schattigen hohen Lagen findet man an der Oberfl\u00e4che noch trockenen Schnee. Mittlere Lagen sind bereits verbreitet weit hinunter oder bis zum Boden durchfeuchtet. In schattigen H\u00e4ngen ab etwa 2200 m befinden sich in der Altschneedecke kantige Formen und Tiefenreif. Br\u00fcche erfolgen am ehesten an einer der obersten Krusten, und nur selten im bodennahen Schwimmschnee. Teilweise gleitet der Schnee am Boden ab."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Wenig \u00c4nderung.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-08T15:00:00+00:00",
+            "endTime": "2026-04-09T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-04-07T15:00:00+00:00",
+        "endTime": "2026-04-08T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Nacht verl\u00e4uft sternenklar. Am Mittwoch scheint meist ungetr\u00fcbt die Sonne und es herrscht ausgezeichnete Fernsicht. Im Tagesverlauf entstehen h\u00f6chstens einzelne harmlose Quellwolken. In den h\u00f6heren Lagen weht m\u00e4\u00dfiger bis lebhafter Nordwestwind mit Spitzen um 40 km/h. Temperaturen in 2000 m zwischen 0 und 4 Grad, in 3000 m um -2 Grad."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Im Tagesverlauf steigt die Ausl\u00f6sebereitschaft von nassen Lawinen in allen Expositionen  an. Die Lawinen k\u00f6nnen spontan abgehen oder auch durch Wintersportler ausgel\u00f6st werden, sie bleiben meist klein.\nDie Mitrei\u00df- und Absturzgefahr sollte beachtet werden.",
+        "highlights": "Im Tagesverlauf steigt die Ausl\u00f6sebereitschaft von nassen Lawinen an."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "S",
+            "SW",
+            "N",
+            "SE",
+            "W",
+            "E",
+            "NE"
+          ],
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "6248d72d-d71d-4e08-baa4-fbff406ca00d",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-08"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "low",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-08T06:18:33+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-01",
+          "name": "Nockberge"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die n\u00e4chtliche Abstrahlung ist gut. Es entsteht ein Harschdeckel, der untertags bald wieder aufweicht.  Sonne und W\u00e4rme f\u00fchren zu einer zunehmenden Durchn\u00e4ssung der Schneedecke.\nEher schneearme Schattenh\u00e4nge oberhalb von rund 1900 m: Der untere Teil der Schneedecke ist kantig aufgebaut.\nAn steilen Sonnenh\u00e4ngen in tiefen und mittleren Lagen liegt kaum Schnee."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Wenig \u00c4nderung",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-08T15:00:00+00:00",
+            "endTime": "2026-04-09T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-04-07T15:00:00+00:00",
+        "endTime": "2026-04-08T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Nacht verl\u00e4uft sternenklar. Am Mittwoch scheint meist ungetr\u00fcbt die Sonne und es herrscht ausgezeichnete Fernsicht. Im Tagesverlauf entstehen h\u00f6chstens einzelne harmlose Quellwolken. In den h\u00f6heren Lagen weht m\u00e4\u00dfiger bis lebhafter Nordwestwind mit Spitzen um 40 km/h. Temperaturen in 2000 m liegt die Temperatur zwischen 2 und 4 Grad."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Mit der Sonneneinstrahlung k\u00f6nnen im Tagesverlauf kleine nasse Lawinen aus noch nicht entladenen Lawinenstrichen spontan abgehen oder von einem Wintersportler ausgel\u00f6st werden. Vereinzelt treten auch Gleitschneelawinen auf.",
+        "highlights": "Wenige kleine nasse Lawinen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "S",
+            "SW",
+            "N",
+            "SE",
+            "W",
+            "NE",
+            "E"
+          ],
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "0141c93c-991f-4677-8e9e-2ec15664ef7c",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-08"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "low",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-08T06:18:33+00:00",
+      "regions": [
+        {
+          "regionID": "AT-05-20",
+          "name": "Untersbergstock"
+        },
+        {
+          "regionID": "AT-05-19",
+          "name": "Osterhorngruppe, Gamsfeldgruppe"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "\u00dcber Nacht entsteht ein Harschdeckel, der untertags wieder aufweicht. Darunter ist die Schneedecke verbreitet bis zum Boden feucht bis nass. Die Ausaperung schreitet weiterhin rasch voran."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Salzburg",
+          "website": "https://lawine.salzburg.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Wenig \u00c4nderung.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-04-08T15:00:00+00:00",
+            "endTime": "2026-04-09T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-04-07T15:00:00+00:00",
+        "endTime": "2026-04-08T15:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Nacht verl\u00e4uft sternenklar. Am Mittwoch scheint meist ungetr\u00fcbt die Sonne und es herrscht ausgezeichnete Fernsicht. Die Temperaturen in 2000 m liegen bei etwa 1 Grad."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Fr\u00fchjahrsverh\u00e4ltnisse: Tageszeitlicher Anstieg der Lawinengefahr"
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. In mittleren Lagen ist Gleitschnee ein Problem. Auf sehr steilem, glattem Untergrund, zum Beispiel auf Wiesen, in Waldschneisen und auf Felsplatten, k\u00f6nnen sich einzelne kleine Gleitschneelawinen von selbst l\u00f6sen. Bereiche unterhalb von Gleitschneerissen sollten gemieden werden.\n\nIn den Hochlagen k\u00f6nnen vereinzelt schwache Schichten im Altschnee problematisch sein. Schneebrettlawinen k\u00f6nnen  an sehr steilen, schattigen H\u00e4ngen am \u00dcbergang von wenig zu viel Schnee mit gro\u00dfer Zusatzbelastung ausgel\u00f6st werden. Sie bleiben meist klein, die Absturzgefahr ist zu beachten.",
+        "highlights": "Teils wenig Schnee: Sturz- und Verletzungsgefahr beachten!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "E",
+            "W",
+            "NW",
+            "SE",
+            "N",
+            "SW",
+            "NE",
+            "S"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "E",
+            "W",
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "839021df-a844-4d6b-a647-247fc557cbac",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-02"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In mittleren Lagen ist die Schneedecke feucht und kompakt, an der Basis h\u00e4ufig nass. In den Hochlagen dominiert gut gesetzter Pulverschnee. Hier sind vor allem an schattigen H\u00e4ngen und in Mulden stellenweise Schichten aus kantigen Kristallen erhalten geblieben."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Weiterhin geringe Lawinengefahr.",
+          "validTime": {
+            "startTime": "2025-12-02T16:00:00+00:00",
+            "endTime": "2025-12-03T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-01T16:00:00+00:00",
+        "endTime": "2025-12-02T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "\u00dcberwiegend g\u00fcnstige Lawinensituation im Bayerischen Alpenraum."
+    }
+  }
+}

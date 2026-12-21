@@ -1,0 +1,160 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Am gef\u00e4hrlichsten sind Stellen mit Schneeverwehungen, wo eine schwere Last eine kleine bis mittlere Lawine ausl\u00f6sen kann. Gr\u00f6\u00dfere Vorsicht ist in Schluchten und Rinnen geboten, wo gro\u00dfe Mengen an Triebschnee liegen k\u00f6nnen. Mit zunehmender Erw\u00e4rmung wird die Schneedecke in den Mittelgebirgen st\u00e4rker umgewandelt und aufgeweicht - tags\u00fcber k\u00f6nnen Nassschneelawinen ausgel\u00f6st werden.",
+        "highlights": "Hochgebirge kann bei Schneeverwehungen gef\u00e4hrlich sein"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "NW",
+            "NE",
+            "E",
+            "S",
+            "SW",
+            "W",
+            "N"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "NE",
+            "E",
+            "W",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "a64de0ab-88fb-4ecf-a254-d5d8396a7a17",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-01-14"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP4"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-01-13T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneedecke ist durch den Einfluss des Windes ungleichm\u00e4\u00dfig. In den gesch\u00fctzten Bereichen des Hochgebirges gibt es leichten Schnee, aber gr\u00f6\u00dftenteils ist die Schneedecke hart und Harsch. Vor allem dort, wo der Wind Neuschnee gebildet hat, ist erh\u00f6hte Vorsicht geboten.  Das Tauen der Schneedecke in den Mittelgebirgen hat die Schneedecke aufgeweicht und ver\u00e4ndert."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Es bleibt relativ warm, die Gefahr von Lawinenabg\u00e4ngen ist \u00e4hnlich gro\u00df. Oberhalb der Baumgrenze wird es weiterhin gef\u00e4hrliche Schneeverwehungen geben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-01-14T16:00:00+00:00",
+            "endTime": "2026-01-15T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-01-13T16:00:00+00:00",
+        "endTime": "2026-01-14T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "In den Alpen wird es recht sonnig sein, nur in den westlichen Julischen Alpen bis etwa 1300 m ist es neblig. In den Karawanken ist der Wind meist schwach, sonst m\u00e4\u00dfig bis stark aus West. Die Temperaturen reichen in 1500 m H\u00f6he von 1 \u00b0C im Westen bis 6 \u00b0C im Osten und um 0 \u00b0C in 2500 m H\u00f6he."
+      }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Eine geringe Zusatzbelastung kann oberhalb der Baumgrenze eine kleine bis mittelgrosse Lawine ausl\u00f6sen, insbesondere dort, wo es \u00dcberg\u00e4nge zwischen d\u00fcnner und dicker Schneedecke gibt. Vorsicht ist auch in Triebschneegebieten geboten.",
+        "highlights": "Oberhalb der Baumgrenze k\u00f6nnen schwache Schichten in der Schneedecke vorhanden sein."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "SE",
+            "N",
+            "E",
+            "NW",
+            "SW",
+            "S",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "N",
+            "E",
+            "NW",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "924e525d-a7b6-4053-b354-35b4717c4dd4",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-03"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-12-02T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In den letzten Tagen hat das klare Wetter zu einem Zusammenwachsen der Schneedecke gef\u00fchrt, was den Zusammenhalt der Schneedecke in einigen Gebieten, insbesondere an trockenen H\u00e4ngen, schw\u00e4chen k\u00f6nnte. In den Hanglagen hat die Schneedecke mit der Erw\u00e4rmung begonnen, sich schneller umzuwandeln und eine Kruste zu bilden. Im Gebirge ist der Schnee relativ selten. Aufgrund des fr\u00fcheren Windeinflusses ist die H\u00f6he der Schneedecke ungleichm\u00e4\u00dfig und die Oberfl\u00e4che der Schneedecke hat sich neu geformt."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Dienstag wird es etwas weniger Wind geben, aber die Wetterlage und die Stabilit\u00e4t der Schneedecke bleiben die gleichen wie am Montag.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2025-12-03T16:00:00+00:00",
+            "endTime": "2025-12-04T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-12-02T16:00:00+00:00",
+        "endTime": "2025-12-03T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Wettervorhersage f\u00fcr die Bergwelt finden Sie unter: https://meteo.arso.gov.si/uploads/probase/www/sproduct/mountain/"
+      }
+    }
+  ]
+}

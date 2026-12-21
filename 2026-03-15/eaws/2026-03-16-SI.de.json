@@ -1,0 +1,180 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Seit Samstag sind oberhalb einer H\u00f6henlage von etwa 1600 m 10-20 cm Neuschnee gefallen. Es schneite mit einem m\u00e4\u00dfigen S\u00fcdwestwind, der leeseitig kleine Triebschneeansammlungen aufbaute. Neben dem Neuschnee sind auch Schwachschichten in der Schneedecke in tieferen Lagen ein Problem. Diese Schwachschichten sind in der Achse oberhalb des Waldes besonders zahlreich. Insbesondere wenn die Strahlung die Tragf\u00e4higkeit dieser Schichten \u00fcbersteigt, kann eine grosse Lawine ausgel\u00f6st werden.\nAm Montag wird es in der zweiten Tagesh\u00e4lfte zu einer Strahlung kommen. Die Schneefallgrenze liegt in einer H\u00f6henlage von rund 1500 m und es werden 20-30 cm Neuschnee erwartet. Durch den Neuschnee im Hochgebirge steigt die Gefahr von Lawinenabg\u00e4ngen. In den Mittelgebirgen wird es zun\u00e4chst regnen. Der Regen stabilisiert die Schneedecke und es kann zu Lawinenkegeln mit Nassschneelawinen kommen.",
+        "highlights": "Neuschnee, Schwachschichten noch tief in der Schneedecke"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "E",
+            "SE",
+            "SW",
+            "NW",
+            "NE",
+            "W",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NW",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "E",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "N",
+            "E",
+            "SE",
+            "SW",
+            "NW",
+            "NE",
+            "W",
+            "S"
+          ],
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "bf1652a6-061e-4669-8ead-a7a6ed777749",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-16"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-15T18:17:08+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In einer Altschneedecke sind die Schneeschichten meist gut miteinander verbunden, mit einer Harschschicht auf der Oberseite, die das Gewicht des Skifahrers weitgehend tr\u00e4gt. Tief unter der Oberfl\u00e4che befinden sich mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee und abbauenden Schneeumwandlungen.\nSeit Samstag sind 10-20 cm Neuschnee auf die Altschneedecke oberhalb einer H\u00f6henlage von etwa 1600 m gefallen. W\u00e4hrend des Schneefalls kann auch ein lokaler Graupel gefallen sein, der eine neue Schwachschicht bildet. Am Montag wird in der zweiten Tagesh\u00e4lfte mit weiteren 20-30 cm Neuschnee gerechnet."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Gefahr von Lawinen wird gleich bleiben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-16T16:00:00+00:00",
+            "endTime": "2026-03-17T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": true,
+      "validTime": {
+        "startTime": "2026-03-15T16:00:00+00:00",
+        "endTime": "2026-03-16T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Zun\u00e4chst gibt es einige Auflockerungen, am Vormittag beginnen die Strahlungen. Am Nachmittag ist es wolkig und neblig mit Schauern. Die Schneefallgrenze liegt zun\u00e4chst bei etwa 1500 m H\u00f6henlage, geht aber am Abend zur\u00fcck. Der Wind ist anfangs schwach und wechselhaft, am Abend weht er leicht bis m\u00e4\u00dfig aus Nordost. Die Temperatur in 1500 m H\u00f6he wird um die Mittagszeit bei 2 \u00b0C und in 2500 m H\u00f6he bei -4 \u00b0C liegen."
+      }
+    }
+  ]
+}

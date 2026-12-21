@@ -1,0 +1,236 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Eine geringe Zusatzbelastung kann eine kleine bis mittlere Lawine ausl\u00f6sen, vor allem in Kammn\u00e4he mit Neuschneeverwehungen, insbesondere oberhalb von 1800 m. In H\u00f6henlagen \u00fcber 2400 m kann eine geringe Belastung eine kleine bis mittlere Lawine aus gepacktem Schnee ausl\u00f6sen. Im Laufe des Tages wird bei sonnigem Wetter der Schnee an den H\u00e4ngen d\u00fcnner und kriecht vielerorts ab. An steilen Grash\u00e4ngen kann die gesamte Schneedecke abrutschen.",
+        "highlights": "Vorsicht bei Schneeverwehungen! Oberhalb von 2400 m gibt es Schwachstellen in der Altschneedecke."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "2400"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "E",
+            "W",
+            "NW",
+            "SE",
+            "N",
+            "SW",
+            "NE",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "1a757747-04f9-4cba-94d2-7f1cdfa71548",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-01"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP6"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-11-30T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der letzte Schnee fiel auf unebenem Grund - stellenweise auf trockenem Boden, vor allem an den S\u00fcdh\u00e4ngen auf Verwehungen von verwehtem Schnee.\nDer Nordostwind hat den Schnee oberhalb der Baumgrenze verfrachtet und Verwehungen gebildet - vor allem oberhalb von 1800 m, wo es mehr Trockenschnee gibt.\nOberhalb von 2400 m sind schwache Altschneeablagerungen vorhanden."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Dienstag wird es etwas weniger Wind geben, aber das Wetter und die Stabilit\u00e4t der Schneedecke bleiben gleich wie am Montag.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2025-12-01T16:00:00+00:00",
+            "endTime": "2025-12-02T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-11-30T16:00:00+00:00",
+        "endTime": "2025-12-01T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Wettervorhersage f\u00fcr die Bergwelt finden Sie unter: https://meteo.arso.gov.si/uploads/probase/www/sproduct/mountain/"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Eine geringe Zusatzbelastung kann eine kleine bis mittlere Lawine ausl\u00f6sen, vor allem in Kammn\u00e4he, wo es Neuschneeverwehungen gibt, insbesondere oberhalb von 1800 m.",
+        "highlights": "Vorsicht bei Schneeverwehungen!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "E",
+            "W",
+            "NW",
+            "SE",
+            "N",
+            "SW",
+            "NE",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "SW",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "096d210a-ecc2-450a-802c-6e4ce306f5aa",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2025-12-01"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP6"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2025-11-30T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der letzte Schnee fiel auf unebenem Grund - stellenweise auf trockenem Boden, vor allem an den S\u00fcdh\u00e4ngen auf Verwehungen von Triebschnee.\nDer Nordostwind hat den Schnee oberhalb der Baumgrenze verfrachtet und Verwehungen gebildet - vor allem oberhalb von 1800 m, wo es mehr trockenen Schnee gibt."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Dienstag wird es etwas weniger Wind geben, aber die Wetterlage und die Stabilit\u00e4t der Schneedecke bleiben die gleichen wie am Montag.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2025-12-01T16:00:00+00:00",
+            "endTime": "2025-12-02T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2025-11-30T16:00:00+00:00",
+        "endTime": "2025-12-01T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Die Wettervorhersage f\u00fcr die Bergwelt finden Sie unter: https://meteo.arso.gov.si/uploads/probase/www/sproduct/mountain/"
+      }
+    }
+  ]
+}

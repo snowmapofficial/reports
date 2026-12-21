@@ -1,0 +1,156 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Bei leichter Abk\u00fchlung und bew\u00f6lktem Wetter hat die Gefahr von Nassschneelawinen abgenommen.\n\nAllerdings gibt es im Hochgebirge noch einige Stellen mit Triebschnee, an denen insbesondere eine starke Belastung Lawinen ausl\u00f6sen kann. Auch Schwachschichten in der Schneedecke stellen ein Problem dar. Wenn die Last die Tragf\u00e4higkeit der tieferen Schwachschichten \u00fcbersteigt, kann eine tiefe und gro\u00dfe Lawine ausgel\u00f6st werden. Vor allem auf den Achsen oberhalb des Waldes gibt es viele solcher Schwachschichten.",
+        "highlights": "Lawinenkegel im Hochgebirge sind m\u00e4\u00dfig gef\u00e4hrdet"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SW",
+            "S",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SW",
+            "W",
+            "S",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "75f6bfc4-11e4-4165-9608-3bf6db19b399",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-04"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP1",
+            "DP10"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-03T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneedecke gefriert in der Nacht, wird aber tags\u00fcber h\u00e4rter, vor allem an sonnseitigen H\u00e4ngen. Die Altschneedecke setzt sich aus bereits etwas geschmolzenen Schneeschichten zusammen, die meist gut miteinander verbunden sind. Tief unter der Oberfl\u00e4che treten in der Altschneedecke mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee und Abrieb auf."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Dienstag wird die Strahlung aufklaren. Im Hochgebirge schneller als im Mittelgebirge. Es wird keine gr\u00f6\u00dfere Erw\u00e4rmung geben. Die Gefahr von Lawinen wird \u00e4hnlich bleiben.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-04T16:00:00+00:00",
+            "endTime": "2026-03-05T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-03T16:00:00+00:00",
+        "endTime": "2026-03-04T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Zun\u00e4chst meist klar, im Laufe des Tages Strahlung und einige \u00f6rtliche Schauer. Der Wind weht haupts\u00e4chlich aus westlicher Richtung. Die Temperaturen liegen um 4 \u00b0C in 1500 m H\u00f6he und -4 \u00b0C in 2500 m H\u00f6he in der Tagesmitte."
+      }
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 1400 m m\u00e4\u00dfig.\nGleitschnee ist das Hauptproblem. Gleitschneelawinen l\u00f6sen sich an steilen H\u00e4ngen mit glattem Untergrund von selbst. Sie k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen.\nEinzelne Wintersportler k\u00f6nnen im kammnahen Steilgel\u00e4nde sowie in Rinnen und Mulden Triebschnee als Schneebrettlawine ausl\u00f6sen.\nZudem k\u00f6nnen an schattseitigen Steilh\u00e4ngen im Altschnee mittelgro\u00dfe Schneebrettlawinen ausgel\u00f6st werden. Dies insbesondere durch gro\u00dfe Zusatzbelastung.",
+        "highlights": "Triebschnee ist meist von lockerem Schnee \u00fcberdeckt und schwer zu erkennen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "N",
+            "SW",
+            "SE",
+            "NW",
+            "S",
+            "E",
+            "W",
+            "NE"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NW",
+            "NE"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "8c6c641c-4311-4358-a9fd-3a9ffdeffea2",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-21",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-14",
+              "2026-12-15",
+              "2026-12-16",
+              "2026-12-17",
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20"
+            ],
+            "dangerRatings": {
+              "DE-BY-30": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-60": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-12": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://static.de-by.lawinen-warnung.eu/media_files/DE-BY/e0961f22-eec1-46c2-9134-fd5030a726ee.webp",
+              "copyright": "B. Friedrich",
+              "date": "2026-12-20",
+              "microRegionId": "DE-BY-60",
+              "locationName": "Schneeprofil Jenner, 35\u00b0, 1800 m, nordseitig"
+            },
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-19-laDokDetailedObservations-af715213-75d3-46de-aea3-8a18811a7cfb.jpg",
+              "copyright": "K. Rath",
+              "date": "2026-12-19",
+              "microRegionId": "DE-BY-12",
+              "locationName": "windbeeinflusste Schneedecke vor dem Schneefall, Schneck, 2180 m"
+            },
+            {
+              "url": "https://www.lola-kronos.info/api/lolaImages/image/thumb/3000/SNOBS-2026-12-20-lolaSimpleObservation-6cb1137b-80ea-416f-957d-1f3149de8dbf.jpg",
+              "copyright": "H. Eichholzer",
+              "date": "2026-12-19",
+              "microRegionId": "DE-BY-60",
+              "locationName": "variable Schneedecke, Alpeltal, 1900 m"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "moderate",
+                  "N": "moderate",
+                  "NE": "moderate",
+                  "NW": "moderate",
+                  "S": "moderate",
+                  "SE": "moderate",
+                  "SW": "moderate",
+                  "W": "moderate"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                }
+              },
+              "elevationLow": "1400"
+            }
+          ],
+          "additionalSnowlines": {
+            "south": 1200
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-20T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneedeckenbasis ist bis in hohe Lagen nass. An H\u00e4ngen mit glattem Untergrund gleitet die Schneedecke vor allem dort, wo sie m\u00e4chtig ist. Durch den S\u00fcdf\u00f6hn sind in den Gipfel- und Kammlagen frische, st\u00f6ranf\u00e4llige Triebschneeansammlungen entstanden, die vielerorts von lockerem Neuschnee \u00fcberdeckt sind. Die Schneedecke der mittleren Lagen ist allgemein schwach feucht bis feucht. Bodennah sind in der H\u00f6he Schichten aus kantigen Kristallen erhalten geblieben. Schneedeckentests zeigen verbreitet eine mittlere bis gute Stabilit\u00e4t."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr \u00e4ndert sich kaum.",
+          "validTime": {
+            "startTime": "2026-12-21T16:00:00+00:00",
+            "endTime": "2026-12-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-20T16:00:00+00:00",
+        "endTime": "2026-12-21T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 1400 m m\u00e4\u00dfig.\nGleitschnee ist das Hauptproblem. Gleitschneelawinen l\u00f6sen sich an steilen H\u00e4ngen mit glattem Untergrund von selbst. Sie k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "Mit zunehmender Feuchtigkeit am Boden steigt die Gleitschneeaktivit\u00e4t."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "N",
+            "SW",
+            "SE",
+            "NW",
+            "S",
+            "E",
+            "W",
+            "NE"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "c9805e09-8d2f-4506-a46b-3580973ab1ae",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-21",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-14",
+              "2026-12-15",
+              "2026-12-16",
+              "2026-12-17",
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20"
+            ],
+            "dangerRatings": {
+              "DE-BY-11": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-20": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            }
+          }
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "moderate",
+                  "N": "moderate",
+                  "NE": "moderate",
+                  "NW": "moderate",
+                  "S": "moderate",
+                  "SE": "moderate",
+                  "SW": "moderate",
+                  "W": "moderate"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                }
+              },
+              "elevationLow": "1400"
+            }
+          ],
+          "additionalSnowlines": {
+            "south": 1200
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1400"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-20T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneedeckenbasis ist verbreitet nass. An H\u00e4ngen mit glattem Untergrund gleitet die Schneedecke vor allem dort, wo sie m\u00e4chtig ist. Die Schneedecke ist allgemein schwach feucht bis feucht. In den h\u00f6chsten Gipfel- und Kammlagen gibt es vereinzelt Triebschneeansammlungen, die von lockerem Neuschnee \u00fcberdeckt sind. Bodennahe Schichten aus kantigen Kristallen gibt es nur noch an wenigen Stellen. Schneedeckentests zeigen verbreitet eine gute Stabilit\u00e4t."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr bleibt gleich.",
+          "validTime": {
+            "startTime": "2026-12-21T16:00:00+00:00",
+            "endTime": "2026-12-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-20T16:00:00+00:00",
+        "endTime": "2026-12-21T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering.\nGleitschnee kann problematisch sein. Gleitschneelawinen l\u00f6sen sich an den wenigen noch nicht entladenen H\u00e4ngen mit glattem Untergrund von selbst. Sie bleiben meist klein.",
+        "highlights": "Die Feuchtigkeit in der Schneedecke nimmt weiter zu."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "N",
+            "SW",
+            "SE",
+            "NW",
+            "S",
+            "E",
+            "W",
+            "NE"
+          ],
+          "dangerRatingValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "78c9dc19-31f4-4a39-a2c2-faa4d1a9f533",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-21",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-14",
+              "2026-12-15",
+              "2026-12-16",
+              "2026-12-17",
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20"
+            ],
+            "dangerRatings": {
+              "DE-BY-41": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "DE-BY-52": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "DE-BY-51": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "DE-BY-43": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "DE-BY-42": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/BayerischeVoralpenMitte-2026-12-20-lolaSnowProfile-d0b2e4b4-5bf2-4e57-b46f-a2e3f8f25d94.jpeg",
+              "copyright": "Th. Alkhofer",
+              "date": "2026-12-20",
+              "microRegionId": "DE-BY-43",
+              "locationName": "Gleitschnee im Gr\u00fcnseekessel, 1500 m, N"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                }
+              }
+            }
+          ],
+          "additionalSnowlines": {
+            "south": 1300
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-20T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die Schneedeckenbasis ist nass. Wo die Schneedecke noch m\u00e4chtig genug ist, kann sie an H\u00e4ngen mit glattem Untergrund gleiten. Der wenige Schnee f\u00e4llt auf eine feuchte Schneeoberfl\u00e4che. Die Schneedecke selbst ist generell stark durchfeuchtet. Schichten in der Schneedecke l\u00f6sen sich weiter auf. Kantige Kristalle in bodennahen Schichten beginnen zu schmelzen. Schneedeckentests zeigen eine gute Stabilit\u00e4t."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "keine \u00c4nderung der Lawinengefahr",
+          "validTime": {
+            "startTime": "2026-12-21T16:00:00+00:00",
+            "endTime": "2026-12-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-20T16:00:00+00:00",
+        "endTime": "2026-12-21T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Nur in h\u00f6heren Lagen f\u00e4llt der Niederschlag in fester Form."
+    }
+  }
+}

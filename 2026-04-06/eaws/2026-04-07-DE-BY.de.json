@@ -1,0 +1,276 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr steigt unterhalb von 2000 m im Tagesverlauf von gering auf m\u00e4\u00dfig an. Oberhalb davon ist sie ganztags m\u00e4\u00dfig. Mit Sonneneinstrahlung wird Nassschnee zum Hauptproblem. Vor allem in extrem steilem Gel\u00e4nde l\u00f6sen sich nasse Lockerschnee- und Schneebrettlawinen von selbst. An noch nicht entladenen Steilh\u00e4ngen mit glattem Untergrund k\u00f6nnen sich daneben jederzeit in allen Expositionen nasse Gleitschneelawinen l\u00f6sen. Nasse Lawinen erreichen mittlere Gr\u00f6\u00dfe und k\u00f6nnen exponierte Wanderwege treffen.\n\nIn den Hochlagen ist zudem Altschnee problematisch. In den Expositionen von Nordwest \u00fcber Nord bis Ost k\u00f6nnen in sehr steilen H\u00e4ngen mittlere Schneebrettlawinen durch geringe Zusatzbelastung ausgel\u00f6st werden. Vorsicht am \u00dcbergang von wenig zu viel Schnee.",
+        "highlights": "In den Hochlagen ist weiterhin Altschnee zu beachten."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "E",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "W",
+            "E",
+            "SE"
+          ],
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "E",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "6e324805-3212-434f-a8c5-92f6ae74a07b",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-07"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-06T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "\u00dcber Nacht gefriert die Schneeoberfl\u00e4che meist tragf\u00e4hig durch. In den Hochlagen finden sich vor allem schattseitig potentielle Schwachschichten im Bereich von Krusten im oberen Meter der Schneedecke. Die Schneedeckenbasis ist in hohen Lagen noch trocken und besteht hier oft aus kantigen Kristallen, in mittleren Lagen ist sie meist nass. S\u00fcdseitig apert der Boden in tieferen Lagen wieder aus."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr \u00e4ndert sich zum Mittwoch kaum.",
+          "validTime": {
+            "startTime": "2026-04-07T15:00:00+00:00",
+            "endTime": "2026-04-08T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-06T15:00:00+00:00",
+        "endTime": "2026-04-07T15:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist morgens gering und steigt im Tagesverlauf auf m\u00e4\u00dfig an. An noch nicht entladenen Steilh\u00e4ngen mit glattem Untergrund k\u00f6nnen sich in allen Expositionen zu jeder Tageszeit Gleitschneelawinen l\u00f6sen. Gleitschneem\u00e4uler weisen auf die Gefahr hin. Mit Sonneneinstrahlung wird Nassschnee im Tagesverlauf zum Hauptproblem. Vor allem in extrem steilem Gel\u00e4nde l\u00f6sen sich nasse Lockerschneelawinen von selbst. Lawinen k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen und exponierte Wanderwege treffen.",
+        "highlights": "Die S\u00fcdseiten apern langsam wieder aus."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "SE",
+            "W",
+            "E"
+          ],
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "S",
+            "SW",
+            "N",
+            "SE",
+            "W",
+            "NE",
+            "E"
+          ],
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "edd6d68c-c127-44b3-b472-f1e0ce68824f",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-07"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-06T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "\u00dcber Nacht gefriert die Schneeoberfl\u00e4che tragf\u00e4hig durch. Die Schneedecke ist bis weit hinauf vollst\u00e4ndig durchn\u00e4sst. In tieferen Lagen apern die S\u00fcdseiten wieder aus."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr \u00e4ndert sich zum Mittwoch kaum.",
+          "validTime": {
+            "startTime": "2026-04-07T15:00:00+00:00",
+            "endTime": "2026-04-08T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-06T15:00:00+00:00",
+        "endTime": "2026-04-07T15:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Tageszeitlicher Anstieg der Gefahr nasser Lawinen"
+    }
+  }
+}

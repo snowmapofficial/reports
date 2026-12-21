@@ -1,0 +1,339 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb von 1800 m erheblich, darunter ist sie m\u00e4\u00dfig. Das Hauptproblem in den h\u00f6heren Lagen ist Triebschnee. Schneebrettlawinen k\u00f6nnen an Steilh\u00e4ngen der Expositionen Nordwest \u00fcber Ost bis S\u00fcd sowie in eingewehten Rinnen und Mulden mit geringer Zusatzbelastung ausgel\u00f6st werden. Die Anzahl der Gefahrenstellen nimmt mit der H\u00f6he zu und Lawinen k\u00f6nnen in den Hochlagen der schneereicheren Gebiete stellenweise gro\u00df werden.\n\nDaneben ist Nassschnee problematisch. Lockerschnee-, Gleitschnee- und Schneebrettlawinen k\u00f6nnen sich in allen Expositionen vor allem in den mittleren Lagen (1000 m - 2000 m) von selbst l\u00f6sen. In den Hochlagen sind vor allem S\u00fcdexpositionen betroffen, wenn die Sonne rauskommt. Nasse Lawinen k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "Erhebliche Lawinengefahr oberhalb von 1800 m."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "NW",
+            "NE",
+            "E",
+            "N",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "NW",
+            "NE",
+            "E",
+            "N",
+            "S",
+            "SW",
+            "W"
+          ],
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "4369be69-7d30-48f2-afc1-bf0cd8afd6a3",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-01-14"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-01-13T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Besonders in den Hochlagen liegen frische kleine und teils m\u00e4chtige \u00e4ltere Triebschneepakete verbreitet auf weichen Schichten oder Oberfl\u00e4chenreif. Die Schneedeckenbasis besteht hier aus kantigen Kristallen. Die warmen Temperaturen und Sonneneinstrahlung f\u00fchren auch in hohen Lagen zu einer weiteren Durchfeuchtung der Schneedecke, der Schnee verliert dadurch an Bindung. Bis weit in mittlere Lagen hinauf ist die Schneedecke bis zum Boden nass oder zumindest oberfl\u00e4chennah feucht. An der Oberfl\u00e4che bildet sich \u00fcber Nacht eine Schmelzkruste, die im Tagesverlauf wieder auftaut."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Langsamer R\u00fcckgang der Lawinengefahr.",
+          "validTime": {
+            "startTime": "2026-01-14T16:00:00+00:00",
+            "endTime": "2026-01-15T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-01-13T16:00:00+00:00",
+        "endTime": "2026-01-14T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist m\u00e4\u00dfig. Das Hauptproblem ist Nassschnee. Nasse Lockerschnee-, Gleitschnee- und Schneebrettlawinen k\u00f6nnen sich in allen Expositionen von selbst l\u00f6sen. Nasse Lawinen k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen.\n\nDaneben ist Triebschnee problematisch. Schneebrettlawinen k\u00f6nnen in h\u00f6heren Lagen an Steilh\u00e4ngen der Expositionen Nordwest \u00fcber Ost bis S\u00fcd sowie in eingewehten Rinnen und Mulden mit geringer Zusatzbelastung ausgel\u00f6st werden. Schneebrettlawinen k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "Selbstausl\u00f6sungen von Nassschneelawinen, Triebschneeproblem in der H\u00f6he."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "NW",
+            "NE",
+            "E",
+            "N",
+            "S",
+            "SW",
+            "W"
+          ],
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "NW",
+            "NE",
+            "E",
+            "N",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "b1fadb86-db12-478a-81e9-3682b2816d6a",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-01-14"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-01-13T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die warmen Temperaturen und Sonneneinstrahlung f\u00fchren zu einer weiteren Durchfeuchung der Schneedecke, wodurch der Schnee an Bindung verliert. Bis weit hinauf ist die Schneedecke bis zum Boden hin nass oder zumindest oberfl\u00e4chennah feucht. An der Oberfl\u00e4che bildet sich \u00fcber Nacht eine Schmelzkruste, die im Tagesverlauf wieder auftaut. In h\u00f6heren Lagen ist die Schneedeckenbasis noch trocken und kantig aufgebaut. Hier liegen \u00e4ltere Triebschneeansammlungen zum Teil noch st\u00f6ranf\u00e4llig auf weichen Schichten oder Oberfl\u00e4chenreif im oberen Teil der Schneedecke."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Langsamer R\u00fcckgang der Lawinengefahr.",
+          "validTime": {
+            "startTime": "2026-01-14T16:00:00+00:00",
+            "endTime": "2026-01-15T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-01-13T16:00:00+00:00",
+        "endTime": "2026-01-14T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb von 1600 m m\u00e4\u00dfig, unterhalb davon gering. Das Hauptproblem ist Nassschnee. Nasse Lockerschnee-, Gleitschnee und Schneebrettlawinen k\u00f6nnen sich in allen Expositionen von selbst l\u00f6sen. In h\u00f6heren Lagen k\u00f6nnen nasse Lawinen mittlere Gr\u00f6\u00dfe erreichen.\n\nDaneben ist Triebschnee problematisch. Schneebrettlawinen k\u00f6nnen in h\u00f6heren Lagen mancherorts an Steilh\u00e4ngen der Expositionen Nordwest \u00fcber Ost bis S\u00fcd sowie in eingewehten Rinnen und Mulden mit geringer Zusatzbelastung ausgel\u00f6st werden. Schneebrettlawinen k\u00f6nnen in hohen Lagen auch mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "Oberhalb von 1600 m m\u00e4\u00dfige Lawinengefahr."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "SE",
+            "NW",
+            "NE",
+            "E",
+            "N",
+            "S",
+            "SW",
+            "W"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SE",
+            "NW",
+            "NE",
+            "E",
+            "N",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "a54d1773-fccb-4417-9257-6a98bfb12b2b",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-01-14"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-01-13T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die warmen Temperaturen und Sonneneinstrahlung f\u00fchren zu einer weiteren Durchfeuchung der Schneedecke, wodurch der Schnee an Bindung verliert. Bis weit hinauf ist die Schneedecke nass oder zumindest oberfl\u00e4chennah feucht. An der Oberfl\u00e4che bildet sich \u00fcber Nacht eine Schmelzkruste, die im Tagesverlauf wieder auftaut. In h\u00f6heren Lagen ist die Schneedeckenbasis noch trocken und kantig aufgebaut. Hier liegen \u00e4ltere Triebschneeansammlungen im oberen Teil der Schneedecke zum Teil noch st\u00f6ranf\u00e4llig auf weichen Schichten oder Oberfl\u00e4chenreif ."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Langsamer R\u00fcckgang der Lawinengefahr.",
+          "validTime": {
+            "startTime": "2026-01-14T16:00:00+00:00",
+            "endTime": "2026-01-15T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-01-13T16:00:00+00:00",
+        "endTime": "2026-01-14T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Nassschnee bis weit hinauf, Triebschnee in der H\u00f6he."
+    }
+  }
+}

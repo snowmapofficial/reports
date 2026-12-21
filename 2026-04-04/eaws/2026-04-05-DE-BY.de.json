@@ -1,0 +1,283 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist am Morgen m\u00e4\u00dfig und steigt im Tagesverlauf auf erheblich an. Die Hauptprobleme sind Nass- und Gleitschnee. Mittlere Gleitschneelawinen k\u00f6nnen sich jederzeit und in allen Expositionen aus sehr steilem Gel\u00e4nde mit glattem Untergrund wie Wald- oder Wiesenboden l\u00f6sen. Mit Sonneneinstrahlung l\u00f6sen sich vor allem in extrem steilem Gel\u00e4nde nasse Lockerschnee- und Schneebrettlawinen von selbst. Sie erreichen mittlere Gr\u00f6\u00dfe. Lawinen-Auslaufbereiche gilt es zu erkennen und zu meiden.\n\nOberhalb der Waldgrenze ist zudem in nord- und ostexponierten Steilh\u00e4ngen Triebschnee zu beachten. Frische und \u00e4ltere Triebschneeansammlungen k\u00f6nnen dort vereinzelt durch geringe Zusatzbelastung als Schneebrettlawine ausgel\u00f6st werden und mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "In Schattenh\u00e4ngen sind trockene Schneebrettlawinen m\u00f6glich."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "E",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "W",
+            "E",
+            "SE"
+          ],
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "E",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "e891862a-61d6-4ef1-8078-868faf321fa1",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-05"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-04T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die morgens oft tragf\u00e4hig verharschte Schneeoberfl\u00e4che weicht in der Sonne schnell auf. Warme Temperaturen und Sonne f\u00fchren zu einer Durchn\u00e4ssung der Schneedecke. In h\u00f6heren Lagen (oberhalb 1500 m) liegen die Neu- und Triebschneepakete der vergangenen beiden Wochen vor allem schattseitig noch st\u00f6ranf\u00e4llig auf weichen Schichten, Graupel oder kantigen Kristallen im Bereich von Krusten. Die Schneedeckenbasis besteht in hohen Lagen oft aus kantigen Kristallen, weiter unten ist sie meist nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "In der Nacht zum Montag bis in hohe Lagen hinauf Regen, dann \u00dcbergang zu Fr\u00fchjahrsverh\u00e4ltnissen.",
+          "validTime": {
+            "startTime": "2026-04-05T15:00:00+00:00",
+            "endTime": "2026-04-06T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-04T15:00:00+00:00",
+        "endTime": "2026-04-05T15:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist am Morgen gering. Im Tagesverlauf steigt sie auf m\u00e4\u00dfig an. Nassschnee wird zum Hauptproblem. Jederzeit sind kleinere Gleitschneelawinen auf H\u00e4ngen mit glattem Untergrund m\u00f6glich. Mit Sonneneinstrahlung l\u00f6sen sich vor allem in extrem steilem Gel\u00e4nde nasse Lockerschnee- und Schneebrettlawinen von selbst. Sie bleiben meist klein. Lawinen-Auslaufbereiche gilt es zu erkennen und zu meiden.\n\nOberhalb der Waldgrenze ist zudem in nord- und ostexponierten Steilh\u00e4ngen Triebschnee zu beachten. Frische und \u00e4ltere Triebschneeansammlungen k\u00f6nnen dort vereinzelt durch geringe Zusatzbelastung ausgel\u00f6st werden und mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "In Schattenh\u00e4ngen sind trockene Schneebrettlawinen m\u00f6glich."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "N",
+            "E",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "earlier"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "S",
+            "SW",
+            "W",
+            "E",
+            "SE"
+          ],
+          "validTimePeriod": "later"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "E",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "later"
+        }
+      ],
+      "bulletinID": "3fd135ca-ec1e-40ee-8966-70c5fc38f87f",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-05"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "earlier"
+        },
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "later"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-04T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Die morgens oft tragf\u00e4hig verharschte Schneeoberfl\u00e4che weicht in der Sonne schnell auf. Warme Temperaturen und Sonne f\u00fchren zu einer Durchn\u00e4ssung der Schneedecke. In h\u00f6heren Lagen (oberhalb 1500 m) liegen die Neu- und Triebschneepakete der vergangenen beiden Wochen vor allem schattseitig noch st\u00f6ranf\u00e4llig auf weichen Schichten, Graupel oder kantigen Kristallen im Bereich von Krusten. Die Schneedeckenbasis besteht in hohen, schattseitigen Lagen aus kantigen Kristallen, weiter unten ist sie meist nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "In der Nacht zum Montag bis in hohe Lagen hinauf Regen, dann \u00dcbergang zu Fr\u00fchjahrsverh\u00e4ltnissen.",
+          "validTime": {
+            "startTime": "2026-04-05T15:00:00+00:00",
+            "endTime": "2026-04-06T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-04T15:00:00+00:00",
+        "endTime": "2026-04-05T15:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Vermehrt Selbstausl\u00f6sungen von Nassschneelawinen mit der Sonneneinstrahlung"
+    }
+  }
+}

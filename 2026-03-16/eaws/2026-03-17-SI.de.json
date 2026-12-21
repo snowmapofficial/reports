@@ -1,0 +1,159 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Am Montagabend zog eine Kaltfront mit Niederschl\u00e4gen und nord\u00f6stlichen Winden \u00fcber die Berge. Bis Montagmorgen werden insgesamt 5 bis 20 cm trockener Schnee erwartet. Gleichzeitig weht ein starker Nord- bis Nordostwind, der auf den S\u00fcdseiten Schneeverwehungen aufbaut. Der Neuschnee wird weniger in der Lage sein, die Strahlung auf der \u00e4lteren Schneeauflage zu halten. Die Gefahr ist vor allem in Hanglagen und in Rinnen erh\u00f6ht, wo der Neuschnee durch die Schneeverfrachtung h\u00f6her liegt.\n\nNeben dem Neuschnee stellen auch Schwachschichten in der Schneedecke in tieferen Lagen ein Problem dar. Diese Schwachschichten treten vor allem in der Achse oberhalb des Waldes auf. Insbesondere wenn die Strahlung die Tragf\u00e4higkeit dieser Schichten \u00fcbersteigt, kann eine grosse Lawine ausgel\u00f6st werden.",
+        "highlights": "Neuschnee mit Wind"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "SW",
+            "S",
+            "W",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SW",
+            "N",
+            "E",
+            "NW",
+            "S",
+            "NE",
+            "W",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NW",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "b34006b3-1d15-4381-a982-62f3ef447b11",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-17"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP6"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-16T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Am Ende der Woche kam es zu Strahlungen. Der Schneefall lag zwischen 5 und 20 cm, der vielerorts zu einer Strahlung wurde. W\u00e4hrend des Schneefalls fiel auch \u00f6rtlich etwas Graupel, der eine neue Schwachschicht bilden kann. Mit der Abk\u00fchlung gefriert die \u00e4ltere Schneedecke. Bis Montagmorgen werden 5 bis 20 cm trockener Schnee auf harter Unterlage gefallen sein.\n\nIn der Altschneedecke sind die Schneeschichten meist gut miteinander verbunden, mit einer Harschschicht dar\u00fcber, die das Gewicht des Skifahrers weitgehend tr\u00e4gt. Tief unter der Oberfl\u00e4che gibt es mehrere Schwachschichten aus Kantigk\u00f6rnigem Schnee und abbrechenden Schneeumwandlungen."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Der Mittwoch wird sehr windig und kalt sein. Der Wind wird Schnee verfrachten und Schneeverwehungen auft\u00fcrmen. Am Donnerstag klingen die Strahlungen ab, wobei der Wind nur leicht abnimmt.",
+          "tendencyType": "increasing",
+          "validTime": {
+            "startTime": "2026-03-17T16:00:00+00:00",
+            "endTime": "2026-03-18T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-16T16:00:00+00:00",
+        "endTime": "2026-03-17T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Am Dienstagmorgen kommt es zu einer raschen Strahlung. Im Laufe des Tages bilden sich wechselnde Kumuluswolken mit gelegentlichem Nebel auf Gipfeln und H\u00e4ngen. Im Laufe des Tages und am Nachmittag kommt es zu kurzen Schneeschauern. Es weht ein m\u00e4\u00dfiger, in exponierten Lagen auch starker Wind aus Nord bis Nordost. Die Temperaturen liegen zwischen -3 \u00b0C auf 1500 m und -10 \u00b0C auf 2500 m."
+      }
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 1800 m erheblich, darunter m\u00e4\u00dfig. Neuschnee und umfangreiche Triebschneeansammlungen sind in allen Expositionen teilweise leicht st\u00f6rbar. Schneebretter k\u00f6nnen mit geringer Zusatzbelastung in oberfl\u00e4chennahen Schichten ausgel\u00f6st und mittel- bis gro\u00df werden. Setzungsger\u00e4usche beim Betreten der Schneedecke k\u00f6nnen auf die Gefahr hinweisen. Vor allem in West-, Nord- und Osth\u00e4ngen k\u00f6nnen Lawinen auch in bodennahe Schichten der Schneedecke durchrei\u00dfen und gro\u00df werden.\n\nAn sehr steilen sonnigen Grash\u00e4ngen k\u00f6nnen Gleitschneelawinen abgleiten und mittlere Gr\u00f6\u00dfe erreichen. Mit der Sonneneinstrahlung sind Lockerschneelawinen aus dem felsdurchsetzten Steilgel\u00e4nde zu erwarten.",
+        "highlights": "Achtung - abseits gesicherter Pisten verbreitet erhebliche Lawinengefahr."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SW",
+            "SE",
+            "S",
+            "NE",
+            "N",
+            "W",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SW",
+            "SE",
+            "S",
+            "NE",
+            "N",
+            "W",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "N",
+            "W",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SW",
+            "SE",
+            "S"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "6851d608-6a55-440d-96f6-74cc5f536ac6",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-08-05-01",
+          "name": "R\u00e4tikon Ost"
+        },
+        {
+          "regionID": "AT-08-05-02",
+          "name": "R\u00e4tikon West"
+        },
+        {
+          "regionID": "AT-08-06",
+          "name": "Silvretta West"
+        },
+        {
+          "regionID": "AT-08-03-02",
+          "name": "Lechquellengebirge"
+        },
+        {
+          "regionID": "AT-08-03-01",
+          "name": "Lechtaler Alpen Vorarlberg"
+        },
+        {
+          "regionID": "AT-08-02",
+          "name": "Allg\u00e4uer Alpen West"
+        },
+        {
+          "regionID": "AT-08-04",
+          "name": "Verwallgruppe West"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der teils st\u00fcrmische Nordwestwind hat den vielen Neuschnee verfrachtet und es entstanden teils gro\u00dfe, st\u00f6ranf\u00e4llige Triebschneeansammlungen. Der Neuschnee konnte sich bereits etwas setzen. Innerhalb des Neu- und Triebschneepakets befinden sich schwache Zwischenschichten und Graupel. Unter einer Schmelzharschkruste im oberen Drittel der Altschneedecke befinden sich stellenweise kantige Kristalle. Der Mittelteil der Schneedecke besteht verbreitet aus gut gesetzten, kompakten Schichten, die in Schattenh\u00e4ngen h\u00f6herer Lagen ein schlechtes Altschneefundament \u00fcberlagern."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Vorarlberg",
+          "website": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_de.html"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr \u00e4ndert sich nicht wesentlich.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Es stellt sich \u00fcberwiegend sonniges, aber sp\u00e4twinterlich kaltes Bergwetter ein. Es ziehen nur ein paar Wolken in gro\u00dfer H\u00f6he durch, erst abends d\u00fcrfte es mit Ann\u00e4herung der n\u00e4chsten St\u00f6rung einzutr\u00fcben beginnen. Temperaturen in 2000m von -9 bis -6 Grad, in 3000m um -10 Grad. H\u00f6henwind: anfangs teils noch m\u00e4\u00dfig, tags\u00fcber meist schwach aus Nordost."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 1800 m erheblich, darunter m\u00e4\u00dfig. Neuschnee und umfangreiche Triebschneeansammlungen sind in allen Expositionen teilweise leicht st\u00f6rbar. Schneebretter k\u00f6nnen mit geringer Zusatzbelastung in oberfl\u00e4chennahen Schichten ausgel\u00f6st und mittel- bis gro\u00df werden. Setzungsger\u00e4usche beim Betreten der Schneedecke k\u00f6nnen auf die Gefahr hinweisen. \n\nAn sehr steilen sonnigen Grash\u00e4ngen k\u00f6nnen Gleitschneelawinen abgleiten und mittlere Gr\u00f6\u00dfe erreichen. Mit der Sonneneinstrahlung sind Lockerschneelawinen aus dem felsdurchsetzten Steilgel\u00e4nde zu erwarten.",
+        "highlights": "Achtung - in h\u00f6heren Lagen verbreitet erhebliche Lawinengefahr."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "E",
+            "S",
+            "NE",
+            "N",
+            "SW",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "SE",
+            "W",
+            "E",
+            "S",
+            "NE",
+            "N",
+            "SW",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "S",
+            "SW"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "e6cfe978-1c98-4699-8181-5d232fa87d87",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-08-01",
+          "name": "Bregenzerwaldgebirge"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der teils st\u00fcrmische Nordwestwind hat den vielen Neuschnee verfrachtet und es entstanden teils gro\u00dfe, st\u00f6ranf\u00e4llige Triebschneeansammlungen. Der Neuschnee konnte sich bereits etwas setzen. Innerhalb des Neu- und Triebschneepakets befinden sich schwache Zwischenschichten und Graupel. Die Altschneedecke ist \u00fcberwiegend gut verfestigt und kompakt."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Vorarlberg",
+          "website": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_de.html"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr \u00e4ndert sich nicht wesentlich.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Es stellt sich \u00fcberwiegend sonniges, aber sp\u00e4twinterlich kaltes Bergwetter ein. Es ziehen nur ein paar Wolken in gro\u00dfer H\u00f6he durch, erst abends d\u00fcrfte es mit Ann\u00e4herung der n\u00e4chsten St\u00f6rung einzutr\u00fcben beginnen. Temperaturen in 2000m von -9 bis -6 Grad, in 3000m um -10 Grad. H\u00f6henwind: anfangs teils noch m\u00e4\u00dfig, tags\u00fcber meist schwach aus Nordost."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Neu- und Triebschnee k\u00f6nnen von einzelnen Wintersportlern stellenweise als kleine bis mittlere Schneebrettlawine ausgel\u00f6st werden. Gefahrenstellen befinden sich im kammnahen Steilgel\u00e4nde, hinter Gel\u00e4ndekanten und in eingewehten Rinnen und Mulden.\n\nAn sehr steilen sonnigen Grash\u00e4ngen k\u00f6nnen Gleitschneelawinen abgleiten und mittlere Gr\u00f6\u00dfe erreichen. Mit der Sonneneinstrahlung sind Lockerschneelawinen aus dem felsdurchsetzten Steilgel\u00e4nde zu erwarten.",
+        "highlights": "schwache Zwischenschichten innerhalb des Neu- und Triebschneepakets."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "NE",
+            "W",
+            "SE",
+            "SW",
+            "NW",
+            "E",
+            "N",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "SW",
+            "S"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "a1c9c065-65dc-433c-875d-ffdc2e16ddb1",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1500"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-08-07",
+          "name": "Voralpenbereich"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der teils st\u00fcrmische Nordwestwind hat den Neuschnee verfrachtet und es entstanden st\u00f6ranf\u00e4llige Triebschneeansammlungen. Der Neuschnee konnte sich bereits etwas setzen. Innerhalb des Neu- und Triebschneepakets befinden sich schwache Zwischenschichten und Graupel. Neu- und Triebschnee liegen meist nur schattseitig auf einer Altschneedecke, sonst meist auf aperem Boden."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Vorarlberg",
+          "website": "https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_de.html"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr \u00e4ndert sich nicht wesentlich.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Es stellt sich \u00fcberwiegend sonniges, aber sp\u00e4twinterlich kaltes Bergwetter ein. Es ziehen nur ein paar Wolken in gro\u00dfer H\u00f6he durch, erst abends d\u00fcrfte es mit Ann\u00e4herung der n\u00e4chsten St\u00f6rung einzutr\u00fcben beginnen. Temperaturen in 2000m von -9 bis -6 Grad, in 3000m um -10 Grad. H\u00f6henwind: anfangs teils noch m\u00e4\u00dfig, tags\u00fcber meist schwach aus Nordost."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Achtung - abseits gesicherter Pisten verbreitet erhebliche Lawinengefahr."
+    }
+  }
+}

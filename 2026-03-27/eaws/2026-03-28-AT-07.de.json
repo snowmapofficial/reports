@@ -1,0 +1,990 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Mit Neuschnee und st\u00fcrmischem Nordwind entstanden an allen Expositionen teils gro\u00dfe Triebschneeansammlungen. Diese k\u00f6nnen oberhalb der Waldgrenze sehr leicht ausgel\u00f6st werden. Lawinen k\u00f6nnen in oberfl\u00e4chennahen Schichten anrei\u00dfen. Zudem k\u00f6nnen stellenweise Lawinen in bodennahe Schichten der Schneedecke durchrei\u00dfen, besonders an West-, Nord- und Osth\u00e4ngen oberhalb von rund 2200 m. <br/> Die Gef\u00e4hrdung bezieht sich haupts\u00e4chlich auf alpines Schneesportgel\u00e4nde. Wummger\u00e4usche und Risse beim Betreten der Schneedecke sind Alarmzeichen und weisen auf die Gefahr hin. <br/> <br/> Zudem sind trockene Lockerschneelawinen m\u00f6glich, besonders an extrem steilen H\u00e4ngen bei Sonneneinstrahlung. <br/> <br/> An diesem ersten sonnigen Tag ist Zur\u00fcckhaltung angebracht.",
+        "highlights": "Abseits der Pisten verbreitet heikle Lawinensituation."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "N",
+            "SE",
+            "E",
+            "W",
+            "S",
+            "NE",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "frequency": "many",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "E",
+            "W",
+            "NE"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "frequency": "some",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "ac392dc7-fafc-424e-ad1e-2a1e21740072",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP6",
+            "DP1"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-07-27",
+          "name": "Deferegger Alpen Ost"
+        },
+        {
+          "regionID": "AT-07-19",
+          "name": "Glockturmgruppe"
+        },
+        {
+          "regionID": "AT-07-14-02",
+          "name": "K\u00fchtai - Geigenkamm"
+        },
+        {
+          "regionID": "AT-07-14-01",
+          "name": "Kaunergrat"
+        },
+        {
+          "regionID": "AT-07-20",
+          "name": "Wei\u00dfkugelgruppe"
+        },
+        {
+          "regionID": "AT-07-21",
+          "name": "Gurgler Gruppe"
+        },
+        {
+          "regionID": "AT-07-13",
+          "name": "Samnaungruppe"
+        },
+        {
+          "regionID": "AT-07-25",
+          "name": "Las\u00f6rlinggruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-18-02",
+          "name": "Gr\u00f6dner Dolomiten"
+        },
+        {
+          "regionID": "IT-32-BZ-18-01",
+          "name": "L\u00fcsner Berge"
+        },
+        {
+          "regionID": "IT-32-BZ-05-01",
+          "name": "Pfitsch"
+        },
+        {
+          "regionID": "IT-32-BZ-03",
+          "name": "Schnalser Kamm"
+        },
+        {
+          "regionID": "IT-32-BZ-01-02",
+          "name": "Sesvenna Gruppe S\u00fcd"
+        },
+        {
+          "regionID": "IT-32-BZ-01-01",
+          "name": "Sesvenna Gruppe Nord"
+        },
+        {
+          "regionID": "IT-32-BZ-06",
+          "name": "Saldurn-Mastaun Kamm"
+        },
+        {
+          "regionID": "IT-32-BZ-08-01",
+          "name": "Hirzergruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-09",
+          "name": "Pfunderer Berge West"
+        },
+        {
+          "regionID": "IT-32-BZ-08-02",
+          "name": "Jakobspitzegruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-10",
+          "name": "Pfunderer Berge Ost"
+        },
+        {
+          "regionID": "IT-32-BZ-02-01",
+          "name": "Langtaufers"
+        },
+        {
+          "regionID": "IT-32-BZ-04-02",
+          "name": "Ratschings"
+        },
+        {
+          "regionID": "IT-32-BZ-11",
+          "name": "Durreckgruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-04-01",
+          "name": "Stubaier Alpen S\u00fcd"
+        },
+        {
+          "regionID": "IT-32-BZ-12",
+          "name": "Rieserfernergruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-13",
+          "name": "Deferegger Alpen West"
+        },
+        {
+          "regionID": "IT-32-BZ-14",
+          "name": "Ortlergruppe"
+        },
+        {
+          "regionID": "IT-32-BZ-15",
+          "name": "Ultental"
+        },
+        {
+          "regionID": "IT-32-BZ-02-02",
+          "name": "Planeilerberge"
+        },
+        {
+          "regionID": "IT-32-BZ-19",
+          "name": "Pragser Dolomiten"
+        },
+        {
+          "regionID": "IT-32-BZ-07-01",
+          "name": "Hinteres Passeiertal"
+        },
+        {
+          "regionID": "IT-32-BZ-07-02",
+          "name": "Texelgruppe"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Seit Mittwoch fielen 10 bis 20 cm Schnee, lokal auch mehr. <br/> Der Wind blies teils orkanartig. Der Wind hat Neu- und Altschnee intensiv verfrachtet. <br/> <br/> Neu- und Triebschnee liegen oberhalb der Waldgrenze auf einer ung\u00fcnstigen Altschneeoberfl\u00e4che. Die Altschneedecke ist schwach, besonders an West-, Nord- und Osth\u00e4ngen oberhalb von rund 2200 m und an S\u00fcdh\u00e4ngen in der H\u00f6he."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Tirol",
+          "website": "https://lawinen.report"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Lawinen k\u00f6nnen weiterhin leicht ausgel\u00f6st werden.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die umfangreichen Triebschneeansammlungen sind an allen Expositionen oberhalb der Waldgrenze sehr st\u00f6ranf\u00e4llig. Diese k\u00f6nnen in oberfl\u00e4chennahen Schichten ausgel\u00f6st werden und mittlere Gr\u00f6\u00dfe erreichen. Lawinen k\u00f6nnen auch in bodennahe Schichten der Schneedecke durchrei\u00dfen und an West-, Nord- und Osth\u00e4ngen gro\u00df werden. Wummger\u00e4usche und Risse beim Betreten der Schneedecke sowie frische Lawinen sind Alarmzeichen und weisen auf die Gefahr hin. <br/> <br/> Mit der Sonneneinstrahlung sind Lockerschneelawinen m\u00f6glich. Dies vor allem an sehr steilen H\u00e4ngen in windgesch\u00fctzten Lagen.",
+        "highlights": "Abseits gesicherter Pisten ung\u00fcnstige Lawinensituation."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "N",
+            "SE",
+            "E",
+            "W",
+            "S",
+            "NE",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "frequency": "many",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "E",
+            "W",
+            "NE"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "frequency": "some",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "e1653103-83fa-4eca-bffe-7401523a25bc",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP6",
+            "DP1"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-02-03-01-01",
+          "name": "Ankogel- Hochalmgruppe"
+        },
+        {
+          "regionID": "AT-02-03-02",
+          "name": "Hafnergruppe"
+        },
+        {
+          "regionID": "AT-02-01-02-01",
+          "name": "Goldberggruppe S\u00fcd"
+        },
+        {
+          "regionID": "AT-02-01-01",
+          "name": "Glocknergruppe Pasterze"
+        },
+        {
+          "regionID": "AT-07-15",
+          "name": "Tuxer Alpen West"
+        },
+        {
+          "regionID": "AT-07-23-02",
+          "name": "Zillertaler Alpen Nordwest"
+        },
+        {
+          "regionID": "AT-07-23-01",
+          "name": "Zillertaler Alpen Nordost"
+        },
+        {
+          "regionID": "AT-07-26-01",
+          "name": "Glocknergruppe S\u00fcd"
+        },
+        {
+          "regionID": "AT-07-24",
+          "name": "Venedigergruppe S\u00fcd"
+        },
+        {
+          "regionID": "IT-32-BZ-05-03",
+          "name": "Hinteres Ahrntal"
+        },
+        {
+          "regionID": "IT-32-BZ-05-02",
+          "name": "Zillertaler Alpen S\u00fcd"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In den letzten Tagen fielen 20 bis 50 cm Schnee. <br/> Der Wind blies teils orkanartig. Der Nordwestwind hat den Neuschnee und teilweise auch Altschnee verfrachtet. Es entstanden umfangreiche Triebschneeansammlungen. <br/> <br/> Neu- und Triebschnee liegen oberhalb der Waldgrenze auf einer ung\u00fcnstigen Altschneeoberfl\u00e4che. Die Altschneedecke ist schwach, besonders an West-, Nord- und Osth\u00e4ngen oberhalb von rund 2200 m und an S\u00fcdh\u00e4ngen in der H\u00f6he."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Tirol",
+          "website": "https://lawinen.report"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Lawinen k\u00f6nnen leicht ausgel\u00f6st werden.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Der viele Neuschnee und die umfangreichen Triebschneeansammlungen k\u00f6nnen oberhalb der Waldgrenze sehr leicht ausgel\u00f6st werden. Lawinen k\u00f6nnen in oberfl\u00e4chennahen Schichten anrei\u00dfen. Zudem k\u00f6nnen stellenweise Lawinen in bodennahe Schichten der Schneedecke durchrei\u00dfen und gro\u00df werden, besonders an steilen West-, Nord- und Osth\u00e4ngen oberhalb von rund 2200 m. Wummger\u00e4usche und Risse beim Betreten der Schneedecke sowie frische Lawinen sind Alarmzeichen und weisen auf die Gefahr hin. <br/> <br/> Zudem sind Gleitschneelawinen m\u00f6glich, besonders an B\u00f6schungen und Wiesenh\u00e4ngen unterhalb von rund 2400 m. <br/> <br/> Mit der Sonneneinstrahlung sind Lockerschneelawinen zu erwarten. Dies vor allem an sehr steilen H\u00e4ngen in windgesch\u00fctzten Lagen.",
+        "highlights": "Abseits der Pisten verbreitet gef\u00e4hrliche Lawinensituation."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "NW",
+            "N",
+            "SE",
+            "E",
+            "W",
+            "S",
+            "NE",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "frequency": "many",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "E",
+            "W",
+            "NE"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "frequency": "some",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SE",
+            "E",
+            "W",
+            "S",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "upperBound": "2400"
+          },
+          "frequency": "few",
+          "snowpackStability": "very_poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "51a8c869-0b46-4ce6-a0eb-b843c5adf6ae",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP6",
+            "DP1"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-07-02-02",
+          "name": "Lechtaler Alpen Ost"
+        },
+        {
+          "regionID": "AT-07-02-01",
+          "name": "Ammergauer Alpen S\u00fcd"
+        },
+        {
+          "regionID": "AT-07-10",
+          "name": "Verwallgruppe Mitte"
+        },
+        {
+          "regionID": "AT-07-11",
+          "name": "Verwallgruppe Ost"
+        },
+        {
+          "regionID": "AT-07-22",
+          "name": "Stubaier Alpen Mitte"
+        },
+        {
+          "regionID": "AT-07-01",
+          "name": "Allg\u00e4uer Alpen Ost"
+        },
+        {
+          "regionID": "AT-07-12",
+          "name": "Silvretta Ost"
+        },
+        {
+          "regionID": "AT-07-03",
+          "name": "Mieminger Gebirge"
+        },
+        {
+          "regionID": "AT-07-16",
+          "name": "Tuxer Alpen Ost"
+        },
+        {
+          "regionID": "AT-07-07",
+          "name": "Lechtaler Alpen West"
+        },
+        {
+          "regionID": "AT-07-08",
+          "name": "Lechtaler Alpen Mitte"
+        },
+        {
+          "regionID": "AT-07-14-04",
+          "name": "Kalkk\u00f6gel"
+        },
+        {
+          "regionID": "AT-07-09",
+          "name": "Grieskogelgruppe"
+        },
+        {
+          "regionID": "AT-07-14-05",
+          "name": "Serleskamm"
+        },
+        {
+          "regionID": "AT-07-14-03",
+          "name": "Sellrain - Alpeiner Berge"
+        },
+        {
+          "regionID": "AT-07-04-02",
+          "name": "Karwendel Ost"
+        },
+        {
+          "regionID": "AT-07-04-01",
+          "name": "Karwendel West"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Seit Mittwoch fielen 40 bis 60 cm Schnee, lokal auch mehr. Der Wind hat den Neuschnee intensiv verfrachtet. Es entstanden umfangreiche Triebschneeansammlungen. <br/> <br/> Neu- und Triebschnee liegen oberhalb der Waldgrenze auf einer ung\u00fcnstigen Altschneeoberfl\u00e4che. Die Altschneedecke ist schwach, besonders an West-, Nord- und Osth\u00e4ngen oberhalb von rund 2200 m und an S\u00fcdh\u00e4ngen im Hochgebirge."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Tirol",
+          "website": "https://lawinen.report"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Es f\u00e4llt verbreitet etwas Schnee. Lawinen k\u00f6nnen weiterhin leicht ausgel\u00f6st werden.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Triebschneeansammlungen sind an allen Expositionen oberhalb von rund 1800 m st\u00f6ranf\u00e4llig. Diese k\u00f6nnen in oberfl\u00e4chennahen Schichten ausgel\u00f6st werden. <br/> <br/> Lawinen k\u00f6nnen vereinzelt in bodennahe Schichten der Schneedecke durchrei\u00dfen, besonders an sehr steilen West-, Nord- und Osth\u00e4ngen oberhalb von rund 2200 m und an S\u00fcdh\u00e4ngen in der H\u00f6he. Lawinen sind mittelgro\u00df.",
+        "highlights": "Vorsicht vor Triebschnee und schwachem Altschnee."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "N",
+            "SE",
+            "E",
+            "W",
+            "S",
+            "NE",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "frequency": "some",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "E",
+            "W",
+            "NE"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "c4cf3cca-c30e-4bb4-89fc-b6260a704182",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP6",
+            "DP1"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-02-03-01-02",
+          "name": "Reisseckgruppe"
+        },
+        {
+          "regionID": "AT-02-09",
+          "name": "Kreuzeckgruppe"
+        },
+        {
+          "regionID": "AT-02-01-02-02",
+          "name": "Sadniggruppe"
+        },
+        {
+          "regionID": "AT-02-02",
+          "name": "Schobergruppe Ost"
+        },
+        {
+          "regionID": "AT-07-28",
+          "name": "Schobergruppe West"
+        },
+        {
+          "regionID": "AT-07-26-02",
+          "name": "Goldried"
+        },
+        {
+          "regionID": "AT-07-29-03",
+          "name": "Kreuzeckgruppe Osttirol"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In den letzten Tagen fielen 10 bis 20 cm Schnee. Der Nordwestwind hat Neu- und Altschnee intensiv verfrachtet. Mit b\u00f6igem Wind entstanden st\u00f6ranf\u00e4llige Triebschneeansammlungen. <br/> <br/> Neu- und Triebschnee liegen oberhalb von rund 1800 m auf einer ung\u00fcnstigen Altschneeoberfl\u00e4che. Die Altschneedecke ist schwach, besonders an West-, Nord- und Osth\u00e4ngen oberhalb von rund 2200 m und an S\u00fcdh\u00e4ngen in der H\u00f6he."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Tirol",
+          "website": "https://lawinen.report"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Lawinen k\u00f6nnen von einzelnen Wintersportlern ausgel\u00f6st werden.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Triebschneeansammlungen k\u00f6nnen an allen Expositionen oberhalb von rund 1800 m von einzelnen Wintersportlern leicht ausgel\u00f6st werden. Gefahrenstellen liegen vor allem in Rinnen, Mulden und hinter Gel\u00e4ndekanten. Dies auch kammfern sowie in windgesch\u00fctzten Lagen. Lawinen sind mittelgro\u00df. <br/> <br/> Vereinzelt k\u00f6nnen Lawinen auch in bodennahe Schichten der Schneedecke durchrei\u00dfen. Vorsicht vor allem an sehr steilen West-, Nord- und Osth\u00e4ngen oberhalb von rund 2200 m und an S\u00fcdh\u00e4ngen in der H\u00f6he. Ung\u00fcnstig sind besonders \u00dcberg\u00e4nge von wenig zu viel Schnee.",
+        "highlights": "Vorsicht vor frischem Triebschnee."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "N",
+            "SE",
+            "E",
+            "W",
+            "S",
+            "NE",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "frequency": "some",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "N",
+            "E",
+            "W",
+            "NE"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "3f156b3b-72bd-40c0-beef-7ff6a36b263f",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP6",
+            "DP1"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-02-14",
+          "name": "Karnische Alpen Lesachtal"
+        },
+        {
+          "regionID": "AT-02-10",
+          "name": "Gailtaler Alpen West"
+        },
+        {
+          "regionID": "AT-02-15-01",
+          "name": "Karnische Alpen Pl\u00f6ckenpass"
+        },
+        {
+          "regionID": "AT-07-29-02",
+          "name": "Lienzer Dolomiten"
+        },
+        {
+          "regionID": "AT-07-29-01",
+          "name": "Karnische Alpen Osttirol"
+        },
+        {
+          "regionID": "IT-32-BZ-20",
+          "name": "Sextner Dolomiten"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In den letzten Tagen fielen 10 bis 15 cm Schnee. Der Nordwestwind hat Neu- und Altschnee intensiv verfrachtet. Mit b\u00f6igem Wind entstanden st\u00f6ranf\u00e4llige Triebschneeansammlungen. <br/> <br/> Neu- und Triebschnee liegen oberhalb von rund 1800 m auf einer ung\u00fcnstigen Altschneeoberfl\u00e4che. Die Altschneedecke ist schwach, besonders an West-, Nord- und Osth\u00e4ngen oberhalb von rund 2200 m und an S\u00fcdh\u00e4ngen in der H\u00f6he."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Tirol",
+          "website": "https://lawinen.report"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Lawinen k\u00f6nnen von einzelnen Wintersportlern ausgel\u00f6st werden.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Der viele Neuschnee und die umfangreichen Triebschneeansammlungen k\u00f6nnen oberhalb der Waldgrenze leicht ausgel\u00f6st werden. Lawinen k\u00f6nnen in oberfl\u00e4chennahen Schichten anrei\u00dfen und mittlere Gr\u00f6\u00dfe erreichen. Zudem k\u00f6nnen vereinzelt Lawinen in bodennahe Schichten der Schneedecke durchrei\u00dfen, besonders an Schattenh\u00e4ngen in der H\u00f6he. Wummger\u00e4usche sowie Risse beim Betreten der Schneedecke k\u00f6nnen auf die Gefahr hinweisen. <br/> <br/> Mit der Sonneneinstrahlung sind Lockerschneelawinen m\u00f6glich. Dies vor allem an sehr steilen H\u00e4ngen in windgesch\u00fctzten Lagen. <br/> <br/> Zudem sind Gleitschneelawinen zu erwarten, besonders an B\u00f6schungen und Wiesenh\u00e4ngen unterhalb von rund 2400 m.",
+        "highlights": "Abseits der Pisten teils heikle Lawinensituation."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "NW",
+            "N",
+            "SE",
+            "E",
+            "W",
+            "S",
+            "NE",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "frequency": "many",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "a16a9fcf-b12e-4a41-bf6f-7c5c98b35d6a",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-28"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP6",
+            "DP1"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-07-05",
+          "name": "Brandenberger Alpen"
+        },
+        {
+          "regionID": "AT-07-06",
+          "name": "Kaisergebirge - Waidringer Alpen"
+        },
+        {
+          "regionID": "AT-07-18",
+          "name": "Kitzb\u00fcheler Alpen Wildseeloder"
+        },
+        {
+          "regionID": "AT-07-17-02",
+          "name": "Kitzb\u00fcheler Alpen Brixental"
+        },
+        {
+          "regionID": "AT-07-17-01",
+          "name": "Kitzb\u00fcheler Alpen Wildsch\u00f6nau"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Es fielen 30 bis 50 cm Schnee, lokal auch mehr. Der Wind hat den Neuschnee intensiv verfrachtet. Es entstanden umfangreiche Triebschneeansammlungen. <br/> <br/> Neu- und Triebschnee liegen oberhalb der Waldgrenze auf weichen Schichten. Im unteren Teil der Altschneedecke sind vereinzelt st\u00f6ranf\u00e4llige Schwachschichten vorhanden, besonders an Schattenh\u00e4ngen."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Tirol",
+          "website": "https://lawinen.report"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Lawinen k\u00f6nnen weiterhin durch Personen ausgel\u00f6st werden. Die meteorologischen Bedingungen bewirken eine allm\u00e4hliche Stabilisierung der oberfl\u00e4chennahen Schneeschichten.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2026-03-28T16:00:00+00:00",
+            "endTime": "2026-03-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-27T16:00:00+00:00",
+        "endTime": "2026-03-28T16:00:00+00:00"
+      }
+    }
+  ]
+}

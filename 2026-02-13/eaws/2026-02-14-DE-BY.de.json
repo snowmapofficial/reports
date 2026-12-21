@@ -1,0 +1,311 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 2000 m m\u00e4\u00dfig, unterhalb davon gering. Problematisch ist Triebschnee. Schneebrettlawinen k\u00f6nnen bereits mit geringer Zusatzbelastung ausgel\u00f6st werden. Gefahrenstellen befinden sich an eingewehten, steilen H\u00e4ngen der Expositionen Nordwest \u00fcber Nord bis S\u00fcdost, sowie in Rinnen und Mulden. Lawinen k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen, dann wenn tieferliegende Schwachschichten in der Altschneedecke gest\u00f6rt werden. Dies ist an sehr steilen Schattenh\u00e4ngen der Hochlagen mit gro\u00dfer Zusatzbelastung vorstellbar, zum Beispiel durch eine oberfl\u00e4chliche Lawine.",
+        "highlights": "Triebschneepakete klein und st\u00f6ranf\u00e4llig"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "SE",
+            "NW",
+            "E",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "NW",
+            "E",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "eca0d6ee-9e0b-496c-9e35-ef4f9f293861",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-14"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-13T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der Wind der letzten Tage hat den Schnee verfrachtet und der Triebschnee hat sich kleinr\u00e4umig in windgesch\u00fctzten Bereichen abgelagert. Er liegt stellenweise auf Oberfl\u00e4chenreif oder st\u00f6ranf\u00e4lligen, d\u00fcnnen Wind- und Schmelzharschschichten. Einzelne, schlechte Schneedeckentestergebnisse weisen darauf hin, dass tieferliegende, Schichten bestehend aus kantigen Kristallen, oberhalb etwa 1800 m, immer noch st\u00f6ranf\u00e4llig sind. S\u00fcdseitig fehlt bis weit hinauf eine Altschneedecke, exponiertes westseitiges Gel\u00e4nde ist oft abgeblasen. In tieferen Lagen (unterhalb von 1500 m) ist die Altschneedecke feucht oder nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Mit sinkenden Temperaturen und Neuschnee steigt die Lawinengefahr in den n\u00e4chsten Tagen an.",
+          "validTime": {
+            "startTime": "2026-02-14T16:00:00+00:00",
+            "endTime": "2026-02-15T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-13T16:00:00+00:00",
+        "endTime": "2026-02-14T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb der Waldgrenze m\u00e4\u00dfig, unterhalb davon gering. Problematisch ist Triebschnee. Schneebrettlawinen k\u00f6nnen mit geringer Zusatzbelastung ausgel\u00f6st werden. Gefahrenstellen befinden sich an eingewehten, steilen H\u00e4ngen der Expositionen Nordwest \u00fcber Nord bis S\u00fcdost, sowie in Rinnen und Mulden. Sie nehmen an Anzahl und Umfang mit der H\u00f6he zu. Lawinen k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen, vor allem wenn tieferliegende Schwachschichten in der Altschneedecke gest\u00f6rt werden. Dies ist an sehr steilen Schattenh\u00e4ngen oberhalb von 1800 m m\u00f6glich.",
+        "highlights": "Triebschnee meiden!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "SE",
+            "NW",
+            "E",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NE",
+            "NW",
+            "E",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "cee548a8-76e6-4a87-8b12-475f3448be1c",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-14"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-13T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Der Wind der letzten Tage hat den Schnee gro\u00dffl\u00e4chig verfrachtet und der Triebschnee hat sich in windgesch\u00fctzten Bereichen abgelagert. Er liegt stellenweise auf Graupel, Oberfl\u00e4chenreif oder st\u00f6ranf\u00e4lligen, d\u00fcnnen Wind- und Schmelzharschschichten. Zudem sind im Triebschnee schwache Zwischenschichten eingelagert, die in Niederschlagspausen entstanden sind. Einzelne, schlechte Schneedeckentestergebnisse weisen darauf hin, dass tieferliegende Schichten bestehend aus kantigen Kristallen oberhalb etwa 1800 m immer noch st\u00f6ranf\u00e4llig sind. S\u00fcdseitig fehlt bis weit hinauf eine Altschneedecke, exponiertes westseitiges Gel\u00e4nde ist oft abgeblasen. In tieferen Lagen (unterhalb von 1500 m) ist die Altschneedecke feucht oder nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Mit sinkenden Temperaturen und Neuschnee steigt die Lawinengefahr in den n\u00e4chsten Tagen an.",
+          "validTime": {
+            "startTime": "2026-02-14T16:00:00+00:00",
+            "endTime": "2026-02-15T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-13T16:00:00+00:00",
+        "endTime": "2026-02-14T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Frischer Triebschnee kann problematisch sein. Kleine Schneebretter k\u00f6nnen an wenigen Stellen im kammnahen Steilgel\u00e4nde der Expositionen Nordwest \u00fcber Nord bis Ost durch geringe Zusatzbelastung ausgel\u00f6st werden. Die Sturz- und Verletzungsgefahr ist dabei gr\u00f6\u00dfer als die Gefahr einer Versch\u00fcttung.",
+        "highlights": "Ab mittags schlechte Sicht und aufziehender Niederschlag"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "NW",
+            "E",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "d720093b-4cf0-4189-8466-7d77ab074470",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-02-14"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-02-13T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Kleine Triebschneeansammlungen liegen in h\u00f6heren Lagen (oberhalb 1500 m) mancherorts auf st\u00f6ranf\u00e4lligen weichen Schichten. Die Altschneedecke besteht aus mehreren Harschschichten und kantig abgerundeten Schneekristallen, wobei sich die Schichtung in tieferen Lagen (unterhalb von 1500 m), dort wo sie feucht geworden ist zunehmend aufl\u00f6st."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Mit sinkenden Temperaturen und Neuschnee steigt die Lawinengefahr in den n\u00e4chsten Tagen an.",
+          "validTime": {
+            "startTime": "2026-02-14T16:00:00+00:00",
+            "endTime": "2026-02-15T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-02-13T16:00:00+00:00",
+        "endTime": "2026-02-14T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Teilweise schlechter Schneedeckenaufbau und st\u00f6ranf\u00e4lliger Triebschnee"
+    }
+  }
+}

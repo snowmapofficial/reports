@@ -1,0 +1,139 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist m\u00e4\u00dfig. Oberhalb der Waldgrenze ist Triebschnee das Hauptproblem. Schneebrettlawinen k\u00f6nnen durch geringe Zusatzbelastung ausgel\u00f6st werden und erreichen mittlere Gr\u00f6\u00dfe. Die Gefahrenstellen liegen vor allem im kammnahen Steilgel\u00e4nde der Expositionen Nordwest \u00fcber Nord bis Ost, unterhalb von Gel\u00e4ndekanten und in Rinnen und Mulden.\n\nUnterhalb von 2000 m sind zudem Nass- und Gleitschnee problematisch. An sehr steilen H\u00e4ngen mit glattem Untergrund, wie zum Beispiel auf Wiesen und im lichten Bergwald, k\u00f6nnen sich Gleitschneelawinen von selbst l\u00f6sen. Aus extrem steilen Bereichen l\u00f6sen sich Lockerschneelawinen. Nasse Lawinen erreichen in schneereichen Regionen mittlere Gr\u00f6\u00dfe.",
+        "highlights": "Triebschneeansammlungen in der H\u00f6he sind st\u00f6ranf\u00e4llig und teils schwer zu erkennen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "E",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "NW",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NE",
+            "N"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "68095fc4-aeb6-4173-ac04-41d61cf38a2f",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-04-04"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-04-03T15:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "\u00c4ltere und frische Triebschneeansammlungen liegen in h\u00f6heren Lagen auf weichen Schichten und Graupel. In einem H\u00f6henband von ca. 1500 m bis 2000 m befindet sich unterhalb des Neuschneepakets der vergangenen Woche schattseitig eine Schmelzkruste, unter der sich kantige Kristalle gebildet haben. Diese sind zum Teil noch st\u00f6ranf\u00e4llig. Tiefliegende Schichten aus kantig aufgebauten Kristallen an der Basis der Schneedecke sind kaum noch zu st\u00f6ren. In mittleren Lagen ist der Schnee am Boden h\u00e4ufig nass. Bei warmen Temperaturen, Bew\u00f6lkung und Regen durchfeuchtet die Schneedecke zunehmend."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Das Nassschneeproblem r\u00fcckt in den Vordergrund, Fr\u00fchjahrsverh\u00e4ltnisse mit tageszeitlichem Anstieg der Lawinengefahr und Firn entstehen jedoch erst in der kommenden Woche.",
+          "validTime": {
+            "startTime": "2026-04-04T15:00:00+00:00",
+            "endTime": "2026-04-05T15:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-04-03T15:00:00+00:00",
+        "endTime": "2026-04-04T15:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Oben Schneebrettgefahr, unten Nass- und Gleitschnee."
+    }
+  }
+}

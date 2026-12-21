@@ -1,0 +1,150 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb 1600 m m\u00e4\u00dfig, unterhalb davon gering. Altschnee ist das Hauptproblem. Mit gro\u00dfer Zusatzbelastung k\u00f6nnen an Steilh\u00e4ngen in den Expositionen West \u00fcber Nord bis Ost vereinzelt mittlere Schneebrettlawinen ausgel\u00f6st werden. Vorsicht vor allem in den Hochlagen an \u00dcbergangsbereichen von wenig zu viel Schnee, zum Beispiel bei der Einfahrt in Rinnen und Mulden.\n\nIn mittleren Lagen sind auf H\u00e4ngen mit glattem Untergrund vereinzelt Gleitschneelawinen m\u00f6glich. Gleitschneelawinen k\u00f6nnen auch an schattigen H\u00e4ngen und zu jeder Tages- und Nachtzeit auftreten. Sie erreichen kleine bis mittlere Gr\u00f6\u00dfe.",
+        "highlights": "Altschneeproblem in h\u00f6heren Lagen beachten!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "W",
+            "E",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SW",
+            "NW",
+            "W",
+            "S",
+            "N",
+            "E",
+            "NE",
+            "SE"
+          ],
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "da908ce0-23fe-4a7c-b178-73a49957007a",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-03-02"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-03-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In Schattenh\u00e4ngen h\u00f6herer Lagen sind tiefer in der Schneedecke schwache Schichten, bestehend aus kantigen Kristallen zu finden. Diese werden meist durch kompakte oder verharschte Schneeschichten \u00fcberdeckt. Die Abstrahlung ist in der Nacht durch Wolken vermindert und die Feuchtigkeit verbleibt in mittleren Lagen in der Schneedecke. Zum Boden hin ist die Schneedecke teils nass und gleitet."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Das Altschneeproblem entspannt sich nur langsam.",
+          "validTime": {
+            "startTime": "2026-03-02T16:00:00+00:00",
+            "endTime": "2026-03-03T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-03-01T16:00:00+00:00",
+        "endTime": "2026-03-02T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Wenig Abstrahlung und weiche Schneedecke"
+    }
+  }
+}
