@@ -1,0 +1,634 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "La neve fresca e il vento hanno fatto aumentare notevolmente il pericolo di valanghe. Nei tratti di alta quota i punti a rischio stanno aumentando rapidamente e si concentrano principalmente nel settore nord. La neve fresca trasportata dal vento pu\u00f2 provocare una valanga di tipo \u00abneve a lastra\u00bb di media entit\u00e0 anche con un carico aggiuntivo minimo.",
+        "highlights": "Neve fresca appena caduta!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "E",
+            "NW",
+            "NE",
+            "N"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "1900"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "45d5034f-1f1f-4dc1-b052-dcfa822196bc",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-21",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-14",
+              "2026-12-15",
+              "2026-12-16",
+              "2026-12-17",
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20"
+            ],
+            "dangerRatings": {
+              "AT-06-18-01": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-06-18-03": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "AT-06-04-02": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1900"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1900"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "it",
+      "publicationTime": "2026-12-20T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-18-01",
+          "name": "Western Mur Mountains"
+        },
+        {
+          "regionID": "AT-06-18-03",
+          "name": "Western Gurktal Alps"
+        },
+        {
+          "regionID": "AT-06-04-02",
+          "name": "Tauri di Schladming meridionali"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Nelle ultime 24 ore sono caduti dai 20 ai 40 cm di neve fresca. Le precipitazioni pi\u00f9 abbondanti sono state registrate nella zona del Turrach. La neve fresca si \u00e8 depositata su un manto di neve pregressa compatta o umida. L\u2019adesione tra i due strati non \u00e8 sufficiente. Il manto di neve pregressa \u00e8 prevalentemente umido."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Non si prevedono variazioni significative del pericolo di valanghe. Il pericolo di valanghe da lastroni di neve nel settore nord persiste.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-12-21T16:00:00+00:00",
+            "endTime": "2026-12-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-20T16:00:00+00:00",
+        "endTime": "2026-12-21T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Luned\u00ec il cielo sar\u00e0 molto nuvoloso. Nel corso della giornata inizier\u00e0 a nevicare. Il limite delle nevicate scender\u00e0 a 1400 m. Non sono tuttavia previste precipitazioni abbondanti. Il vento si attenuer\u00e0. Nel pomeriggio, a 2000 m, la temperatura sar\u00e0 di -3 gradi."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Alle quote elevate, nel settore nord, possono verificarsi valanghe da lastra di neve anche con un carico aggiuntivo minimo. I punti a rischio si trovano nel settore nord esteso, al di sopra del limite della vegetazione arborea. \nSui pendii ripidi con fondo liscio, le valanghe da neve scivolante possono staccarsi spontaneamente in qualsiasi momento.",
+        "highlights": "Neve trasportata dal vento nel settore nord!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "W",
+            "E",
+            "NW",
+            "NE",
+            "N"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "SW",
+            "W",
+            "S",
+            "SE",
+            "E",
+            "NW",
+            "NE",
+            "N"
+          ],
+          "dangerRatingValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "c700bf45-c960-468c-9510-f33705e470c5",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-21",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-14",
+              "2026-12-15",
+              "2026-12-16",
+              "2026-12-17",
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20"
+            ],
+            "dangerRatings": {
+              "AT-06-09": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-18-02": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "AT-06-06": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-10-01": [
+                "high",
+                "high",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-17": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "AT-06-10-02": [
+                "high",
+                "high",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-05": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-03": [
+                "high",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-02": [
+                "high",
+                "high",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-01": [
+                "high",
+                "high",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-11": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-07-02": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-06-07-01": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-08-02": [
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-08-01": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-06-04-01": [
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "it",
+      "publicationTime": "2026-12-20T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-09",
+          "name": "Alpi dell'Eisenerz"
+        },
+        {
+          "regionID": "AT-06-18-02",
+          "name": "Eastern Gurktal Alps"
+        },
+        {
+          "regionID": "AT-06-06",
+          "name": "Tauri di Rottenmann"
+        },
+        {
+          "regionID": "AT-06-10-01",
+          "name": "Styrian Ybbstaler Alps"
+        },
+        {
+          "regionID": "AT-06-17",
+          "name": "Alpi di Seetal"
+        },
+        {
+          "regionID": "AT-06-10-02",
+          "name": "Monti del Hochschwab"
+        },
+        {
+          "regionID": "AT-06-05",
+          "name": "Tauri di W\u00f6lz settentrionali"
+        },
+        {
+          "regionID": "AT-06-03",
+          "name": "Alpi dell'Ennstal"
+        },
+        {
+          "regionID": "AT-06-02",
+          "name": "Totes Gebirge meridionali"
+        },
+        {
+          "regionID": "AT-06-01",
+          "name": "Monti del Dachstein"
+        },
+        {
+          "regionID": "AT-06-11",
+          "name": "Alpi di M\u00fcrzsteg"
+        },
+        {
+          "regionID": "AT-06-07-02",
+          "name": "Eastern Mur Mountains"
+        },
+        {
+          "regionID": "AT-06-07-01",
+          "name": "Southern W\u00f6lz Tauern"
+        },
+        {
+          "regionID": "AT-06-08-02",
+          "name": "Alpi di Gaal"
+        },
+        {
+          "regionID": "AT-06-08-01",
+          "name": "Tauri di Trieben"
+        },
+        {
+          "regionID": "AT-06-04-01",
+          "name": "Tauri di Schladming settentrionali"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "La neve fresca trasportata dal vento tempestoso da sud nel settore nord non ha ancora avuto il tempo di assestarsi. Il legame tra la neve fresca e il manto nevoso preesistente \u00e8 molto debole.  Nell\u2019area in cui \u00e8 presente un manto di neve pregressa permangono ancora strati deboli costituiti da cristalli angolari."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Il problema della neve compattata rimane, per il momento, il problema principale!",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-12-21T16:00:00+00:00",
+            "endTime": "2026-12-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-20T16:00:00+00:00",
+        "endTime": "2026-12-21T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Luned\u00ec le montagne saranno per lo pi\u00f9 avvolte dalle nuvole. Nel pomeriggio inizier\u00e0 a nevicare leggermente tra le Alpi di Gaal e il Rax, senza per\u00f2 raggiungere grandi quantit\u00e0 di precipitazioni. Le temperature scenderanno leggermente. Il limite delle nevicate scender\u00e0 a 1400 m e a 2000 m sono previsti -2 gradi. Il vento si attenuer\u00e0."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Il pericolo di valanghe \u00e8 basso, ma sussiste comunque il rischio di piccole valanghe da lastrone. Ci\u00f2 vale soprattutto nei tratti ripidi con maggiore accumulo di neve, nonch\u00e9 nei canaloni e nelle conche ripide. Le lenti di neve fresca possono essere provocate dal passaggio di uno sciatore alpinista.",
+        "highlights": "Neve scarsa \u2013 prestare attenzione ai punti di pericolo isolati."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "SW",
+            "W",
+            "S",
+            "SE",
+            "E"
+          ],
+          "dangerRatingValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "0fbf9624-1bd4-40ca-a598-a00484299306",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-21",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-14",
+              "2026-12-15",
+              "2026-12-16",
+              "2026-12-17",
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20"
+            ],
+            "dangerRatings": {
+              "AT-06-13-01": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-06-14-01": [
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-06-12": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-06-16": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-06-15-01": [
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-06-13-03": [
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-06-13-02": [
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low",
+                "low",
+                "low"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "it",
+      "publicationTime": "2026-12-20T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "AT-06-13-01",
+          "name": "Eastern Fischbach Alps"
+        },
+        {
+          "regionID": "AT-06-14-01",
+          "name": "Western Fischbach Alps"
+        },
+        {
+          "regionID": "AT-06-12",
+          "name": "Alpi di M\u00fcrztal"
+        },
+        {
+          "regionID": "AT-06-16",
+          "name": "Koralpe orientale"
+        },
+        {
+          "regionID": "AT-06-15-01",
+          "name": "Stub- e Gleinalpe"
+        },
+        {
+          "regionID": "AT-06-13-03",
+          "name": "Jogelland"
+        },
+        {
+          "regionID": "AT-06-13-02",
+          "name": "Styrian Wechsel Area"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "C'\u00e8 poca neve. Con l'innalzamento delle temperature, la neve si \u00e8 inumidita. In alcuni punti si \u00e8 formata anche una crosta dura, ricoperta da uno strato di neve fresca di scarso spessore."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Steiermark",
+          "website": "https://www.lawine-steiermark.at"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Il pericolo di valanghe aumenta leggermente nella zona compresa tra Turrach e Koralpe. La neve fresca e il vento forte da sud-ovest determineranno domenica un aumento del pericolo di valanghe a lastra.",
+          "tendencyType": "increasing",
+          "validTime": {
+            "startTime": "2026-12-21T16:00:00+00:00",
+            "endTime": "2026-12-22T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-20T16:00:00+00:00",
+        "endTime": "2026-12-21T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Il luned\u00ec sar\u00e0 molto nuvoloso. Nel corso della giornata le nevicate diventeranno pi\u00f9 frequenti nella zona di transizione e sulla Koralpe. Non sono tuttavia previste precipitazioni abbondanti. Il vento soffier\u00e0 solo leggermente da sud-ovest. Il limite delle nevicate scende a 1400 m. A 1500 m la temperatura \u00e8 di 0 gradi."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Neve trasportata dal vento nel settore nord!"
+    }
+  }
+}
