@@ -1,0 +1,172 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2026-12-20T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-20T23:00:00Z",
+      "endTime" : "2026-12-21T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "In these regions the avalanche danger is high (level 4). <br/> At lower altitudes, further rainfall will be added to the snowfall that has already fallen.",
+      "comment" : "As a consequence of new snow and wind, large surface-area wind slabs will form in all aspects. They are barely recognisable because of the poor visibility. In particular in regions exposed to heavier precipitation the avalanche prone locations are more prevalent. Places where weaknesses exist in the old snowpack are especially precarious. In all aspects large to very large avalanches are possible. They can be triggered in the old snowpack. As a consequence of the rain moist and wet avalanches are possible below approximately 1800 m. It is inadvisable to engage in winter sport activities."
+    },
+    "snowpackStructure" : {
+      "comment" : "The new snow and wind slabs will be deposited on the unfavourable surface of an old snowpack. Weak layers exist in the snowpack. The weather conditions will give rise to increasing and thorough wetting of the snowpack below approximately 1800 m."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Light snowfall.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-21T23:00:00Z",
+        "endTime" : "2026-12-22T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-21"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "many",
+      "avalancheSize" : 4,
+      "aspects" : [ "SE", "NW", "W", "NE", "E", "SW", "S", "N" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "many",
+      "avalancheSize" : 4,
+      "aspects" : [ "SE", "NW", "W", "NE", "E", "SW", "S", "N" ]
+    }, {
+      "problemType" : "wet_snow",
+      "elevation" : {
+        "upperBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "SE", "NW", "W", "NE", "E", "SW", "S", "N" ]
+    } ],
+    "bulletinID" : "f00ddf8d-2e2c-4995-8190-0af27cad94e4",
+    "dangerRatings" : [ {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "upperBound" : "1800"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "high",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "CANIN",
+      "regionID" : "IT-36-UD-04"
+    }, {
+      "name" : "ALPI GIULIE SENZA CANIN",
+      "regionID" : "IT-36-UD-03"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-20T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-20T23:00:00Z",
+      "endTime" : "2026-12-21T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Considerable avalanche danger will prevail. In regions exposed to heavier precipitation the avalanche prone locations are more prevalent.",
+      "comment" : "In particular in the regions exposed to heavier precipitation large to very large avalanches are possible. They can be triggered in the old snowpack. As a consequence of new snow and wind, wind slabs will form. They are barely recognisable because of the poor visibility. Places where weaknesses exist in the old snowpack are especially precarious. Avalanches can in many places be released, even by a single winter sport participant. Backcountry touring calls for experience in the assessment of avalanche danger."
+    },
+    "snowpackStructure" : {
+      "comment" : "The new snow and wind slabs will be deposited on the unfavourable surface of an old snowpack. Weak layers exist in the snowpack."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Light snowfall.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-21T23:00:00Z",
+        "endTime" : "2026-12-22T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-21"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "SE", "NW", "W", "NE", "E", "SW", "S", "N" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "SE", "NW", "W", "NE", "E", "SW", "S", "N" ]
+    } ],
+    "bulletinID" : "dcabfff0-bd68-4451-8789-86515d41a6a0",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "PRALPI CARNICHE ORIENTALI",
+      "regionID" : "IT-36-PN-02"
+    }, {
+      "name" : "PREALPI GIULIE",
+      "regionID" : "IT-36-UD-05"
+    }, {
+      "name" : "PREALPI CARNICHE OCCIDENTALI",
+      "regionID" : "IT-36-PN-01"
+    }, {
+      "name" : "ALPI CARNICHE ORIENTALI",
+      "regionID" : "IT-36-UD-02"
+    }, {
+      "name" : "ALPI CARNICHE OCCIDENTALI",
+      "regionID" : "IT-36-UD-01"
+    } ]
+  } ]
+}
