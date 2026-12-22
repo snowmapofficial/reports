@@ -1,0 +1,110 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "In the upper reaches of the Tatra Mountains, rain mixed with strong winds fell throughout the day; in the afternoon, the rain turned to snow, still accompanied by strong winds.In the areas around the ridges, one can expect deposits of drifted snow. \nBelow 1,700 m, the snow is still soggy and slippery on the ground. \nConditions for hiking are unfavorable. \n[ATTENTION: The translation is automatic]"
+      },
+      "avalancheProblems": [
+        {
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "problemType": "wet_snow",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "problemType": "gliding_snow",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "PLTOPR263091",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-22"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "en",
+      "publicationTime": "2026-12-21T16:13:06+01:00",
+      "regions": [
+        {
+          "regionID": "PL-12-01",
+          "name": "Tatry Wysokie"
+        },
+        {
+          "regionID": "PL-12-02",
+          "name": "Tatry Zachodnie"
+        }
+      ],
+      "source": {
+        "provider": {
+          "contactPerson": {
+            "name": "Marcin Witek"
+          },
+          "name": "Tatrza\u0144skie OPR",
+          "website": "https://lawiny.topr.pl/en/home-english/"
+        }
+      },
+      "tendency": [
+        {
+          "tendencyType": "steady"
+        }
+      ],
+      "validTime": {
+        "startTime": "2026-12-21T17:00:00+01:00",
+        "endTime": "2026-12-22T20:00:00+01:00"
+      }
+    }
+  ]
+}
