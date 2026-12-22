@@ -1,0 +1,103 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2026-12-21T16:23:13Z",
+    "validTime" : {
+      "startTime" : "2026-12-21T23:00:00Z",
+      "endTime" : "2026-12-22T23:00:00Z"
+    },
+    "unscheduled" : true,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Weiter oben ist die Gefahr \"erheblich\" (Stufe 3).",
+      "comment" : "Mit Neuschnee und Wind entstanden in den letzten Tagen vor allem in den Hauptniederschlagsgebieten Triebschneeansammlungen. Die Gefahrenstellen liegen an Felswandfüßen und hinter Geländekanten sowie in Kammlagen, Rinnen und Mulden. Besonders heikel sind Stellen, wo Schwachstellen im Altschnee vorhanden sind. Lawinen können schon von einzelnen Wintersportlern ausgelöst werden. Touren erfordern Erfahrung in der Beurteilung der Lawinengefahr. Die Mitreiß- und Absturzgefahr sollte beachtet werden. In some areas, at lower elevations, the level of danger is lower."
+    },
+    "snowpackStructure" : {
+      "comment" : "Die Triebschneeansammlungen liegen auf einer ungünstigen Altschneeoberfläche. In der Schneedecke sind Schwachschichten vorhanden. <br/> In tiefen Lagen liegt wenig Schnee."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Es ist meist sonnig.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-22T23:00:00Z",
+        "endTime" : "2026-12-23T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-22"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2000"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "NW", "NE", "SW", "N", "W", "S", "E", "SE" ]
+    }, {
+      "problemType" : "persistent_weak_layers",
+      "elevation" : {
+        "lowerBound" : "2000"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "NW", "NE", "N", "SW", "W", "S", "E", "SE" ]
+    }, {
+      "problemType" : "persistent_weak_layers",
+      "elevation" : {
+        "upperBound" : "2000"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "fair",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "NW", "NE", "SW", "N", "W", "S", "E", "SE" ]
+    } ],
+    "bulletinID" : "9311ddb4-8095-4bbe-b045-fc58bf220566",
+    "dangerRatings" : [ {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "upperBound" : "2000"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "2000"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "de",
+    "regions" : [ {
+      "name" : "PRALPI CARNICHE ORIENTALI",
+      "regionID" : "IT-36-PN-02"
+    }, {
+      "name" : "PREALPI GIULIE",
+      "regionID" : "IT-36-UD-05"
+    }, {
+      "name" : "PREALPI CARNICHE OCCIDENTALI",
+      "regionID" : "IT-36-PN-01"
+    }, {
+      "name" : "CANIN",
+      "regionID" : "IT-36-UD-04"
+    }, {
+      "name" : "ALPI GIULIE SENZA CANIN",
+      "regionID" : "IT-36-UD-03"
+    }, {
+      "name" : "ALPI CARNICHE ORIENTALI",
+      "regionID" : "IT-36-UD-02"
+    }, {
+      "name" : "ALPI CARNICHE OCCIDENTALI",
+      "regionID" : "IT-36-UD-01"
+    } ]
+  } ]
+}
