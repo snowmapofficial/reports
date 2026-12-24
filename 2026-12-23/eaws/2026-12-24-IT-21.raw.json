@@ -1,0 +1,370 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2026-12-23T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-23T23:00:00Z",
+      "endTime" : "2026-12-24T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Wind slabs represent the main danger.",
+      "comment" : "The wind slabs are mostly large and can in some cases be released easily. The avalanche prone locations are to be found in particular adjacent to ridgelines and in gullies and bowls and at transitions from a shallow to a deep snowpack. Along the border with Switzerland these avalanche prone locations are more prevalent and larger. <br/> In the regions exposed to heavier precipitation the avalanches can be triggered in the faceted old snow and reach large size. The avalanche prone locations are sometimes covered with new snow and are difficult to recognise. Experience and restraint are required."
+    },
+    "snowpackStructure" : {
+      "comment" : "Over a wide area 50 to 70 cm of snow, and even more in some localities, has fallen since Saturday above approximately 1500 m. <br/> In particular at high altitude the amount of snow is subject to significant local variations. The moderate wind has transported the new snow significantly. <br/> In some cases the wind slabs have bonded still only poorly with the old snowpack. <br/> Weak layers exist in the snowpack at intermediate and high altitudes, in particular on shady slopes."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "As a consequence of the foehn wind from the north the prevalence of the avalanche prone locations will increase as the day progresses.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-24T23:00:00Z",
+        "endTime" : "2026-12-25T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-24"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2300"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "E", "NE", "NW", "N", "SE" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "upperBound" : "2300"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "NE", "NW", "N" ]
+    } ],
+    "bulletinID" : "c3294686-487b-4928-9a46-b015499a24d3",
+    "dangerRatings" : [ {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "upperBound" : "2300"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "2300"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Alpi Pennine di confine",
+      "regionID" : "IT-21-VB-01"
+    }, {
+      "name" : "Alpi Lepontine Nord",
+      "regionID" : "IT-21-VB-02"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-23T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-23T23:00:00Z",
+      "endTime" : "2026-12-24T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Wind slabs and weakly bonded old snow require caution.",
+      "comment" : "The wind slabs of the last few days remain in some cases prone to triggering in particular on steep shady slopes. In the regions exposed to heavier precipitation the avalanches can be triggered in the faceted old snow. Avalanches can be released by people and reach medium size. The avalanche prone locations are to be found in particular above approximately 2300 m. Along the border with France the avalanche prone locations are more prevalent."
+    },
+    "snowpackStructure" : {
+      "comment" : "Over a wide area 20 to 40 cm of snow, and even more in some localities, has fallen since Saturday above approximately 1500 m. <br/> The wind has transported the new snow. Large-grained weak layers exist in the snowpack at intermediate and high altitudes, in particular on shady slopes. <br/> In some cases the various wind slabs have bonded still only poorly with the old snowpack. Stability tests and reports filed by observers confirm this situation. <br/> <br/> Steep sunny slopes intermediate and high altitudes: The snowpack is largely stable and its surface has a melt-freeze crust. The surface of the snowpack will soften during the day."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Gradual increase in danger of moist avalanches as a consequence of warming.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-24T23:00:00Z",
+        "endTime" : "2026-12-25T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-24"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6", "DP5" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2300"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "E", "NE", "NW", "N", "SE" ]
+    }, {
+      "problemType" : "persistent_weak_layers",
+      "elevation" : {
+        "lowerBound" : "2300"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "W", "NE", "NW", "N" ]
+    } ],
+    "bulletinID" : "7f846cff-175a-4d19-a62c-b51ead1e8080",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "2300"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "lowerBound" : "2300"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Alpi Marittime Orientali",
+      "regionID" : "IT-21-CN-04"
+    }, {
+      "name" : "Alpi Liguri",
+      "regionID" : "IT-21-CN-05"
+    }, {
+      "name" : "Alpi Marittime Occidentali",
+      "regionID" : "IT-21-CN-02"
+    }, {
+      "name" : "Alpi Cozie Sud",
+      "regionID" : "IT-21-CN-03"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-23T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-23T23:00:00Z",
+      "endTime" : "2026-12-24T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Wind slabs in the high Alpine regions.",
+      "comment" : "The small quantity of fresh snow and in particular the mostly small wind slabs can be released by a single winter sport participant in some cases on very steep shady slopes at high altitude. <br/> Especially at elevated altitudes the avalanches can be triggered in the faceted old snow and reach medium size."
+    },
+    "snowpackStructure" : {
+      "comment" : "15 to 30 cm of snow has fallen since Saturday above approximately 1500 m. <br/> The southerly wind has transported the new snow. In some cases the wind slabs have bonded still only poorly with the old snowpack. <br/> <br/> Individual weak layers exist in the snowpack at elevated altitudes, in particular on shady slopes. <br/> In particular at high altitude snow depths vary greatly, depending on the infuence of the wind. <br/> In particular in the Prealps only a little snow is lying."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Gradual increase in danger of moist avalanches as a consequence of warming.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-24T23:00:00Z",
+        "endTime" : "2026-12-25T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-24"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP5", "DP6" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2400"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "E", "W", "NE", "NW", "N" ]
+    } ],
+    "bulletinID" : "9a48d7f4-fd17-46a7-9628-7c96f82faf14",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "2400"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "lowerBound" : "2400"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Alpi Cozie Sud di confine",
+      "regionID" : "IT-21-CN-01"
+    }, {
+      "name" : "Alpi Graie di confine",
+      "regionID" : "IT-21-TO-01"
+    }, {
+      "name" : "Alpi Cozie",
+      "regionID" : "IT-21-TO-04"
+    }, {
+      "name" : "Alpi Cozie Nord di confine",
+      "regionID" : "IT-21-TO-02"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-23T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-23T23:00:00Z",
+      "endTime" : "2026-12-24T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Wind slabs represent the main danger.",
+      "comment" : "The wind slabs are mostly easy to recognise. The avalanche prone locations are to be found in particular on steep shady slopes above approximately 2300 m, and adjacent to ridgelines and in gullies and bowls. <br/> The avalanches can penetrate even deep layers and reach medium size in isolated cases. Experience and restraint are required."
+    },
+    "snowpackStructure" : {
+      "comment" : "Over a wide area 50 to 70 cm of snow has fallen since Saturday above approximately 1500 m. <br/> In particular at high altitude the amount of snow is subject to significant local variations. The moderate wind has transported the new snow significantly. <br/> High Alpine regions, above approximately 2500 m, in particular on shady slopes. Individual weak layers exist in the snowpack. In some cases the wind slabs have bonded still only poorly with the old snowpack. <br/> <br/> Steep sunny slopes intermediate and high altitudes: The snowpack is fairly homogeneous and its surface has a melt-freeze crust. The surface of the snowpack will soften during the day."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Gradual increase in danger of moist avalanches as a consequence of warming.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-24T23:00:00Z",
+        "endTime" : "2026-12-25T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-24"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2300"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "E", "W", "NE", "NW", "N" ]
+    } ],
+    "bulletinID" : "2230c5b5-391f-40b0-bc61-15d70c8bb6b5",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "2300"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "lowerBound" : "2300"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Alpi Lepontine Sud",
+      "regionID" : "IT-21-VB-03"
+    }, {
+      "name" : "Alpi Pennine",
+      "regionID" : "IT-21-VC-01"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-23T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-23T23:00:00Z",
+      "endTime" : "2026-12-24T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Wind slabs require caution.",
+      "comment" : "The wind slabs of the last few days can be released in some cases above approximately 2400 m. The avalanche prone locations are to be found in particular at transitions from a shallow to a deep snowpack, when entering gullies and bowls for example and in places that are protected from the wind. Medium-sized avalanches are possible. Along the border with France the avalanche prone locations are more prevalent. <br/> In the regions exposed to heavier precipitation the avalanches can be triggered in the faceted old snow."
+    },
+    "snowpackStructure" : {
+      "comment" : "30 to 40 cm of snow has fallen since Saturday above approximately 1500 m. <br/> The wind has transported the new snow. The new snow and wind slabs of the last few days are lying on top of a weakly bonded old snowpack in particular on shady slopes at intermediate and high altitudes. <br/> Avalanche prone weak layers exist in the snowpack in particular at intermediate and high altitudes. <br/> Steep sunny slopes intermediate and high altitudes: The snowpack is largely stable and its surface has a melt-freeze crust."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Gradual increase in danger of moist avalanches as a consequence of warming.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-24T23:00:00Z",
+        "endTime" : "2026-12-25T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-24"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6", "DP5" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2400"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "E", "W", "NE", "NW", "N" ]
+    }, {
+      "problemType" : "persistent_weak_layers",
+      "elevation" : {
+        "lowerBound" : "2500"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "W", "NE", "NW", "N" ]
+    } ],
+    "bulletinID" : "4a82eecc-8362-4a96-a96a-baa338ecfa52",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "2400"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "lowerBound" : "2400"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "IT-21-TO-05",
+      "regionID" : "IT-21-TO-05"
+    }, {
+      "name" : "Alpi Graie",
+      "regionID" : "IT-21-TO-03"
+    } ]
+  } ]
+}
