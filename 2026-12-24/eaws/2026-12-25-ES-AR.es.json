@@ -1,0 +1,683 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Con el aumento de la temperatura diurna y la radiaci\u00f3n solar, en el transcurso de la jornada el peligro de aludes de nieve h\u00fameda aumentar\u00e1 al grado 3 (notable). En particular en las laderas solanas inclinadas, son probables avalanchas de placa h\u00fameda de tama\u00f1o mediano en todas las cotas. Adem\u00e1s son de esperar aludes de deslizamiento basal en cualquier momento. <br/> <br/> Las acumulaciones de nieve venteada deben evaluarse con cautela sobre todo en laderas umbr\u00edas inclinadas por encima de los 2000 m aproximadamente. Las placas de viento pueden ser desencadenadas al paso de un monta\u00f1ero y alcanzar un tama\u00f1o mediano. Los aludes pueden, de manera aislada, desprenderse por las capas m\u00e1s profundas y alcanzar tama\u00f1os bastante grandes en particular en las zonas umbr\u00edas y protegidas del viento. Los lugares peligrosos por aludes de nieve seca se encuentran sobre todo en las transiciones de manto delgado a grueso, como por ejemplo en la entrada de canales y cubetas y cerca de collados y cordales.",
+        "highlights": "Con el aumento de la temperatura, la probabilidad de desencadenamiento de aludes de nieve h\u00fameda aumentar\u00e1 sobre todo en las laderas solanas inclinadas."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "E",
+            "NW",
+            "NE"
+          ],
+          "avalancheSize": 3,
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "frequency": "some",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "E",
+            "SE",
+            "SW",
+            "S",
+            "W"
+          ],
+          "avalancheSize": 2,
+          "dangerRatingValue": "moderate",
+          "frequency": "few",
+          "snowpackStability": "very_poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "3ee6bd3e-7a83-4c0e-a010-5cd35cbaaa36",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20",
+              "2026-12-21",
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24"
+            ],
+            "dangerRatings": {
+              "ES-AR-01": [
+                "moderate",
+                "moderate",
+                "high",
+                "high",
+                "high",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-02": [
+                "moderate",
+                "considerable",
+                "high",
+                "high",
+                "high",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-10": [
+                "moderate",
+                "moderate",
+                "high",
+                "high",
+                "high",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-05": [
+                "moderate",
+                "considerable",
+                "high",
+                "high",
+                "high",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-06": [
+                "moderate",
+                "considerable",
+                "high",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-03": [
+                "moderate",
+                "considerable",
+                "high",
+                "high",
+                "high",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-04": [
+                "moderate",
+                "moderate",
+                "high",
+                "high",
+                "high",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-09": [
+                "moderate",
+                "considerable",
+                "high",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-07": [
+                "moderate",
+                "moderate",
+                "high",
+                "high",
+                "high",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-08": [
+                "moderate",
+                "moderate",
+                "high",
+                "high",
+                "high",
+                "considerable",
+                "considerable"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://static-aludes.aragon.es/media_files/ES-AR/db86d806-240e-4b68-84e2-30fffe8936cd.webp",
+              "copyright": "Ruper Unzu\u00e9",
+              "date": "2026-12-23",
+              "microRegionId": "ES-AR-08"
+            },
+            {
+              "url": "https://static-aludes.aragon.es/media_files/ES-AR/1b9b7146-d026-440a-bb30-c9fb17f36e08.webp",
+              "copyright": "Iban Gonz\u00e1lez",
+              "date": "2026-12-24",
+              "microRegionId": "ES-AR-03",
+              "locationName": "pico Ast\u00fan"
+            },
+            {
+              "url": "https://static-aludes.aragon.es/media_files/ES-AR/64b68150-25e0-45cd-b928-bc2bae07ad14.webp",
+              "copyright": "Iban Gonz\u00e1lez",
+              "date": "2026-12-23",
+              "microRegionId": "ES-AR-03",
+              "locationName": "Astun"
+            }
+          ]
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "es",
+      "publicationTime": "2026-12-24T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "ES-AR-01",
+          "name": "Franja norte de los Valles Occidentales"
+        },
+        {
+          "regionID": "ES-AR-02",
+          "name": "Franja sur de los Valles Occidentales"
+        },
+        {
+          "regionID": "ES-AR-10",
+          "name": "Cabeceras del Ara - Bujaruelo"
+        },
+        {
+          "regionID": "ES-AR-05",
+          "name": "Canfranc-Formigal"
+        },
+        {
+          "regionID": "ES-AR-06",
+          "name": "Collarada-Telera"
+        },
+        {
+          "regionID": "ES-AR-03",
+          "name": "Aspe-Somport"
+        },
+        {
+          "regionID": "ES-AR-04",
+          "name": "Canal Roya-Portalet"
+        },
+        {
+          "regionID": "ES-AR-09",
+          "name": "Tende\u00f1era-Cotefablo"
+        },
+        {
+          "regionID": "ES-AR-07",
+          "name": "La Sarra-Respomuso"
+        },
+        {
+          "regionID": "ES-AR-08",
+          "name": "Balneario de Panticosa-Bachima\u00f1a"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "El manto de nieve es continuo desde los 1000m, encontramos espesores de 70-90cm a 1500m, mientras que en cotas altas es muy irregular debido al efecto el viento. Podemos encontrar acumulaciones de 150cm en sotaventos, aunque el espesor medio ronda los 100cm. <br/>La gran cantidad de nieve reciente de los \u00faltimos episodios ha sido redistribuida por el viento fuerte de componente norte, especialmente por encima de los 1800 m, form\u00e1ndose placas de viento en todas las orientaciones. Las placas situadas en laderas soleadas, tienden a la estabilizaci\u00f3n, aunque aun pueden permanecer reactivas en laderas umbr\u00edas y producir aludes de nieve seca.  Aqu\u00ed, localmente, estas placas reposan sobre costras degradadas que presentan cristales angulosos bajo la misma. Las podemos encontrar preferentemente en aquellos lugares de mantos muy delgados de base lisa.<br/>Con la subida de temperaturas, la nieve en laderas soleadas ha iniciado los procesos de fusi\u00f3n-rehielo, y encontramos costras poco portantes y nieve h\u00fameda en las horas centrales del d\u00eda. <br/><br/>"
+      },
+      "source": {
+        "provider": {
+          "name": "Aludes Arag\u00f3n, Gobierno Arag\u00f3n",
+          "website": "https://aludes.aragon.es/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Con la radiaci\u00f3n y el calentamiento, la actividad de aludes ha disminuido solo lentamente.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2026-12-25T16:00:00+00:00",
+            "endTime": "2026-12-26T16:00:00+00:00"
+          }
+        }
+      ],
+      "travelAdvisory": {
+        "comment": "Presta especial atenci\u00f3n en los cambios de manto fino a manto grueso en terrenos umbr\u00edos.<br/>Evita exponerte a laderas inclinadas y soleadas, sobre todo cuando la radiaci\u00f3n solar sea intensa.<br/>"
+      },
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-24T16:00:00+00:00",
+        "endTime": "2026-12-25T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Estado del cielo: poco nuboso o despejado con nubes altas, salvo por alg\u00fan intervalo de nubes medias. Precipitaciones: no se esperan. Viento: de componente norte, moderado en cotas medias y altas, con rachas fuertes sin descartar muy fuertes; flojo en cotas bajas. Temperatura: en moderado ascenso, localmente notable de las m\u00ednimas. Isocero en ascenso, de 3300 a 3800 m. Fondo de valle (1200 m). Entre 13 \u00baC y 16 \u00baC. Viento VRB 5-20 km/h. Cotas medias (2200 m). Entre 8 \u00baC y 12 \u00baC. Viento NE 10-30 km/h. Cotas altas (3000 m). Entre -1 \u00baC y 3 \u00baC. Viento NE 20-50 km/h."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Con el aumento de la temperatura diurna y la radiaci\u00f3n solar, en el transcurso de la jornada el peligro de aludes de nieve h\u00fameda aumentar\u00e1. En particular en las laderas solanas inclinadas, son probables avalanchas de placa h\u00fameda de tama\u00f1o mediano en todas las cotas. Adem\u00e1s son de esperar aludes de deslizamiento basal en cualquier momento. Las acumulaciones de nieve venteada deben evaluarse con cautela sobre todo en laderas umbr\u00edas inclinadas por encima de los 2000 m aproximadamente. Los aludes pueden ser desencadenadas al paso de un monta\u00f1ero. Estos pueden, de manera aislada, desprenderse por las capas m\u00e1s profundas y alcanzar tama\u00f1os medianos especialmente en las zonas umbr\u00edas y protegidas del viento. Los lugares peligrosos por aludes de nieve seca se encuentran sobre todo en las transiciones de manto delgado a grueso, como por ejemplo en la entrada de canales y cubetas y cerca de collados y cordales.",
+        "highlights": "Con el aumento de la temperatura, la probabilidad de desencadenamiento de aludes de nieve h\u00fameda aumentar\u00e1."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "E",
+            "NW",
+            "NE"
+          ],
+          "avalancheSize": 2,
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "2000"
+          },
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "E",
+            "SE",
+            "SW",
+            "S",
+            "W"
+          ],
+          "avalancheSize": 2,
+          "dangerRatingValue": "moderate",
+          "frequency": "few",
+          "snowpackStability": "very_poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "9afd1602-ee4d-4f27-ab35-28fc3ffd14d8",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20",
+              "2026-12-21",
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24"
+            ],
+            "dangerRatings": {
+              "ES-AR-12": [
+                "moderate",
+                "moderate",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-13": [
+                "moderate",
+                "moderate",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-11": [
+                "moderate",
+                "moderate",
+                "high",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-17": [
+                "moderate",
+                "moderate",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-14": [
+                "moderate",
+                "moderate",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-15": [
+                "moderate",
+                "moderate",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ],
+              "ES-AR-18": [
+                "moderate",
+                "moderate",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable",
+                "considerable"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://static-aludes.aragon.es/media_files/ES-AR/b88d96bb-8378-4ac0-a03d-5055ec418e8a.webp",
+              "copyright": "Irene Ter\u00e1n",
+              "date": "2026-12-23",
+              "microRegionId": "ES-AR-13"
+            },
+            {
+              "url": "https://static-aludes.aragon.es/media_files/ES-AR/34540bb0-523e-48d6-b144-e6297a591e8f.webp",
+              "copyright": "Irene Ter\u00e1n",
+              "date": "2026-12-23",
+              "microRegionId": "ES-AR-13"
+            }
+          ]
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "es",
+      "publicationTime": "2026-12-24T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "ES-AR-12",
+          "name": "Norte de Bielsa - Marbor\u00e9"
+        },
+        {
+          "regionID": "ES-AR-13",
+          "name": "Sur de Bielsa - Gista\u00edn"
+        },
+        {
+          "regionID": "ES-AR-11",
+          "name": "Valle de Ordesa - G\u00f3riz"
+        },
+        {
+          "regionID": "ES-AR-17",
+          "name": "Perdiguero y Norte de Maladeta "
+        },
+        {
+          "regionID": "ES-AR-14",
+          "name": "Cabecera del Cinqueta - Est\u00f3s"
+        },
+        {
+          "regionID": "ES-AR-15",
+          "name": "Posets"
+        },
+        {
+          "regionID": "ES-AR-18",
+          "name": "Vallibierna- Llauset"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "El manto de nieve es continuo desde los 1200m, encontramos espesores de 30cm a 1500m, mientras que en cotas medias a 2200 los espesores aumentan hasta los 50-60cm, aunque el manto es muy irregular debido al efecto el viento.<br/>La nieve reciente de los \u00faltimos episodios ha sido redistribuida por el viento fuerte de componente norte, especialmente por encima de los 2000m, form\u00e1ndose placas de viento en todas las orientaciones. En laderas umbr\u00edas, estas placas reposan sobre superficies localmente desfavorables, formadas por cristales facetados de baja cohesi\u00f3n. Estas capas se localizan preferentemente en lugares de superficie lisa, poco rugosa.<br/> <br/>Con la subida de temperaturas se espera que se produzca una importante humidificaci\u00f3n en el manto en laderas soleadas a  todas las cotas.<br/>"
+      },
+      "source": {
+        "provider": {
+          "name": "Aludes Arag\u00f3n, Gobierno Arag\u00f3n",
+          "website": "https://aludes.aragon.es/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Con la radiaci\u00f3n y el calentamiento, la actividad de aludes ha disminuido solo lentamente.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2026-12-25T16:00:00+00:00",
+            "endTime": "2026-12-26T16:00:00+00:00"
+          }
+        }
+      ],
+      "travelAdvisory": {
+        "comment": "Presta especial atenci\u00f3n en los cambios de manto fino a manto grueso en terrenos umbr\u00edos.<br/>Evita exponerte a laderas inclinadas y soleadas, sobre todo cuando la radiaci\u00f3n solar sea intensa.<br/>"
+      },
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-24T16:00:00+00:00",
+        "endTime": "2026-12-25T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Estado del cielo: poco nuboso o despejado con nubes altas, salvo por alg\u00fan intervalo de nubes medias. Precipitaciones: no se esperan. Viento: de componente norte, moderado en cotas medias y altas, con rachas fuertes sin descartar muy fuertes; flojo en cotas bajas. Temperatura: en moderado ascenso, localmente notable de las m\u00ednimas. Isocero en ascenso, de 3300 a 3800 m. Fondo de valle (1200 m). Entre 13 \u00baC y 16 \u00baC. Viento VRB 5-20 km/h. Cotas medias (2200 m). Entre 8 \u00baC y 12 \u00baC. Viento NE 10-30 km/h. Cotas altas (3000 m). Entre -1 \u00baC y 3 \u00baC. Viento NE 20-50 km/h."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Con el aumento de la temperatura diurna y la radiaci\u00f3n solar, en el transcurso de la jornada el peligro de aludes de nieve h\u00fameda aumentar\u00e1 claramente al grado 2 (limitado). En particular en las laderas solanas inclinadas, son probables avalanchas de placa h\u00fameda de tama\u00f1o peque\u00f1o y, localmente, mediano en todas las cotas. Adem\u00e1s son de esperar aludes de deslizamiento basal. Las acumulaciones de nieve venteada deben evaluarse con cautela en laderas umbr\u00edas inclinadas por encima de los 2000 m aproximadamente. Estos pueden, de manera aislada, desprenderse por las capas m\u00e1s profundas y alcanzar tama\u00f1os medianos especialmente en las zonas umbr\u00edas y protegidas del viento. Son especialmente peligrosas sobre todo las zonas de entrada a canales y cubetas,.",
+        "highlights": "Con el aumento de la temperatura, la probabilidad de desencadenamiento de aludes de nieve h\u00fameda aumentar\u00e1 sobre todo en las laderas solanas inclinadas."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "E",
+            "NW",
+            "NE",
+            "W"
+          ],
+          "avalancheSize": 2,
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "N",
+            "E",
+            "NW",
+            "NE"
+          ],
+          "avalancheSize": 1,
+          "dangerRatingValue": "low",
+          "frequency": "few",
+          "snowpackStability": "very_poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "261562b4-ecee-42ab-96b1-84f7ff7a3d0b",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20",
+              "2026-12-21",
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24"
+            ],
+            "dangerRatings": {
+              "ES-AR-20": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "ES-AR-16": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "ES-AR-19": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://static-aludes.aragon.es/media_files/ES-AR/8525f23d-5a23-4a9b-9b60-d0dec5596ec3.webp",
+              "copyright": "Tato Canela",
+              "date": "2026-12-20",
+              "microRegionId": "ES-AR-19"
+            },
+            {
+              "url": "https://static-aludes.aragon.es/media_files/ES-AR/394c52eb-5c60-4799-9bc0-19cb7e736dba.webp",
+              "copyright": "Irene Ter\u00e1n",
+              "date": "2026-12-24",
+              "microRegionId": "ES-AR-19",
+              "locationName": "Castanesa"
+            },
+            {
+              "url": "https://static-aludes.aragon.es/media_files/ES-AR/802a853e-da15-42e5-9020-aa51031dee0f.webp",
+              "copyright": "Jose Antonio Canela",
+              "date": "2026-12-24",
+              "microRegionId": "ES-AR-19",
+              "locationName": "Gallinero"
+            }
+          ]
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "es",
+      "publicationTime": "2026-12-24T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "ES-AR-20",
+          "name": "Turb\u00f3n"
+        },
+        {
+          "regionID": "ES-AR-16",
+          "name": "Cotiella-Sierra de Ch\u00eda"
+        },
+        {
+          "regionID": "ES-AR-19",
+          "name": "Cerler-Castanesa"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "El espesor de la nieve var\u00eda considerablemente y oscila entre los 20 y los 40 cm a 2.000 m. A mayor altitud, apenas hay nieve en las zonas expuestas al viento.<br/>Ma\u00f1ana, a medida que suban las temperaturas, se espera que el manto de nieve de las laderas soleadas se vuelva significativamente m\u00e1s h\u00famedo.<br/>La nieve reciente, en laderas umbr\u00edas, est\u00e1 acumulada en zonas protegidas del viento, vaguadas y canales. Estas placas de viento, reposan en zonas donde la base es poco rugosa sobre cristales d\u00e9biles facetados. Estas capas d\u00e9biles, facilitan el desencadenamiento accidental de aludes."
+      },
+      "source": {
+        "provider": {
+          "name": "Aludes Arag\u00f3n, Gobierno Arag\u00f3n",
+          "website": "https://aludes.aragon.es/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Con la radiaci\u00f3n y el calentamiento, la actividad de aludes ha disminuido solo lentamente.",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "startTime": "2026-12-25T16:00:00+00:00",
+            "endTime": "2026-12-26T16:00:00+00:00"
+          }
+        }
+      ],
+      "travelAdvisory": {
+        "comment": "<br/>Evita canales y vaguadas con acumulaciones de nieve venteada sobre terreno trampa.<br/>Precauci\u00f3n con los obst\u00e1culos (tiburones) enterrados, el manto sigue siendo delgado.<br/><br/><br/><br/>"
+      },
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-24T16:00:00+00:00",
+        "endTime": "2026-12-25T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Estado del cielo: poco nuboso o despejado con nubes altas, salvo por alg\u00fan intervalo de nubes medias. Precipitaciones: no se esperan. Viento: de componente norte, moderado en cotas medias y altas, con rachas fuertes sin descartar muy fuertes; flojo en cotas bajas. Temperatura: en moderado ascenso, localmente notable de las m\u00ednimas. Isocero en ascenso, de 3300 a 3800 m. Fondo de valle (1200 m). Entre 13 \u00baC y 16 \u00baC. Viento VRB 5-20 km/h. Cotas medias (2200 m). Entre 8 \u00baC y 12 \u00baC. Viento NE 10-30 km/h. Cotas altas (3000 m). Entre -1 \u00baC y 3 \u00baC. Viento NE 20-50 km/h."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Placas de viento a la sombra, Nieve h\u00fameda al sol, Valido desde el 24/12 a las 17h al 25/12 a las 17h"
+    }
+  }
+}
