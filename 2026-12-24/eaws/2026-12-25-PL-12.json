@@ -1,0 +1,94 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "In ridge areas, gullies, and snow-filled depressions, as well as beneath rock faces, snow slabs have formed from recent snowfall combined with wind. Additional weight on such a snowpack may trigger a slab avalanche. Extreme caution is required when traveling in these high-risk areas. \n[ATTENTION: The translation is automatic]"
+      },
+      "avalancheProblems": [
+        {
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "PLTOPR263097",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "en",
+      "publicationTime": "2026-12-24T17:38:39+01:00",
+      "regions": [
+        {
+          "regionID": "PL-12-01",
+          "name": "Tatry Wysokie"
+        },
+        {
+          "regionID": "PL-12-02",
+          "name": "Tatry Zachodnie"
+        }
+      ],
+      "source": {
+        "provider": {
+          "contactPerson": {
+            "name": "Marcin Witek"
+          },
+          "name": "Tatrza\u0144skie OPR",
+          "website": "https://lawiny.topr.pl/en/home-english/"
+        }
+      },
+      "tendency": [
+        {
+          "tendencyType": "steady"
+        }
+      ],
+      "validTime": {
+        "startTime": "2026-12-24T17:00:00+01:00",
+        "endTime": "2026-12-25T20:00:00+01:00"
+      }
+    }
+  ]
+}
