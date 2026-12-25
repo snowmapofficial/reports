@@ -1,0 +1,445 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "The avalanche risk is high above 1,600 metres and considerable below that.\nLarge amounts of fresh snow are the main problem. Snow slab and loose snow avalanches can even start spontaneously. Avalanches can become large, particularly on slopes with heavy accumulations of fresh snow on east- and south-facing aspects, and where deep-seated weak layers are disturbed. Such weak layers are found primarily on the shaded sides of slopes at higher altitudes.\nIn addition, the risk of wet-snow avalanches increases in mid-altitude areas as the morning progresses. Numerous loose-snow avalanches then start spontaneously on very steep terrain. On steep slopes with a smooth surface that have not yet been cleared of snow, gliding snow avalanches are increasingly sliding along the ground. Wet avalanches reach medium size. \nExposed transport routes may be at risk.",
+        "highlights": "Large avalanches are expected; caution is also advised in flatter terrain below avalanche catchment areas."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "SW",
+            "SE",
+            "NW",
+            "S",
+            "E",
+            "W",
+            "NE"
+          ],
+          "dangerRatingValue": "high",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "N",
+            "SW",
+            "SE",
+            "NW",
+            "S",
+            "E",
+            "W",
+            "NE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "acfde513-c03a-42c5-b757-825bda80f0d7",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20",
+              "2026-12-21",
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24"
+            ],
+            "dangerRatings": {
+              "DE-BY-30": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable"
+              ],
+              "DE-BY-60": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable"
+              ],
+              "DE-BY-12": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable"
+              ]
+            }
+          }
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "high",
+                  "N": "high",
+                  "NE": "high",
+                  "NW": "high",
+                  "S": "high",
+                  "SE": "high",
+                  "SW": "high",
+                  "W": "high"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "considerable",
+                  "N": "considerable",
+                  "NE": "considerable",
+                  "NW": "considerable",
+                  "S": "considerable",
+                  "SE": "considerable",
+                  "SW": "considerable",
+                  "W": "considerable"
+                }
+              },
+              "elevationLow": "1600"
+            }
+          ],
+          "additionalSnowlines": {
+            "south": 1100
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "high",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "en",
+      "publicationTime": "2026-12-24T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfels Alps"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgaden Alps"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4u Alps Central"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "With the main focus on Berchtesgaden, up to one metre of fresh snow is expected at higher altitudes by Friday evening. This will be driven by strong winds from westerly and northerly directions. The fresh snow is falling onto an unfavourably layered snowpack. Within and beneath older drifts of wind-blown snow, there are unstable intermediate layers, in places also in the vicinity of a thin crust of hard-packed snow. Furthermore, layers of angular crystals have remained near the ground at higher altitudes. Due to the enormous weight of the fresh snow, these layers may collapse. The snowpack at medium altitudes is damp; at lower altitudes, it is wet. As the snow line rises and rain falls at medium altitudes, the snowpack continues to lose its strength."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Once the period of precipitation has ended, the risk of avalanches will decrease.",
+          "validTime": {
+            "startTime": "2026-12-25T16:00:00+00:00",
+            "endTime": "2026-12-26T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-24T16:00:00+00:00",
+        "endTime": "2026-12-25T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "The avalanche risk is widespread and significant.\nAs the morning progresses, wet snow will become the main problem even at higher altitudes. Numerous loose-snow avalanches will then start spontaneously on very steep terrain. On steep slopes with a smooth surface that have not yet been cleared of snow, gliding snow avalanches are increasingly sliding along the ground. Wet avalanches on the shaded side will reach medium size.\nAt higher altitudes, fresh snow is also a problem. Loose-snow avalanches will start spontaneously on extremely steep terrain. Individual winter sports enthusiasts can easily trigger medium-sized snow slab avalanches. Hazardous areas are found primarily on steep terrain close to ridges, as well as in gullies and hollows.",
+        "highlights": "It\u2019s going to be mild."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "aspects": [
+            "N",
+            "SW",
+            "SE",
+            "NW",
+            "S",
+            "E",
+            "W",
+            "NE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "SW",
+            "SE",
+            "NW",
+            "S",
+            "E",
+            "W",
+            "NE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "269f119b-fb4f-481b-bd04-95b142c71c0b",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-18",
+              "2026-12-19",
+              "2026-12-20",
+              "2026-12-21",
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24"
+            ],
+            "dangerRatings": {
+              "DE-BY-41": [
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "DE-BY-52": [
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "DE-BY-51": [
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "DE-BY-11": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "DE-BY-43": [
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "DE-BY-20": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "moderate"
+              ],
+              "DE-BY-42": [
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "low",
+                "low",
+                "moderate"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-24-lolaSimpleObservation-68c2395d-ec92-4161-a0c6-49a942172b17.jpg",
+              "copyright": "C. Remlinger",
+              "date": "2026-12-24",
+              "microRegionId": "DE-BY-43",
+              "locationName": "Schneesturm, Vogelsang, Sudelfeld, 1450m"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "considerable",
+                  "N": "considerable",
+                  "NE": "considerable",
+                  "NW": "considerable",
+                  "S": "considerable",
+                  "SE": "considerable",
+                  "SW": "considerable",
+                  "W": "considerable"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "considerable",
+                  "N": "considerable",
+                  "NE": "considerable",
+                  "NW": "considerable",
+                  "S": "moderate",
+                  "SE": "moderate",
+                  "SW": "moderate",
+                  "W": "considerable"
+                }
+              },
+              "elevationLow": "1600"
+            }
+          ],
+          "additionalSnowlines": {
+            "north": 1100,
+            "south": 1100
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "en",
+      "publicationTime": "2026-12-24T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bavarian Prealps West"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgau Alps East"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgau Alps West"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4u Prealps"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bavarian Prealps East"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergau Alps North"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bavarian Prealps Central"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "At higher altitudes, around half a metre of fresh snow is expected to fall by Friday evening. This will be driven by strong winds from westerly and northerly directions. The fresh snow is falling onto an unfavourably layered snowpack. Within and beneath older drifts of wind-blown snow, there are unstable intermediate layers, in places also beneath a thin crust of hard-packed snow. Under the weight of the fresh snow, these layers may collapse. At lower altitudes, the snowpack is wet. As the snow line rises and rain falls down to summit level, it continues to lose stability."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Once the period of precipitation has ended, the risk of avalanches will decrease.",
+          "validTime": {
+            "startTime": "2026-12-25T16:00:00+00:00",
+            "endTime": "2026-12-26T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-24T16:00:00+00:00",
+        "endTime": "2026-12-25T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "High risk of avalanches in some areas!"
+    }
+  }
+}
