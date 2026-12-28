@@ -1,0 +1,97 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Snow slabs will form near ridges, in gullies and depressions, as well as at the base of slopes, due to wind. Additional weight on such a snow slab may trigger a slab avalanche. The forecasted strong winds and snowfall will have a negative impact on avalanche conditions. \n[ATTENTION: The translation is automatic]"
+      },
+      "avalancheProblems": [
+        {
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "problemType": "no_distinct_avalanche_problem",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "PLTOPR263103",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-28"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "en",
+      "publicationTime": "2026-12-27T17:55:52+01:00",
+      "regions": [
+        {
+          "regionID": "PL-12-01",
+          "name": "Tatry Wysokie"
+        },
+        {
+          "regionID": "PL-12-02",
+          "name": "Tatry Zachodnie"
+        }
+      ],
+      "source": {
+        "provider": {
+          "contactPerson": {
+            "name": "Marcin Witek"
+          },
+          "name": "Tatrza\u0144skie OPR",
+          "website": "https://lawiny.topr.pl/en/home-english/"
+        }
+      },
+      "tendency": [
+        {
+          "tendencyType": "increasing"
+        }
+      ],
+      "validTime": {
+        "startTime": "2026-12-27T17:00:00+01:00",
+        "endTime": "2026-12-28T20:00:00+01:00"
+      }
+    }
+  ]
+}
