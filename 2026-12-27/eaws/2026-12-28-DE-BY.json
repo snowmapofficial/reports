@@ -1,0 +1,300 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "The avalanche risk is moderate above the tree line on north-west, east and south-facing slopes; elsewhere it is low.\nDrift snow is the main problem. Snow slab avalanches can be triggered by even a small additional load. Hazardous areas are found above the tree line on steep terrain close to ridges, as well as in gullies and hollows. Snow slab avalanches usually remain small, but the risk of falling must be borne in mind. On shaded slopes at high altitudes, deeper weak layers may be disturbed under certain circumstances, leading to larger avalanches.\nAt medium altitudes, isolated snow slide avalanches may pose a problem. On steep slopes with a smooth surface that have not yet been cleared of snow, these can slide down from the base. They can reach medium size.",
+        "highlights": "Be aware of the risk of falling on icy slopes!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "SE",
+            "S",
+            "NE",
+            "E",
+            "N"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "W",
+            "SW",
+            "NW",
+            "SE",
+            "S",
+            "NE",
+            "E",
+            "N"
+          ],
+          "dangerRatingValue": "low",
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "e5c71eb5-28a3-49a1-8a42-19aca048741e",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-28",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-21",
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27"
+            ],
+            "dangerRatings": {
+              "DE-BY-41": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-52": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-30": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable",
+                "high",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-51": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-60": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable",
+                "high",
+                "high",
+                "considerable"
+              ],
+              "DE-BY-12": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable",
+                "high",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-11": [
+                "moderate",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-43": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-20": [
+                "moderate",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-42": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-27-lolaSimpleObservation-9c1d7edd-2bd6-4315-98c1-b3b4a7d83aa1.jpg",
+              "copyright": "I. Primpke",
+              "date": "2026-12-27",
+              "microRegionId": "DE-BY-30",
+              "locationName": "tragf\u00e4hig verharschter Schnee, Schafreuter, 1450m, W"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "moderate",
+                  "N": "moderate",
+                  "NE": "moderate",
+                  "NW": "moderate",
+                  "S": "moderate",
+                  "SE": "moderate",
+                  "SW": "low",
+                  "W": "low"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                }
+              },
+              "elevationLow": "treeline"
+            }
+          ],
+          "additionalSnowlines": {
+            "north": 1000,
+            "south": 1000
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "en",
+      "publicationTime": "2026-12-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bavarian Prealps West"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgau Alps East"
+        },
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfels Alps"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgau Alps West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgaden Alps"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4u Alps Central"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4u Prealps"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bavarian Prealps East"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergau Alps North"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bavarian Prealps Central"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Some precipitation is accompanied by strong westerly winds. Fresh, shallow drifts of wind-blown snow are settling on a thin layer of fresh snow, which covers a widespread, stable crust. The drifts are therefore prone to failure. Deeper within the snowpack at high altitudes, there are patches of layers of angular crystals that are prone to failure, often in the vicinity of melt-hardened crusts. Due to the compact snow above the weak layers and the sometimes solid crust, these layers are now very difficult to disturb. At medium altitudes, the snowpack is damp and wet near the ground."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "The avalanche risk is decreasing very slowly.",
+          "validTime": {
+            "startTime": "2026-12-28T16:00:00+00:00",
+            "endTime": "2026-12-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-27T16:00:00+00:00",
+        "endTime": "2026-12-28T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Fresh drift snow on a crust of hard-packed snow"
+    }
+  }
+}
