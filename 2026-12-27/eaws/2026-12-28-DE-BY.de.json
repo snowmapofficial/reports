@@ -1,0 +1,300 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb der Waldgrenze in den Expositionen Nordwest \u00fcber Ost bis S\u00fcd m\u00e4\u00dfig, ansonsten gering.\nTriebschnee ist das Hauptproblem. Schneebrettlawinen k\u00f6nnen durch geringe Zusatzbelastung ausgel\u00f6st werden. Gefahrenstellen finden sich oberhalb der Waldgrenze im kammnahen Steilgel\u00e4nde sowie in Rinnen und Mulden. Schneebrettlawinen bleiben meist klein, die Absturzgefahr ist zu beachten. An schattigen H\u00e4ngen der Hochlagen k\u00f6nnen unter Umst\u00e4nden noch tieferliegende Schwachschichten gest\u00f6rt werden und Lawinen gr\u00f6\u00dfer werden.\nIn mittleren Lagen k\u00f6nnen vereinzelt Gleitschneelawinen problematisch sein. Auf noch nicht entladenen Steilh\u00e4ngen mit glattem Untergrund k\u00f6nnen diese am Boden abrutschen. Sie k\u00f6nnen mittlere Gr\u00f6\u00dfe erreichen.",
+        "highlights": "Absturzgefahr auf vereisten H\u00e4ngen beachten!"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "SE",
+            "S",
+            "NE",
+            "E",
+            "N"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "glide"
+            }
+          },
+          "problemType": "gliding_snow",
+          "aspects": [
+            "W",
+            "SW",
+            "NW",
+            "SE",
+            "S",
+            "NE",
+            "E",
+            "N"
+          ],
+          "dangerRatingValue": "low",
+          "elevation": {
+            "upperBound": "2000"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "e5c71eb5-28a3-49a1-8a42-19aca048741e",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-28",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-21",
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27"
+            ],
+            "dangerRatings": {
+              "DE-BY-41": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-52": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-30": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable",
+                "high",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-51": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-60": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable",
+                "high",
+                "high",
+                "considerable"
+              ],
+              "DE-BY-12": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable",
+                "high",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-11": [
+                "moderate",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-43": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-20": [
+                "moderate",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ],
+              "DE-BY-42": [
+                "low",
+                "low",
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-27-lolaSimpleObservation-9c1d7edd-2bd6-4315-98c1-b3b4a7d83aa1.jpg",
+              "copyright": "I. Primpke",
+              "date": "2026-12-27",
+              "microRegionId": "DE-BY-30",
+              "locationName": "tragf\u00e4hig verharschter Schnee, Schafreuter, 1450m, W"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "moderate",
+                  "N": "moderate",
+                  "NE": "moderate",
+                  "NW": "moderate",
+                  "S": "moderate",
+                  "SE": "moderate",
+                  "SW": "low",
+                  "W": "low"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                }
+              },
+              "elevationLow": "treeline"
+            }
+          ],
+          "additionalSnowlines": {
+            "north": 1000,
+            "south": 1000
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-27T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Etwas Niederschlag wird begleitet von starkem Wind aus westlichen Richtungen. Frischer, geringm\u00e4chtiger Triebschnee lagert sich auf einer d\u00fcnnen Neuschneeschicht ab, die einen verbreitet tragf\u00e4higen Harschdeckel \u00fcberdeckt. Die Triebschneeansammlungen sind daher st\u00f6ranf\u00e4llig. Tiefer in der Schneedecke finden sich in den Hochlagen stellenweise st\u00f6ranf\u00e4llige Schichten aus kantigen Kristallen, dies oft im Bereich von Schmelzharschdeckeln. Durch den kompakten Schnee oberhalb der Schwachschichten und den teils massiven Harschdeckel sind diese nur noch schwer zu st\u00f6ren. In mittleren Lagen ist die Schneedecke feucht, zum Boden hin nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Die Lawinengefahr geht sehr langsam zur\u00fcck.",
+          "validTime": {
+            "startTime": "2026-12-28T16:00:00+00:00",
+            "endTime": "2026-12-29T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-27T16:00:00+00:00",
+        "endTime": "2026-12-28T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Frischer Triebschnee auf Harschdeckel"
+    }
+  }
+}
