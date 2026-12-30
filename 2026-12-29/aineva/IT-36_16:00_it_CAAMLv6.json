@@ -1,0 +1,93 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2026-12-29T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-29T23:00:00Z",
+      "endTime" : "2026-12-30T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Moderato pericolo di valanghe. <br/> Gli accumuli di neve ventata rappresentano la principale fonte di pericolo.",
+      "comment" : "Gli accumuli di neve ventata, in alcuni punti, sono ancora scarsamente legati al manto nevoso preesistente. I punti pericolosi si trovano ai piedi di pareti rocciose e dietro ai cambi di pendenza come pure nelle zone in prossimità delle creste, nei canaloni e nelle conche. Le valanghe possono subire un distacco soprattutto in seguito a un forte sovraccarico. <br/> Attenzione al pericolo di trascinamento e di caduta."
+    },
+    "snowpackStructure" : {
+      "comment" : "Le condizioni meteo hanno causato in parte un graduale consolidamento del manto nevoso. <br/> Soprattutto sui pendii ombreggiati, all'interno del manto nevoso si trovano strati fragili. <br/> La superficie del manto nevoso si è rigelata ed è portante. Qui sussiste un pericolo di caduta in molti punti. <br/> A bassa quota è presente poca neve."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Il tempo sarà nuvoloso.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2026-12-30T23:00:00Z",
+        "endTime" : "2026-12-31T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-30"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "N", "NE", "SW", "S", "SE", "NW", "E", "W" ]
+    }, {
+      "problemType" : "persistent_weak_layers",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "N", "NE", "NW", "E", "W" ]
+    } ],
+    "bulletinID" : "70577f02-92a0-49f6-a397-a5faacc27486",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "1800"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "it",
+    "regions" : [ {
+      "name" : "PRALPI CARNICHE ORIENTALI",
+      "regionID" : "IT-36-PN-02"
+    }, {
+      "name" : "PREALPI GIULIE",
+      "regionID" : "IT-36-UD-05"
+    }, {
+      "name" : "PREALPI CARNICHE OCCIDENTALI",
+      "regionID" : "IT-36-PN-01"
+    }, {
+      "name" : "CANIN",
+      "regionID" : "IT-36-UD-04"
+    }, {
+      "name" : "ALPI GIULIE SENZA CANIN",
+      "regionID" : "IT-36-UD-03"
+    }, {
+      "name" : "ALPI CARNICHE ORIENTALI",
+      "regionID" : "IT-36-UD-02"
+    }, {
+      "name" : "ALPI CARNICHE OCCIDENTALI",
+      "regionID" : "IT-36-UD-01"
+    } ]
+  } ]
+}
