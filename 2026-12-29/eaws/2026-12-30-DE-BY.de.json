@@ -1,0 +1,401 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist oberhalb von 2000 m in den Expositionen Nordwest \u00fcber Nord bis S\u00fcdost m\u00e4\u00dfig, ansonsten gering.\nProblematisch ist Triebschnee. Kleine und mittlere Schneebrettlawinen k\u00f6nnen in h\u00f6heren Lagen mancherorts bereits durch geringe Zusatzbelastung ausgel\u00f6st werden. Gefahrenstellen befinden sich im kammnahen Steilgel\u00e4nde sowie in eingewehten Rinnen und Mulden.\nAn noch nicht entladenen Steilh\u00e4ngen mit glattem Untergrund k\u00f6nnen sich daneben vereinzelt kleinere Gleitschneelawinen von selbst l\u00f6sen.",
+        "highlights": "In den Hochlagen k\u00f6nnen Schneebretter leichter ausgel\u00f6st und etwas gr\u00f6\u00dfer werden."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "N"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "665bc621-0052-4bf4-ad1e-69aacf9606e2",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-30",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-23",
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29"
+            ],
+            "dangerRatings": {
+              "DE-BY-30": [
+                "moderate",
+                "considerable",
+                "high",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-60": [
+                "moderate",
+                "considerable",
+                "high",
+                "high",
+                "considerable",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-12": [
+                "moderate",
+                "considerable",
+                "high",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-29-laDokDetailedObservations-61e359f5-9b99-4d41-8a08-5c73f6e3898a.jpeg",
+              "copyright": "F. Sch\u00e4fer",
+              "date": "2026-12-29",
+              "microRegionId": "DE-BY-12",
+              "locationName": "H\u00e4hlekopf"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "moderate",
+                  "N": "moderate",
+                  "NE": "moderate",
+                  "NW": "moderate",
+                  "S": "low",
+                  "SE": "moderate",
+                  "SW": "low",
+                  "W": "low"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                }
+              },
+              "elevationLow": "2000"
+            }
+          ],
+          "additionalSnowlines": {
+            "north": 1100,
+            "south": 1300
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-29T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfelser Alpen"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgadener Alpen"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4uer Alpen Mitte"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Triebschneeablagerungen der letzten beiden Tage liegen bis in die Hochlagen hinauf auf einem harten, eisigen Harschdeckel. Im Bereich der Waldgrenze ist mancherorts eine d\u00fcnne Eislamelle eingelagert. Weiche Zwischenschichten im Triebschnee k\u00f6nnen in der H\u00f6he st\u00f6ranf\u00e4llig sein. Tief in der Schneedecke finden sich schattseitig oft kantige oder kantig abgerundete Kristalle. Aufgrund des kompakten Schnees, der sie \u00fcberlagert, k\u00f6nnen sie allerdings kaum mehr gest\u00f6rt werden. In mittleren Lagen ist die Schneedecke feucht und zum Boden hin nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Ab Silvester Anstieg der Lawinengefahr mit Neuschnee und Wind.",
+          "validTime": {
+            "startTime": "2026-12-30T16:00:00+00:00",
+            "endTime": "2026-12-31T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-29T16:00:00+00:00",
+        "endTime": "2026-12-30T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Die Lawinengefahr ist gering. Vereinzelt k\u00f6nnen frische Triebschneelinsen im kammnahen Steilgel\u00e4nde der Gipfelbereiche als kleine Schneebretter ausgel\u00f6st werden. Die Absturzgefahr \u00fcberwiegt die Gefahr einer Versch\u00fcttung.\nAn noch nicht entladenen Steilh\u00e4ngen mit glattem Untergrund k\u00f6nnen sich daneben vereinzelt kleinere Gleitschneelawinen von selbst l\u00f6sen.",
+        "highlights": "G\u00fcnstige Verh\u00e4ltnisse"
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "N"
+          ],
+          "dangerRatingValue": "low",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "025bc572-7f87-4e9c-b689-ddecec23a59f",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-30",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-23",
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29"
+            ],
+            "dangerRatings": {
+              "DE-BY-41": [
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-52": [
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-51": [
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-11": [
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-43": [
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-42": [
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-20": [
+                "low",
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/BayerischeVoralpenMitte-2026-12-29-lolaSimpleObservation-096a363c-e822-4d97-af37-930410d01c8b.jpg",
+              "copyright": "B. Rei\u00dfner",
+              "microRegionId": "DE-BY-42",
+              "locationName": "Valepp, Wilde Fr\u00e4ulein"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                }
+              }
+            }
+          ],
+          "additionalSnowlines": {
+            "north": 1100,
+            "south": 1300
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-29T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bayrische Voralpen West"
+        },
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgauer Alpen Ost"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgauer Alpen West"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4uer Voralpen"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bayrische Voralpen Ost"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bayrische Voralpen Mitte"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergauer Alpen Nord"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Wenig Triebschnee liegt auf einem meist tragf\u00e4higen Harschdeckel. Mancherorts finden sich weiche, st\u00f6ranf\u00e4llige Zwischenschichten im Triebschnee. Ansonsten ist die Schneedecke gut verfestigt. Zum Boden hin ist sie feucht bis nass."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Ab Silvester Anstieg der Lawinengefahr mit Neuschnee und Wind.",
+          "validTime": {
+            "startTime": "2026-12-30T16:00:00+00:00",
+            "endTime": "2026-12-31T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-29T16:00:00+00:00",
+        "endTime": "2026-12-30T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Absturzgefahr auf vereisten Bergflanken!"
+    }
+  }
+}
