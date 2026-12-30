@@ -1,0 +1,165 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2026-12-29T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-29T23:00:00Z",
+      "endTime" : "2026-12-30T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "The wind slabs must be evaluated with care and prudence.",
+      "comment" : "The wind has transported the fresh and old snow significantly. <br/> Wind slabs can be released, in particular by large loads, in particular in the vicinity of peaks. Weak layers in the old snowpack necessitate caution and restraint."
+    },
+    "snowpackStructure" : {
+      "comment" : "The strong wind has transported the new snow and, in some cases, old snow as well. Weak layers exist in the old snowpack on shady slopes. <br/> At low and intermediate altitudes thus far only a little snow is lying. The surface of the snowpack is frozen, but not to a significant depth will soften during the day."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Above approximately 1100 m snow will fall on Thursday over a wide area. Temporary increase in avalanche danger as a consequence of the new snow.",
+      "tendencyType" : "increasing",
+      "validTime" : {
+        "startTime" : "2026-12-30T23:00:00Z",
+        "endTime" : "2026-12-31T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-30"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "few",
+      "avalancheSize" : 2,
+      "aspects" : [ "N", "NE", "SW", "S", "SE", "NW", "E", "W" ]
+    }, {
+      "problemType" : "persistent_weak_layers",
+      "elevation" : {
+        "lowerBound" : "1500"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "fair",
+      "frequency" : "few",
+      "avalancheSize" : 2,
+      "aspects" : [ "N", "NE", "NW", "E", "W" ]
+    } ],
+    "bulletinID" : "6f67d8db-ab21-4995-af9f-babd29cd7d94",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "1800"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Alpago - Cansiglio",
+      "regionID" : "IT-34-BL-05"
+    }, {
+      "name" : "Vette Feltrine, Visentin, Grappa",
+      "regionID" : "IT-34-BL-06"
+    }, {
+      "name" : "Baldo, Lessini",
+      "regionID" : "IT-34-VR-01"
+    }, {
+      "name" : "Altopiano, Pasubio, Carega",
+      "regionID" : "IT-34-VI-01"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-29T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-29T23:00:00Z",
+      "endTime" : "2026-12-30T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "The wind slabs represent the main danger. Weak layers near the ground necessitate caution.",
+      "comment" : "Thus far the wind has been moderate to strong over a wide area. The wind has transported some snow. <br/> In some cases the wind slabs have bonded still only poorly with the old snowpack. The mostly shallow wind slabs can be released easily, even by a single winter sport participant, above approximately 2200 m. <br/> The avalanche prone locations are to be found adjacent to ridgelines and in pass areas. In particular on very steep slopes and on steep slopes medium-sized avalanches are possible as the temperature drops. On shady slopes these can be released in deep layers of the snowpack and reach quite a large size. <br/> Weak layers exist in the bottom section of the snowpack on shady slopes. <br/> Isolated whumpfing sounds and shooting cracks when stepping on the snowpack are a clear indication of a weakly bonded snowpack. Weak layers in the old snowpack necessitate defensive route selection."
+    },
+    "snowpackStructure" : {
+      "comment" : "The wind has transported the fresh and old snow significantly. The fresh and older wind slabs are clearly recognisable. Weak layers exist in the old snowpack in particular on shady slopes. This applies in particular at intermediate and high altitudes. The surface of the snowpack is frozen, but not to a significant depth."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Above approximately 900 m snow will fall on Thursday in some regions. In some regions increase in avalanche danger as a consequence of the new snow.",
+      "tendencyType" : "increasing",
+      "validTime" : {
+        "startTime" : "2026-12-30T23:00:00Z",
+        "endTime" : "2026-12-31T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-30"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6", "DP1" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "persistent_weak_layers",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "few",
+      "avalancheSize" : 3,
+      "aspects" : [ "N", "NE", "NW", "E", "W" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2200"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "N", "NE", "SW", "S", "SE", "NW", "E", "W" ]
+    } ],
+    "bulletinID" : "446cb721-425b-4d57-b395-f80880c25165",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Ansiei - Comelico",
+      "regionID" : "IT-34-BL-03"
+    }, {
+      "name" : "Cadore",
+      "regionID" : "IT-34-BL-04"
+    }, {
+      "name" : "Agordino, Zoldano",
+      "regionID" : "IT-34-BL-01"
+    }, {
+      "name" : "Ampezzo - Cadore",
+      "regionID" : "IT-34-BL-02"
+    } ]
+  } ]
+}
