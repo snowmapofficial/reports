@@ -1,0 +1,96 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2026-12-31T07:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-30T23:00:00Z",
+      "endTime" : "2026-12-31T23:00:00Z"
+    },
+    "unscheduled" : true,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Neu- und Triebschnee bilden die Hauptgefahr.",
+      "comment" : "Am Donnerstag fällt verbreitet Schnee bis auf 1300 m. Es fallen oberhalb von rund 1200 m verbreitet 10 bis 20 cm Schnee, lokal auch mehr. Vor allem in den westlichen Voralpen starker Südwestwind. Der Wind verfrachtet den Neuschnee. Mit Neuschnee und Wind wachsen die zuvor kleinen Triebschneeansammlungen nochmals an. Zudem besteht eine nicht zu unterschätzende Gefahr von Schneebrettlawinen. Die Lawinen können an vielen Stellen schon von einzelnen Wintersportlern ausgelöst werden und mittlere Größe erreichen. Sie können vereinzelt in tiefen Schichten anreißen und recht groß werden. Die Gefahrenstellen liegen in Kamm- und Passlagen. Diese Stellen sind überschneit und schwer zu erkennen. <br/> <br/> Der Neuschnee kann an allen Expositionen und oberhalb der Waldgrenze spontan abgleiten. Vor allem an sehr steilen Hängen sind mit dem Neuschnee meist kleine Lawinen möglich. <br/> Besonders heikel sind vor allem Felswandfüße. Diese nehmen am Vormittag zu."
+    },
+    "snowpackStructure" : {
+      "comment" : "Die Schneedecke ist kleinräumig sehr unterschiedlich. Der untere Teil der Schneedecke ist kantig aufgebaut und schwach, mit einer oft tragfähigen Kruste an der Oberfläche. Der Neuschnee liegt verbreitet auf einer harten Kruste."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Bis Samstag fällt verbreitet etwas Schnee. Gefahrenstellen und Auslösebereitschaft nehmen auch in tiefen Lagen zu.",
+      "tendencyType" : "increasing",
+      "validTime" : {
+        "startTime" : "2026-12-31T23:00:00Z",
+        "endTime" : "2027-01-01T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-31"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "S", "SW", "NE", "NW", "E", "W", "N", "SE" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2200"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "S", "SW", "NE", "NW", "E", "W", "N", "SE" ]
+    } ],
+    "bulletinID" : "6098eeb9-fa7b-4a93-bf40-f7b9d851251e",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "de",
+    "regions" : [ {
+      "name" : "Alpago - Cansiglio",
+      "regionID" : "IT-34-BL-05"
+    }, {
+      "name" : "Vette Feltrine, Visentin, Grappa",
+      "regionID" : "IT-34-BL-06"
+    }, {
+      "name" : "Ansiei - Comelico",
+      "regionID" : "IT-34-BL-03"
+    }, {
+      "name" : "Cadore",
+      "regionID" : "IT-34-BL-04"
+    }, {
+      "name" : "Baldo, Lessini",
+      "regionID" : "IT-34-VR-01"
+    }, {
+      "name" : "Agordino, Zoldano",
+      "regionID" : "IT-34-BL-01"
+    }, {
+      "name" : "Ampezzo - Cadore",
+      "regionID" : "IT-34-BL-02"
+    }, {
+      "name" : "Altopiano, Pasubio, Carega",
+      "regionID" : "IT-34-VI-01"
+    } ]
+  } ]
+}
