@@ -1,0 +1,422 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "The avalanche risk is moderate above the tree line on north-west to south-east-facing slopes; elsewhere it is low.\nThe main problem is drift snow. At higher altitudes, small and medium-sized snow slab avalanches can be triggered even by a slight additional load. Hazardous areas are found on steep terrain close to ridges, as well as in wind-drifted gullies and hollows.\nOn the shaded side, old snow can also be problematic at higher altitudes. Significant additional loading can disturb deep-seated weak layers here. In exceptional cases, this can also lead to a large snow slab avalanche.\nOn steep slopes with a smooth surface that have not yet been cleared of snow, small slush avalanches may also occur sporadically at medium altitudes.",
+        "highlights": "Over the course of the day, around twenty centimetres of snow will fall, accompanied by gusty westerly winds."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "N"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "NW",
+            "NE",
+            "N"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "08f28bd0-b61f-4e82-8f98-b328be9aff1d",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29",
+              "2026-12-30"
+            ],
+            "dangerRatings": {
+              "DE-BY-30": [
+                "considerable",
+                "high",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-41": [
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "DE-BY-60": [
+                "considerable",
+                "high",
+                "high",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-12": [
+                "considerable",
+                "high",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "DE-BY-20": [
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-30-laDokDetailedObservations-1d25ab83-eb15-401b-becd-e5f3c0d955ed.jpg",
+              "copyright": "M. Furtner",
+              "date": "2026-12-30",
+              "microRegionId": "DE-BY-60",
+              "locationName": "Hohe Rossfelder"
+            },
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/WerdenfelserAlpen-2026-12-30-lolaSnowProfile-51fe0326-53e1-49bf-9ce3-712f8e9c87e0.jpg",
+              "copyright": "R. Franke",
+              "date": "2026-12-30",
+              "microRegionId": "DE-BY-30",
+              "locationName": "Schneemessfeld Zugspitze"
+            },
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-30-lolaSnowProfile-7abec997-d9d3-4ccc-a635-d767956d3e99.jpeg",
+              "copyright": "F. Sch\u00e4fer",
+              "date": "2026-12-30",
+              "microRegionId": "DE-BY-12"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "moderate",
+                  "N": "moderate",
+                  "NE": "moderate",
+                  "NW": "moderate",
+                  "S": "low",
+                  "SE": "moderate",
+                  "SW": "low",
+                  "W": "low"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                }
+              },
+              "elevationLow": "treeline"
+            }
+          ]
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "en",
+      "publicationTime": "2026-12-30T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-30",
+          "name": "Werdenfels Alps"
+        },
+        {
+          "regionID": "DE-BY-41",
+          "name": "Bavarian Prealps West"
+        },
+        {
+          "regionID": "DE-BY-60",
+          "name": "Berchtesgaden Alps"
+        },
+        {
+          "regionID": "DE-BY-12",
+          "name": "Allg\u00e4u Alps Central"
+        },
+        {
+          "regionID": "DE-BY-20",
+          "name": "Ammergau Alps North"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Soft intermediate layers in fresh drift snow are prone to disturbance. Deep within the snowpack, angular or angularly rounded crystals are often found on the shaded side. However, due to the compact snow overlying them, they are hardly disturbed. At mid-altitudes, the snowpack is damp and wet towards the ground."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "The problem of snow drifts remains.",
+          "validTime": {
+            "startTime": "2026-12-31T16:00:00+00:00",
+            "endTime": "2027-01-01T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-30T16:00:00+00:00",
+        "endTime": "2026-12-31T16:00:00+00:00"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "The avalanche risk is low. In areas where snow has been blown in, fresh drifts of wind-blown snow may be triggered as small slab avalanches. Such areas are found on steep terrain close to ridges, as well as in gullies and hollows above the tree line. The risk of falling is greater than the risk of being buried.\nOn steep slopes with a smooth surface that have not yet been cleared of snow, small gliding snow avalanches may also occur sporadically and break away spontaneously.",
+        "highlights": "Over the course of the day, around ten centimetres of snow will fall, accompanied by gusty westerly winds."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "NW",
+            "SE",
+            "NE",
+            "E",
+            "N"
+          ],
+          "dangerRatingValue": "low",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "4921604c-d228-46e0-ba71-f87f0cd60481",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29",
+              "2026-12-30"
+            ],
+            "dangerRatings": {
+              "DE-BY-52": [
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "DE-BY-51": [
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "DE-BY-11": [
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "DE-BY-43": [
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "DE-BY-42": [
+                "moderate",
+                "considerable",
+                "considerable",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ]
+            }
+          },
+          "bulletinPhotos": [
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-30-lolaSimpleObservation-6712ffd3-fe22-4b37-afe7-ccefbf8e311a.jpg",
+              "copyright": "B. Rei\u00dfner",
+              "date": "2026-12-30",
+              "microRegionId": "DE-BY-42",
+              "locationName": "Sch\u00f6nfeldh\u00fctte"
+            },
+            {
+              "url": "https://api-la-dok.bayern.de/lolaImages/image/thumb/3000/noRegion-2026-12-30-lolaSimpleObservation-2cb0eb5b-a78e-4438-96e5-2b027152ac90.jpg",
+              "copyright": "B. Rei\u00dfner",
+              "date": "2026-12-30",
+              "microRegionId": "DE-BY-42",
+              "locationName": "Aiplspitze"
+            }
+          ]
+        },
+        "GEOSPHERE": {
+          "mountainExpositions": [
+            {
+              "validTimePeriod": "all_day",
+              "mountainExpositionAspects": {
+                "top": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                },
+                "middle": {},
+                "bottom": {
+                  "E": "low",
+                  "N": "low",
+                  "NE": "low",
+                  "NW": "low",
+                  "S": "low",
+                  "SE": "low",
+                  "SW": "low",
+                  "W": "low"
+                }
+              }
+            }
+          ]
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "en",
+      "publicationTime": "2026-12-30T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "DE-BY-52",
+          "name": "Chiemgau Alps East"
+        },
+        {
+          "regionID": "DE-BY-51",
+          "name": "Chiemgau Alps West"
+        },
+        {
+          "regionID": "DE-BY-11",
+          "name": "Allg\u00e4u Prealps"
+        },
+        {
+          "regionID": "DE-BY-43",
+          "name": "Bavarian Prealps East"
+        },
+        {
+          "regionID": "DE-BY-42",
+          "name": "Bavarian Prealps Central"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "There are soft, unstable intermediate layers in the fresh drift snow. Otherwise, the snowpack is well-consolidated. Towards the ground, it is damp to wet."
+      },
+      "source": {
+        "provider": {
+          "name": "LWD Bayern",
+          "website": "https://lawinenwarndienst.bayern.de/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "The problem of snow drifts remains.",
+          "validTime": {
+            "startTime": "2026-12-31T16:00:00+00:00",
+            "endTime": "2027-01-01T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-30T16:00:00+00:00",
+        "endTime": "2026-12-31T16:00:00+00:00"
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "In many places, a thin layer of fresh snow covers a hard surface of old snow. Be aware of the risk of falling!"
+    }
+  }
+}
