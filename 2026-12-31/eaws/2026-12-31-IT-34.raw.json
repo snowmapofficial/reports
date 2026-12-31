@@ -1,0 +1,96 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2026-12-31T07:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-30T23:00:00Z",
+      "endTime" : "2026-12-31T23:00:00Z"
+    },
+    "unscheduled" : true,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "The new snow and wind slabs represent the main danger.",
+      "comment" : "Down to 1300 m snow will fall on Thursday over a wide area. Over a wide area 10 to 20 cm of snow, and even more in some localities, will fall above approximately 1200 m. In particular in the western Prealps strong southwesterly wind. The wind will transport the new snow. As a consequence of new snow and wind the previously small wind slabs will increase in size once again. In addition an appreciable danger of slab avalanches exists. The avalanches can in many places be released, even by a single winter sport participant and reach medium size. In isolated cases they can be released in deep layers of the snowpack and reach quite a large size. The avalanche prone locations are to be found adjacent to ridgelines and in pass areas. These places are covered with new snow and are difficult to recognise. <br/> <br/> The new snow can be released naturally in all aspects and above the tree line. In particular on very steep slopes mostly small avalanches are possible as a consequence of the new snow. <br/> In particular bases of rock walls are especially precarious. The prevalence of these will increase in the late morning."
+    },
+    "snowpackStructure" : {
+      "comment" : "The snowpack will be subject to considerable local variations. Towards its base, the snowpack is faceted and weak and its surface has a crust that is strong in many cases. Over a wide area new snow is lying on a hard crust."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Some snow will fall until Saturday over a wide area. The prevalence of avalanche prone locations and likelihood of triggering will increase at low altitude as well.",
+      "tendencyType" : "increasing",
+      "validTime" : {
+        "startTime" : "2026-12-31T23:00:00Z",
+        "endTime" : "2027-01-01T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2026-12-31"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "S", "SW", "NE", "NW", "E", "W", "N", "SE" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2200"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "S", "SW", "NE", "NW", "E", "W", "N", "SE" ]
+    } ],
+    "bulletinID" : "6098eeb9-fa7b-4a93-bf40-f7b9d851251e",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Alpago - Cansiglio",
+      "regionID" : "IT-34-BL-05"
+    }, {
+      "name" : "Vette Feltrine, Visentin, Grappa",
+      "regionID" : "IT-34-BL-06"
+    }, {
+      "name" : "Ansiei - Comelico",
+      "regionID" : "IT-34-BL-03"
+    }, {
+      "name" : "Cadore",
+      "regionID" : "IT-34-BL-04"
+    }, {
+      "name" : "Baldo, Lessini",
+      "regionID" : "IT-34-VR-01"
+    }, {
+      "name" : "Agordino, Zoldano",
+      "regionID" : "IT-34-BL-01"
+    }, {
+      "name" : "Ampezzo - Cadore",
+      "regionID" : "IT-34-BL-02"
+    }, {
+      "name" : "Altopiano, Pasubio, Carega",
+      "regionID" : "IT-34-VI-01"
+    } ]
+  } ]
+}
