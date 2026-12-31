@@ -1,0 +1,503 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Am Mittwochabend werden im Nordwesten des Landes Niederschl\u00e4ge einsetzen, in der Nacht zum Donnerstag wird der S\u00fcdwestwind zunehmen. Am Donnerstag werden die Niederschl\u00e4ge zunehmen, die Schneefallgrenze wird tags\u00fcber meist zwischen 1400 m und 1700 m liegen.\nOberhalb der Schneefallgrenze werden sich \u00fcberwiegend mittelgro\u00dfe Lawinen aus trockenem, nicht verfestigtem Schnee auf nat\u00fcrliche Weise l\u00f6sen. Ein starker bis m\u00e4\u00dfiger S\u00fcdwestwind wird an den Windschattenh\u00e4ngen neue Schneeverwehungen bilden.\nDie Lawinengefahr wird im Laufe des Tages zunehmen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "N",
+            "NE",
+            "W",
+            "S",
+            "NW",
+            "SE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "E",
+            "N",
+            "NE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "N",
+            "NE",
+            "W",
+            "S",
+            "NW",
+            "SE"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "5e9290c2-bb9c-4386-a0aa-f1c78642b953",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29",
+              "2026-12-30"
+            ],
+            "dangerRatings": {
+              "SI-10": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low"
+              ],
+              "SI-6": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP5"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-30T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Insgesamt werden bis Donnerstagabend 50\u201370 cm Neuschnee fallen, lokal m\u00f6glicherweise auch mehr. Der Schnee wird sich nur schlecht mit der meist harten und gefrorenen alten Schneedecke verbinden. Die alte Schneedecke ist aufgrund des Windes sehr ungleichm\u00e4\u00dfig verteilt, im Mittelgebirge liegt nur wenig Altschnee.\nEin verst\u00e4rkter S\u00fcdwestwind wird auf den windgesch\u00fctzten H\u00e4ngen neue Schneeverwehungen bilden. Tiefer in der alten Schneedecke, vor allem auf den exponierten H\u00e4ngen, befinden sich schwache Schichten aus abgeschliffenen K\u00f6rnern und Tiefenschnee."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Freitag bleibt die Lawinengefahr unver\u00e4ndert. Am Samstag wird die Lawinengefahr aufgrund des starken S\u00fcdwestwinds und weiterer Schneef\u00e4lle noch weiter zunehmen.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-12-31T16:00:00+00:00",
+            "endTime": "2027-01-01T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-30T16:00:00+00:00",
+        "endTime": "2026-12-31T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Es wird bew\u00f6lkt und neblig mit h\u00e4ufigen Niederschl\u00e4gen. Die Schneefallgrenze liegt gr\u00f6\u00dftenteils zwischen 1400 und 1700 m, in der Nacht zum Freitag sinkt sie jedoch auf etwa 800 m \u00fcber dem Meeresspiegel. Es weht ein m\u00e4\u00dfiger bis starker S\u00fcdwestwind. Die Temperatur auf 1500 m liegt zur Mittagszeit bei etwa 2 \u00b0C, auf 2500 m bei -3 \u00b0C."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Am Mittwochabend werden im Nordwesten des Landes Niederschl\u00e4ge einsetzen, in der Nacht zum Donnerstag wird der S\u00fcdwestwind zunehmen. Am Donnerstag werden die Niederschl\u00e4ge zunehmen, die Schneefallgrenze wird tags\u00fcber meist zwischen 1400 m und 1700 m liegen.\nOberhalb der Schneefallgrenze werden sich \u00fcberwiegend mittelgro\u00dfe Lawinen aus trockenem, nicht verfestigtem Schnee auf nat\u00fcrliche Weise l\u00f6sen. Ein starker bis m\u00e4\u00dfiger S\u00fcdwestwind wird auf den windgesch\u00fctzten H\u00e4ngen neue Schneeverwehungen bilden.\nDie Lawinengefahr wird im Laufe des Tages zunehmen."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "N",
+            "NE",
+            "W",
+            "S",
+            "NW",
+            "SE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "E",
+            "N",
+            "NE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "N",
+            "NE",
+            "W",
+            "S",
+            "NW",
+            "SE"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "c75ca7a7-b242-4259-9fb3-fdc9a2a877cc",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29",
+              "2026-12-30"
+            ],
+            "dangerRatings": {
+              "SI-7": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "SI-8": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "SI-3": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "SI-4": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "SI-2": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP5"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-30T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Insgesamt werden bis Donnerstagabend bis zu 50 cm Neuschnee fallen. Der Schnee wird sich nur schlecht mit der \u00fcberwiegend harten und gefrorenen alten Schneedecke verbinden. Die alte Schneedecke ist aufgrund des Windes sehr ungleichm\u00e4\u00dfig verteilt, im Mittelgebirge liegt nur wenig Altschnee.\nEin verst\u00e4rkter S\u00fcdwestwind wird auf den windgesch\u00fctzten H\u00e4ngen neue Schneeverwehungen bilden. Tiefer in der alten Schneedecke, vor allem auf den exponierten H\u00e4ngen, befinden sich schwache Schichten aus abgeschliffenen K\u00f6rnern und Tiefenschnee."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Freitag bleibt die Lawinengefahr unver\u00e4ndert. Am Samstag wird die Lawinengefahr aufgrund des starken S\u00fcdwestwinds und weiterer Schneef\u00e4lle noch weiter zunehmen.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-12-31T16:00:00+00:00",
+            "endTime": "2027-01-01T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-30T16:00:00+00:00",
+        "endTime": "2026-12-31T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Es wird bew\u00f6lkt und neblig mit h\u00e4ufigen Niederschl\u00e4gen. Die Schneefallgrenze liegt gr\u00f6\u00dftenteils zwischen 1400 und 1700 m, in der Nacht zum Freitag sinkt sie jedoch auf etwa 800 m \u00fcber dem Meeresspiegel. Es weht ein m\u00e4\u00dfiger bis starker S\u00fcdwestwind. Die Temperatur auf 1500 m liegt zur Mittagszeit bei etwa 2 \u00b0C, auf 2500 m bei -3 \u00b0C."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Am Mittwochabend werden im Nordwesten des Landes Niederschl\u00e4ge einsetzen, in der Nacht zum Donnerstag wird der S\u00fcdwestwind zunehmen. Am Donnerstag werden die Niederschl\u00e4ge zunehmen, die Schneefallgrenze wird tags\u00fcber meist zwischen 1.400 m und 1.700 m liegen.\nOberhalb der Schneefallgrenze k\u00f6nnen sich auf nat\u00fcrliche Weise Lawinen aus trockenem, nicht verfestigtem Schnee l\u00f6sen. Ein starker bis m\u00e4\u00dfiger S\u00fcdwestwind wird auf den windgesch\u00fctzten H\u00e4ngen neue Schneeverwehungen bilden."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "N",
+            "NE",
+            "W",
+            "S",
+            "NW",
+            "SE"
+          ],
+          "dangerRatingValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "E",
+            "N",
+            "NE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "ee4ce1e4-7807-4ec7-9b8c-2ce2872a08eb",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29",
+              "2026-12-30"
+            ],
+            "dangerRatings": {
+              "SI-1": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP5"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2026-12-30T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Insgesamt werden bis Donnerstagabend etwa 30 cm Neuschnee fallen. Der Schnee wird sich nur schlecht mit der \u00fcberwiegend harten und gefrorenen alten Schneedecke verbinden. Die alte Schneedecke ist aufgrund des Windes sehr ungleichm\u00e4\u00dfig verteilt, im Mittelgebirge liegt nur wenig Altschnee.\nEin verst\u00e4rkter S\u00fcdwestwind wird auf den windgesch\u00fctzten H\u00e4ngen neue Schneeverwehungen bilden. Tiefer in der alten Schneedecke, vor allem auf den exponierten H\u00e4ngen, befinden sich schwache Schichten aus abgeschliffenen K\u00f6rnern und Tiefenschnee."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Freitag bleibt die Lawinengefahr unver\u00e4ndert. Am Samstag wird die Lawinengefahr aufgrund des starken S\u00fcdwestwinds und weiterer Schneef\u00e4lle noch weiter zunehmen.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-12-31T16:00:00+00:00",
+            "endTime": "2027-01-01T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-30T16:00:00+00:00",
+        "endTime": "2026-12-31T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Es wird bew\u00f6lkt und neblig mit h\u00e4ufigen Niederschl\u00e4gen. Die Schneefallgrenze liegt gr\u00f6\u00dftenteils zwischen 1400 und 1700 m, in der Nacht zum Freitag sinkt sie jedoch auf etwa 800 m \u00fcber dem Meeresspiegel. Es weht ein m\u00e4\u00dfiger bis starker S\u00fcdwestwind. Die Temperatur auf 1500 m liegt zur Mittagszeit bei etwa 2 \u00b0C, auf 2500 m bei -3 \u00b0C."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Frischer, aufgeweichter Schnee im Hochgebirge"
+    }
+  }
+}
