@@ -1,0 +1,503 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Mercoled\u00ec sera inizieranno a verificarsi precipitazioni nella parte nord-occidentale del Paese; nella notte tra mercoled\u00ec e gioved\u00ec il vento da sud-ovest si intensificher\u00e0. Gioved\u00ec le precipitazioni si intensificheranno; durante il giorno il limite della neve si attester\u00e0 prevalentemente tra i 1400 m e i 1700 m.\nAl di sopra del limite della neve si verificheranno valanghe per lo pi\u00f9 di media entit\u00e0, costituite da neve secca e non compatta. Il vento da sud-ovest, da forte a moderato, former\u00e0 nuovi cumuli di neve sui versanti sottovento.\nIl pericolo di valanghe aumenter\u00e0 nel corso della giornata."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "N",
+            "NE",
+            "W",
+            "S",
+            "NW",
+            "SE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "E",
+            "N",
+            "NE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "N",
+            "NE",
+            "W",
+            "S",
+            "NW",
+            "SE"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "5e9290c2-bb9c-4386-a0aa-f1c78642b953",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29",
+              "2026-12-30"
+            ],
+            "dangerRatings": {
+              "SI-10": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low"
+              ],
+              "SI-6": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP5"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "it",
+      "publicationTime": "2026-12-30T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "Alpi Giulie meridionali"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Alpi Giulie occidentali"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "In totale, entro gioved\u00ec sera cadranno 50-70 cm di neve fresca, localmente anche di pi\u00f9. La neve si legher\u00e0 male al manto nevoso pregresso, prevalentemente duro e ghiacciato. Il manto nevoso preesistente \u00e8 distribuito in modo molto irregolare a causa del vento; nelle zone di media montagna la neve preesistente \u00e8 scarsa.\nIl vento da sud-ovest in intensificazione former\u00e0 nuovi cumuli di neve sui versanti sottovento. Pi\u00f9 in profondit\u00e0 nel manto nevoso preesistente, soprattutto sui versanti esposti al sole, si trovano strati deboli di granuli scheggiati e di neve compatta in profondit\u00e0."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Venerd\u00ec il rischio di valanghe rimarr\u00e0 simile. Sabato il rischio di valanghe aumenter\u00e0 ulteriormente a causa del forte vento da sud-ovest e delle nuove nevicate.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-12-31T16:00:00+00:00",
+            "endTime": "2027-01-01T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-30T16:00:00+00:00",
+        "endTime": "2026-12-31T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Il cielo sar\u00e0 nuvoloso e nebbioso, con precipitazioni frequenti. Il limite della neve si attester\u00e0 per lo pi\u00f9 tra i 1400 e i 1700 m, ma nella notte tra gioved\u00ec e venerd\u00ec scender\u00e0 fino a circa 800 m s.l.m. Soffier\u00e0 un vento da sud-ovest da moderato a forte. La temperatura a 1500 m sar\u00e0 di circa 2 \u00b0C a met\u00e0 giornata, mentre a 2500 m sar\u00e0 di -3 \u00b0C."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Mercoled\u00ec sera inizieranno a verificarsi precipitazioni nella parte nord-occidentale del Paese; nella notte tra mercoled\u00ec e gioved\u00ec il vento da sud-ovest si intensificher\u00e0. Gioved\u00ec le precipitazioni si intensificheranno; durante il giorno il limite della neve si attester\u00e0 prevalentemente tra i 1400 m e i 1700 m.\nAl di sopra del limite della neve si verificheranno valanghe per lo pi\u00f9 di media entit\u00e0, costituite da neve secca e non compatta. Un vento da sud-ovest da forte a moderato former\u00e0 nuovi cumuli di neve sui versanti sottovento.\nIl pericolo di valanghe aumenter\u00e0 nel corso della giornata."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "N",
+            "NE",
+            "W",
+            "S",
+            "NW",
+            "SE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "E",
+            "N",
+            "NE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "N",
+            "NE",
+            "W",
+            "S",
+            "NW",
+            "SE"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "c75ca7a7-b242-4259-9fb3-fdc9a2a877cc",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29",
+              "2026-12-30"
+            ],
+            "dangerRatings": {
+              "SI-7": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "SI-8": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "SI-3": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "SI-4": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "SI-2": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP5"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "it",
+      "publicationTime": "2026-12-30T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-7",
+          "name": "Alpi Giulie centrali"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "Alpi Giulie orientali"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Alpi di Kamnik"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Alpi di Savinja e Carinzia"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Caravanche centrali"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Complessivamente, entro gioved\u00ec sera cadranno fino a 50 cm di neve fresca. La neve si legher\u00e0 male al manto nevoso pregresso, prevalentemente duro e ghiacciato. Il manto nevoso pregresso \u00e8 distribuito in modo molto irregolare a causa del vento; nelle zone di media montagna la neve pregressa \u00e8 scarsa.\nIl vento da sud-ovest in intensificazione former\u00e0 nuovi cumuli di neve sui versanti sottovento. Pi\u00f9 in profondit\u00e0 nel manto nevoso preesistente, soprattutto sui versanti esposti al sole, si trovano strati deboli di granuli smussati e di neve compatta in profondit\u00e0."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Venerd\u00ec il rischio di valanghe rimarr\u00e0 simile. Sabato il rischio di valanghe aumenter\u00e0 ulteriormente a causa del forte vento da sud-ovest e delle nuove nevicate.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-12-31T16:00:00+00:00",
+            "endTime": "2027-01-01T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-30T16:00:00+00:00",
+        "endTime": "2026-12-31T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Il cielo sar\u00e0 nuvoloso e nebbioso, con precipitazioni frequenti. Il limite della neve si attester\u00e0 per lo pi\u00f9 tra i 1400 e i 1700 m, ma nella notte tra gioved\u00ec e venerd\u00ec scender\u00e0 fino a circa 800 m s.l.m. Soffier\u00e0 un vento da sud-ovest da moderato a forte. La temperatura a 1500 m sar\u00e0 di circa 2 \u00b0C a met\u00e0 giornata, mentre a 2500 m sar\u00e0 di -3 \u00b0C."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Mercoled\u00ec sera inizieranno a verificarsi precipitazioni nella parte nord-occidentale del Paese; nella notte tra mercoled\u00ec e gioved\u00ec il vento da sud-ovest si intensificher\u00e0. Gioved\u00ec le precipitazioni si intensificheranno; durante il giorno il limite della neve si attester\u00e0 prevalentemente tra i 1400 m e i 1700 m.\nAl di sopra del limite della neve potranno verificarsi valanghe naturali di neve secca e non compatta. Un vento da sud-ovest da forte a moderato former\u00e0 nuovi cumuli di neve sui versanti sottovento."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "E",
+            "SW",
+            "N",
+            "NE",
+            "W",
+            "S",
+            "NW",
+            "SE"
+          ],
+          "dangerRatingValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "E",
+            "N",
+            "NE"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "ee4ce1e4-7807-4ec7-9b8c-2ce2872a08eb",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-24",
+              "2026-12-25",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29",
+              "2026-12-30"
+            ],
+            "dangerRatings": {
+              "SI-1": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP5"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "it",
+      "publicationTime": "2026-12-30T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-1",
+          "name": "Caravanche occidentali"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Complessivamente, entro gioved\u00ec sera cadranno circa 30 cm di neve fresca. La neve si aderir\u00e0 scarsamente al manto nevoso pregresso, prevalentemente duro e ghiacciato. Il manto nevoso pregresso \u00e8 distribuito in modo molto irregolare a causa del vento; nelle zone di media montagna la neve pregressa \u00e8 scarsa.\nIl vento da sud-ovest in intensificazione former\u00e0 nuovi cumuli di neve sui versanti sottovento. Pi\u00f9 in profondit\u00e0 nel manto nevoso preesistente, soprattutto sui versanti esposti al sole, si trovano strati deboli di granuli smussati e di neve compatta in profondit\u00e0."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Venerd\u00ec il rischio di valanghe rimarr\u00e0 simile. Sabato il rischio di valanghe aumenter\u00e0 ulteriormente a causa del forte vento da sud-ovest e delle nuove nevicate.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2026-12-31T16:00:00+00:00",
+            "endTime": "2027-01-01T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2026-12-30T16:00:00+00:00",
+        "endTime": "2026-12-31T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Il cielo sar\u00e0 nuvoloso e nebbioso, con precipitazioni frequenti. Il limite della neve si attester\u00e0 per lo pi\u00f9 tra i 1400 e i 1700 m, ma nella notte tra gioved\u00ec e venerd\u00ec scender\u00e0 fino a circa 800 m s.l.m. Soffier\u00e0 un vento da sud-ovest da moderato a forte. La temperatura a 1500 m sar\u00e0 di circa 2 \u00b0C a met\u00e0 giornata, mentre a 2500 m sar\u00e0 di -3 \u00b0C."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Neve fresca e soffice in alta montagna"
+    }
+  }
+}
