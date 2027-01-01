@@ -1,0 +1,290 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2026-12-31T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-31T23:00:00Z",
+      "endTime" : "2027-01-01T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Wind slabs represent the main danger. Weak layers in the old snowpack are treacherous.",
+      "comment" : "The sometimes large wind slabs are in some cases still prone to triggering above approximately 2200 m. In particular transitions into gullies and bowls where weaknesses exist in the old snowpack are especially treacherous. In particular in shady places that are protected from the wind medium-sized avalanches must be expected. And the sometimes large wind slabs can be released easily, or, in isolated cases naturally."
+    },
+    "snowpackStructure" : {
+      "comment" : "The new snow and wind slabs are lying on the unfavourable surface of an old snowpack in particular on northwest to north to northeast facing aspects above approximately 2200 m. In these regions medium-sized avalanches must be expected. Weak layers in the old snowpack necessitate caution and restraint."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "tendencyType" : "decreasing",
+      "validTime" : {
+        "startTime" : "2027-01-01T23:00:00Z",
+        "endTime" : "2027-01-02T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-01"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6", "DP1" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2200"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "S", "SW", "NE", "NW", "E", "W", "N", "SE" ]
+    }, {
+      "problemType" : "persistent_weak_layers",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "fair",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "S", "SW", "NE", "NW", "E", "W", "N", "SE" ]
+    } ],
+    "bulletinID" : "73719522-8231-4355-a4bd-ca289044af83",
+    "dangerRatings" : [ {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "upperBound" : "2200"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "2200"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "RETICHE ORIENTALI",
+      "regionID" : "IT-25-SO-03"
+    }, {
+      "name" : "IT-25-SO-04",
+      "regionID" : "IT-25-SO-04"
+    }, {
+      "name" : "RETICHE OCCIDENTALI",
+      "regionID" : "IT-25-SO-01"
+    }, {
+      "name" : "RETICHE CENTRALI",
+      "regionID" : "IT-25-SO-02"
+    }, {
+      "name" : "ADAMELLO",
+      "regionID" : "IT-25-BS-01"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-31T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-31T23:00:00Z",
+      "endTime" : "2027-01-01T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "New snow and wind slabs represent the main danger. The near-surface layers of the snowpack are treacherous.",
+      "comment" : "The fresh wind slabs are prone to triggering in all aspects above approximately 1900 m. In particular transitions into gullies and bowls are especially treacherous. In particular on wind-loaded slopes medium-sized avalanches must be expected. Individual gliding avalanches can also occur. Dry slab avalanches are to be expected."
+    },
+    "snowpackStructure" : {
+      "comment" : "The new snow and wind slabs of Thursday are lying on the unfavourable surface of an old snowpack above approximately 1800 m. The wind slabs are poorly bonded with the old snowpack in all aspects."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "tendencyType" : "decreasing",
+      "validTime" : {
+        "startTime" : "2027-01-01T23:00:00Z",
+        "endTime" : "2027-01-02T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-01"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6", "DP2" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2000"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "S", "SW", "NE", "NW", "E", "W", "N", "SE" ]
+    }, {
+      "problemType" : "gliding_snow",
+      "elevation" : {
+        "lowerBound" : "1600"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "few",
+      "avalancheSize" : 2,
+      "aspects" : [ "S", "SW", "E", "W", "SE" ]
+    } ],
+    "bulletinID" : "ec24993c-7953-48aa-af17-8ca7f57d2c5f",
+    "dangerRatings" : [ {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "upperBound" : "2000"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "2000"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "OROBIE CENTRALI",
+      "regionID" : "IT-25-BG-01"
+    }, {
+      "name" : "OROBIE OCCIDENTALI",
+      "regionID" : "IT-25-LC-01"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-31T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-31T23:00:00Z",
+      "endTime" : "2027-01-01T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "New snow and wind slabs represent the main danger. Gliding avalanches can also occur.",
+      "comment" : "In particular wind-loaded slopes are precarious. Dry slab avalanches and dry loose snow slides are to be expected."
+    },
+    "snowpackStructure" : {
+      "comment" : "The new snow and wind slabs represent the main danger."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "tendencyType" : "decreasing",
+      "validTime" : {
+        "startTime" : "2027-01-01T23:00:00Z",
+        "endTime" : "2027-01-02T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-01"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6", "DP2" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "lowerBound" : "1600"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "fair",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "S", "SW", "NE", "NW", "E", "W", "N", "SE" ]
+    }, {
+      "problemType" : "gliding_snow",
+      "elevation" : {
+        "lowerBound" : "1400"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "fair",
+      "frequency" : "few",
+      "avalancheSize" : 1,
+      "aspects" : [ "S", "SW", "E", "W", "SE" ]
+    } ],
+    "bulletinID" : "da20185f-c30c-4273-a5d7-fd91e035eac2",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "elevation" : {
+        "upperBound" : "1600"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "lowerBound" : "1600"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "IT-25-CO-01",
+      "regionID" : "IT-25-CO-01"
+    }, {
+      "name" : "PREALPI BRESCIANE",
+      "regionID" : "IT-25-BS-02"
+    }, {
+      "name" : "PREALPI BERGAMASCHE",
+      "regionID" : "IT-25-BG-02"
+    } ]
+  }, {
+    "publicationTime" : "2026-12-31T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2026-12-31T23:00:00Z",
+      "endTime" : "2027-01-01T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "In these regions only a little snow is now lying.",
+      "comment" : "⚠ Error: Incomplete joker sentence"
+    },
+    "snowpackStructure" : { },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "tendencyType" : "decreasing",
+      "validTime" : {
+        "startTime" : "2027-01-01T23:00:00Z",
+        "endTime" : "2027-01-02T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-01"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "lowerBound" : "1400"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "fair",
+      "frequency" : "few",
+      "avalancheSize" : 1,
+      "aspects" : [ "S", "SW", "NE", "NW", "E", "W", "N", "SE" ]
+    } ],
+    "bulletinID" : "7bd72212-c030-4109-8a2a-7da1f7d90475",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "IT-25-PV-01",
+      "regionID" : "IT-25-PV-01"
+    }, {
+      "name" : "PREALPI OCCIDENTALI",
+      "regionID" : "IT-25-VA-01"
+    } ]
+  } ]
+}
