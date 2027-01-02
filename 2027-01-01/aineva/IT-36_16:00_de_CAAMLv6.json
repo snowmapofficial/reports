@@ -1,0 +1,182 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2027-01-01T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2027-01-01T23:00:00Z",
+      "endTime" : "2027-01-02T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Große Lawinengefahr. Mit Neuschnee und Wind wachsen die Triebschneeansammlungen weiter an.",
+      "comment" : "Es fallen lokal oberhalb von rund 1800 m bis zu 40 cm Schnee, lokal auch mehr. Der Wind bläst in Kammlagen mäßig bis stark. Mit Neuschnee und Wind entstehen weitere Triebschneeansammlungen. Sie sind bei der schlechten Sicht kaum zu erkennen. <br/> Die frischen und älteren Triebschneeansammlungen können spontan abgleiten. An allen Expositionen sind große bis sehr große Lawinen möglich. Von Wintersport wird abgeraten."
+    },
+    "snowpackStructure" : {
+      "comment" : "Mit Schneefall und mäßigem bis starkem Wind entstehen frische Triebschneeansammlungen. Der Wind verfrachtet Neu- und Altschnee intensiv. <br/> In der Schneedecke sind Schwachschichten vorhanden."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Es ist bewölkt. Lokal Schneefall.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2027-01-02T23:00:00Z",
+        "endTime" : "2027-01-03T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-02"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "many",
+      "avalancheSize" : 3,
+      "aspects" : [ "NE", "NW", "SE", "SW", "S", "W", "N", "E" ]
+    }, {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "many",
+      "avalancheSize" : 3,
+      "aspects" : [ "NE", "NW", "SE", "SW", "S", "W", "N", "E" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "upperBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "NE", "NW", "SE", "SW", "S", "W", "N", "E" ]
+    } ],
+    "bulletinID" : "19b77dfb-e1f0-4074-9fe7-64c6bacffc78",
+    "dangerRatings" : [ {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "upperBound" : "1800"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "high",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "de",
+    "regions" : [ {
+      "name" : "CANIN",
+      "regionID" : "IT-36-UD-04"
+    }, {
+      "name" : "ALPI GIULIE SENZA CANIN",
+      "regionID" : "IT-36-UD-03"
+    } ]
+  }, {
+    "publicationTime" : "2027-01-01T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2027-01-01T23:00:00Z",
+      "endTime" : "2027-01-02T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Erhebliche Lawinengefahr.",
+      "comment" : "Mit Neuschnee und mäßigem bis starkem Wind entstehen Triebschneeansammlungen. Sie sind bei der schlechten Sicht kaum zu erkennen. Vor allem in den Hauptniederschlagsgebieten sind große und vereinzelt sehr große Lawinen möglich. Die Gefahrenstellen liegen an Felswandfüßen und hinter Geländekanten sowie in Kammlagen, Rinnen und Mulden. Die frischen und schon etwas älteren Triebschneeansammlungen können von einzelnen Wintersportlern leicht ausgelöst werden. <br/> Touren erfordern Erfahrung in der Beurteilung der Lawinengefahr."
+    },
+    "snowpackStructure" : {
+      "comment" : "Der Wind verfrachtet Neu- und Altschnee intensiv. <br/> In der Schneedecke sind Schwachschichten vorhanden."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Es ist bewölkt. Lokal leichter Schneefall.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2027-01-02T23:00:00Z",
+        "endTime" : "2027-01-03T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-02"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "NE", "NW", "SE", "SW", "S", "W", "N", "E" ]
+    }, {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 3,
+      "aspects" : [ "NE", "NW", "SE", "SW", "S", "W", "N", "E" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "upperBound" : "1800"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "NE", "NW", "SE", "SW", "S", "W", "N", "E" ]
+    } ],
+    "bulletinID" : "b653a2fe-6944-49e6-9556-dbf9f4d6da09",
+    "dangerRatings" : [ {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "upperBound" : "1800"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "1800"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "de",
+    "regions" : [ {
+      "name" : "PRALPI CARNICHE ORIENTALI",
+      "regionID" : "IT-36-PN-02"
+    }, {
+      "name" : "PREALPI GIULIE",
+      "regionID" : "IT-36-UD-05"
+    }, {
+      "name" : "PREALPI CARNICHE OCCIDENTALI",
+      "regionID" : "IT-36-PN-01"
+    }, {
+      "name" : "ALPI CARNICHE ORIENTALI",
+      "regionID" : "IT-36-UD-02"
+    }, {
+      "name" : "ALPI CARNICHE OCCIDENTALI",
+      "regionID" : "IT-36-UD-01"
+    } ]
+  } ]
+}
