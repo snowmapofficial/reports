@@ -1,0 +1,397 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Am Donnerstag hat es geschneit, dabei hat der S\u00fcdwestwind an St\u00e4rke zugenommen. Die Schneefallgrenze lag gr\u00f6\u00dftenteils zwischen 1500 und 1700 m \u00fcber dem Meeresspiegel. In der Nacht zum Samstag wird es in den Bergen schneien, die Schneefallgrenze liegt bei etwa 1100 m. Der Schneefall wird von sehr starkem Wind begleitet.\nIm Hochgebirge ist mit nat\u00fcrlichen Ausl\u00f6sungen von Trockenschneelawinen zu rechnen, die auch gro\u00df sein k\u00f6nnen. Ein sehr starker S\u00fcdwestwind wird auf den windgesch\u00fctzten H\u00e4ngen ausgedehnte Bereiche mit Triebschnee bilden. Eine Gefahr geht insbesondere von Gebieten in der N\u00e4he von Graten und in Rinnen aus, wo sich eine Lawine bereits bei geringer Belastung l\u00f6sen kann. Bei st\u00e4rkerer Belastung k\u00f6nnen auch schw\u00e4chere Schichten in der alten Schneedecke eine Gefahr darstellen, vor allem an exponierten H\u00e4ngen.\nDie Bedingungen sind ung\u00fcnstig, daher raten wir von einem Besuch im Hochgebirge ab."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "dangerRatingValue": "high",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "84ec7a38-fa06-4b71-9302-0b18a9959d80",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-02",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29",
+              "2026-12-30",
+              "2026-12-31",
+              "2027-01-01"
+            ],
+            "dangerRatings": {
+              "SI-10": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "considerable",
+                "high"
+              ],
+              "SI-6": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable",
+                "high"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP5"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "high",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2027-01-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-10",
+          "name": "S\u00fcdliche Julische Alpen"
+        },
+        {
+          "regionID": "SI-6",
+          "name": "Westliche Julische Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Am Donnerstag fielen insgesamt etwa 60 cm Neuschnee, stellenweise m\u00f6glicherweise auch mehr. Oberhalb von etwa 1800 m \u00fc. NN fiel trockener und leichter Schnee, der sich nur schlecht mit der meist harten und gefrorenen alten Schneedecke verband. In tieferen Lagen wechselten sich Regen und Schnee ab. Der Neuschnee war dort feuchter und hat sich besser mit der Unterlage verbunden. Dort, wo der Regen die Schneedecke durchn\u00e4sst hat, ist diese bei Abk\u00fchlung gefroren. W\u00e4hrend des Schneefalls konnte es stellenweise zu Graupel kommen.\nIn der Nacht zum Samstag werden auf diese Unterlage etwa 30 cm trockener und lockerer Schnee fallen. \nEin verst\u00e4rkter S\u00fcdwestwind bildet neue, ausgedehntere Schneeverwehungen an den windgesch\u00fctzten H\u00e4ngen. Tiefer in der alten Schneedecke, vor allem auf den exponierten H\u00e4ngen, befinden sich schwache Schichten aus abgeschliffenen K\u00f6rnern und Tiefenschnee."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Samstag wird es gegen Abend wieder zu schneien beginnen. Die Lawinengefahr bleibt weiterhin hoch.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2027-01-02T16:00:00+00:00",
+            "endTime": "2027-01-03T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2027-01-01T16:00:00+00:00",
+        "endTime": "2027-01-02T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Zun\u00e4chst ist es bew\u00f6lkt und stellenweise neblig. Bis zum Morgen schneit es noch leicht. Im Laufe des Tages klart es vor allem im Hochgebirge zeitweise teilweise auf, am Nachmittag zieht es jedoch wieder zu. Gegen Abend beginnt es erneut zu schneien. Am Morgen weht noch ein starker S\u00fcdwestwind, der im Laufe des Tages allm\u00e4hlich nachl\u00e4sst. Am Nachmittag weht ein schwacher bis m\u00e4\u00dfiger Nordostwind. Die Temperatur auf 1500 m liegt zur Mittagszeit bei etwa 0 \u00b0C, auf 2500 m bei -6 \u00b0C."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Am Donnerstag hat es geschneit, dabei hat der S\u00fcdwestwind an St\u00e4rke zugenommen. Die Schneefallgrenze lag gr\u00f6\u00dftenteils zwischen 1500 und 1700 m \u00fcber dem Meeresspiegel. In der Nacht zum Samstag wird es in den Bergen schneien, die Schneefallgrenze liegt bei etwa 1100 m. Der Schneefall wird von sehr starkem Wind begleitet.\nIm Hochgebirge ist mit nat\u00fcrlichen Ausl\u00f6sungen von Trockenschneelawinen zu rechnen, die auch gro\u00df sein k\u00f6nnen. Ein sehr starker S\u00fcdwestwind wird auf den windgesch\u00fctzten H\u00e4ngen ausgedehnte Bereiche mit Triebschnee bilden. Eine Gefahr geht insbesondere von Gebieten in der N\u00e4he von Graten und in Rinnen aus, wo sich eine Lawine bereits bei geringer Belastung l\u00f6sen kann. Bei st\u00e4rkerer Belastung k\u00f6nnen auch schw\u00e4chere Schichten in der alten Schneedecke eine Gefahr darstellen, vor allem an exponierten H\u00e4ngen.\nDie Bedingungen sind ung\u00fcnstig, daher raten wir von einem Besuch im Hochgebirge ab."
+      },
+      "avalancheProblems": [
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "slab"
+            }
+          },
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NE",
+            "E"
+          ],
+          "dangerRatingValue": "high",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "dangerRatingValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "dangerRatingValue": "moderate",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "682312d4-5777-4429-a21a-1628add5052a",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-02",
+          "tendencyProgression": {
+            "dates": [
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-28",
+              "2026-12-29",
+              "2026-12-30",
+              "2026-12-31",
+              "2027-01-01"
+            ],
+            "dangerRatings": {
+              "SI-1": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "moderate",
+                "considerable"
+              ],
+              "SI-2": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "low",
+                "considerable",
+                "considerable"
+              ],
+              "SI-3": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable",
+                "considerable"
+              ],
+              "SI-4": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable",
+                "considerable"
+              ],
+              "SI-7": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "considerable",
+                "considerable"
+              ],
+              "SI-8": [
+                "moderate",
+                "moderate",
+                "moderate",
+                "moderate",
+                "low",
+                "considerable",
+                "considerable"
+              ]
+            }
+          }
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": [
+            "DP5"
+          ]
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "high",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "de",
+      "publicationTime": "2027-01-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SI-1",
+          "name": "Westliche Karawanken"
+        },
+        {
+          "regionID": "SI-2",
+          "name": "Zentrale Karawanken"
+        },
+        {
+          "regionID": "SI-3",
+          "name": "Steiner Alpen"
+        },
+        {
+          "regionID": "SI-4",
+          "name": "Kamnik-Savinja-Alpen"
+        },
+        {
+          "regionID": "SI-7",
+          "name": "Zentrale Julische Alpen"
+        },
+        {
+          "regionID": "SI-8",
+          "name": "\u00d6stliche Julische Alpen"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Am Donnerstag fielen insgesamt 30\u201340 cm Neuschnee. Oberhalb von etwa 1800 m \u00fc. NN fiel trockener und leichter Schnee, der sich nur schlecht mit der meist harten und gefrorenen alten Schneedecke verband. In tieferen Lagen wechselten sich Regen und Schnee ab. Der Neuschnee war dort feuchter und hat sich besser mit der Unterlage verbunden. Dort, wo der Regen die Schneedecke durchn\u00e4sst hat, ist diese bei Abk\u00fchlung gefroren. W\u00e4hrend des Schneefalls fiel stellenweise auch Pulverschnee.\nIn der Nacht zum Samstag werden auf diese Unterlage 15\u201320 cm trockener und lockerer Schnee fallen. \nEin verst\u00e4rkter S\u00fcdwestwind bildet neue, ausgedehntere Schneeverwehungen auf den windgesch\u00fctzten H\u00e4ngen. Tiefer in der alten Schneedecke, vor allem auf den exponierten H\u00e4ngen, befinden sich schwache Schichten aus abgeschliffenen K\u00f6rnern und Tiefenschnee."
+      },
+      "source": {
+        "provider": {
+          "name": "ARSO METEO",
+          "website": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Am Samstag wird es gegen Abend wieder zu schneien beginnen. Die Lawinengefahr bleibt weiterhin hoch.",
+          "tendencyType": "steady",
+          "validTime": {
+            "startTime": "2027-01-02T16:00:00+00:00",
+            "endTime": "2027-01-03T16:00:00+00:00"
+          }
+        }
+      ],
+      "unscheduled": false,
+      "validTime": {
+        "startTime": "2027-01-01T16:00:00+00:00",
+        "endTime": "2027-01-02T16:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Zun\u00e4chst ist es bew\u00f6lkt und stellenweise neblig. Bis zum Morgen schneit es noch leicht. Im Laufe des Tages klart es vor allem im Hochgebirge zeitweise teilweise auf, am Nachmittag zieht es jedoch wieder zu. Gegen Abend beginnt es erneut zu schneien. Am Morgen weht noch ein starker S\u00fcdwestwind, der im Laufe des Tages allm\u00e4hlich nachl\u00e4sst. Am Nachmittag weht ein schwacher bis m\u00e4\u00dfiger Nordostwind. Die Temperatur auf 1500 m liegt zur Mittagszeit bei etwa 0 \u00b0C, auf 2500 m bei -6 \u00b0C."
+      }
+    }
+  ],
+  "customData": {
+    "ALBINA": {
+      "generalHeadline": "Neuschnee und ausgedehnte Gebiete mit Triebschnee"
+    }
+  }
+}
