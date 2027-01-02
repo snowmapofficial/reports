@@ -1,0 +1,209 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2027-01-01T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2027-01-01T23:00:00Z",
+      "endTime" : "2027-01-02T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Wind slabs and weakly bonded old snow represent the main danger.",
+      "comment" : "In the next few hours the wind will be storm force over a wide area. In gullies and bowls, and behind abrupt changes in the terrain the wind slabs will increase in size additionally during the night. The fresh wind slabs can be released easily, even by a single winter sport participant, above the tree line. The avalanche prone locations are to be found in particular on northwest to north to southeast facing aspects above the tree line. They are clearly recognisable to the trained eye. Caution is to be exercised in particular in gullies and bowls, and behind abrupt changes in the terrain, as well as on wind-loaded slopes. Avalanches can in some cases reach medium size. <br/> <br/> Additionally avalanches can be released in the old snowpack and reach large size, this applies even in case of a single winter sport participant. Such avalanche prone locations are to be found in particular on steep northwest, north and northeast facing slopes above approximately 2400 m. These places are rather rare but are barely recognisable. Caution is to be exercised in particular at transitions from a shallow to a deep snowpack, when entering gullies and bowls for example."
+    },
+    "snowpackStructure" : {
+      "comment" : "Up to 20 cm of snow fell until the end of the precipitation on Friday, with strong to storm force southwesterly winds. Up to 15 cm of snow will fall until Saturday evening, with storm force to violent westerly winds, and locally even larger amounts. The wind will transport the new snow significantly. The fresh wind slabs remain prone to triggering above the tree line. <br/> <br/> Under the fresh and older wind slabs the snowpack is characterised at the base by reactive weak layers. This applies in particular on northwest, north and northeast facing slopes above approximately 2400 m."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Wind slabs and weakly bonded old snow require caution.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2027-01-02T23:00:00Z",
+        "endTime" : "2027-01-03T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-02"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6", "DP1" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "NE", "NW", "SE", "N", "E" ]
+    }, {
+      "problemType" : "persistent_weak_layers",
+      "elevation" : {
+        "lowerBound" : "2400"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "poor",
+      "frequency" : "few",
+      "avalancheSize" : 3,
+      "aspects" : [ "NE", "NW", "N" ]
+    } ],
+    "bulletinID" : "8cf441a7-2a69-4b9c-b2a2-2cfe1ca36b75",
+    "dangerRatings" : [ {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "upperBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Gröden Dolomites",
+      "regionID" : "IT-32-BZ-18-02"
+    }, {
+      "name" : "Lüsner Mountains",
+      "regionID" : "IT-32-BZ-18-01"
+    }, {
+      "name" : "Sexten Dolomites",
+      "regionID" : "IT-32-BZ-20"
+    }, {
+      "name" : "Upper Ahr Valley",
+      "regionID" : "IT-32-BZ-05-03"
+    }, {
+      "name" : "Southern Zillertal Alps",
+      "regionID" : "IT-32-BZ-05-02"
+    }, {
+      "name" : "Pfitsch",
+      "regionID" : "IT-32-BZ-05-01"
+    }, {
+      "name" : "Schnals Ridge",
+      "regionID" : "IT-32-BZ-03"
+    }, {
+      "name" : "Southern Sesvenna Group",
+      "regionID" : "IT-32-BZ-01-02"
+    }, {
+      "name" : "Northern Sesvenna Group",
+      "regionID" : "IT-32-BZ-01-01"
+    }, {
+      "name" : "Saldurn-Mastaun Ridge",
+      "regionID" : "IT-32-BZ-06"
+    }, {
+      "name" : "Hirzer Range",
+      "regionID" : "IT-32-BZ-08-01"
+    }, {
+      "name" : "Western Pfunderer Mountains",
+      "regionID" : "IT-32-BZ-09"
+    }, {
+      "name" : "Mount Saint Jakob Range",
+      "regionID" : "IT-32-BZ-08-02"
+    }, {
+      "name" : "Eastern Pfunderer Mountains",
+      "regionID" : "IT-32-BZ-10"
+    }, {
+      "name" : "Ratschings",
+      "regionID" : "IT-32-BZ-04-02"
+    }, {
+      "name" : "Durreck Range",
+      "regionID" : "IT-32-BZ-11"
+    }, {
+      "name" : "Langtaufers",
+      "regionID" : "IT-32-BZ-02-01"
+    }, {
+      "name" : "Southern Stubai Alps",
+      "regionID" : "IT-32-BZ-04-01"
+    }, {
+      "name" : "Rieserferner Mountains",
+      "regionID" : "IT-32-BZ-12"
+    }, {
+      "name" : "Western Deferegger Alps",
+      "regionID" : "IT-32-BZ-13"
+    }, {
+      "name" : "Ortler Range",
+      "regionID" : "IT-32-BZ-14"
+    }, {
+      "name" : "Ulten Valley",
+      "regionID" : "IT-32-BZ-15"
+    }, {
+      "name" : "Planeil Mountains",
+      "regionID" : "IT-32-BZ-02-02"
+    }, {
+      "name" : "Prags Dolomites",
+      "regionID" : "IT-32-BZ-19"
+    }, {
+      "name" : "Upper Passeier Valley",
+      "regionID" : "IT-32-BZ-07-01"
+    }, {
+      "name" : "Texel Mountains",
+      "regionID" : "IT-32-BZ-07-02"
+    } ]
+  }, {
+    "publicationTime" : "2027-01-01T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2027-01-01T23:00:00Z",
+      "endTime" : "2027-01-02T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Wind slabs are to be avoided.",
+      "comment" : "As a consequence of strong to storm force southwesterly winds, further wind slabs will form during the night on north, northeast and east facing slopes. The avalanche prone locations are to be found in particular in gullies and bowls, and behind abrupt changes in the terrain and in places that are protected from the wind. Mostly avalanches are only small."
+    },
+    "snowpackStructure" : {
+      "comment" : "Up to 10 cm of snow will fall until Saturday evening, with storm force southwesterly winds. The fresh and somewhat older wind slabs are to be assessed with care and prudence."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Low avalanche danger will prevail. The mostly small wind slabs are to be avoided in steep terrain.",
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2027-01-02T23:00:00Z",
+        "endTime" : "2027-01-03T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-02"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "fair",
+      "frequency" : "few",
+      "avalancheSize" : 1,
+      "aspects" : [ "NE", "NW", "SE", "N", "E" ]
+    } ],
+    "bulletinID" : "70509ae0-2f3f-4aab-b3db-4c5c0a6cd7cd",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "regions" : [ {
+      "name" : "Southern Sarntal Alps",
+      "regionID" : "IT-32-BZ-08-03"
+    }, {
+      "name" : "Eastern Nonsberger Alps",
+      "regionID" : "IT-32-BZ-16"
+    }, {
+      "name" : "Northern Dolomites of Fiemme",
+      "regionID" : "IT-32-BZ-17"
+    } ]
+  } ]
+}
