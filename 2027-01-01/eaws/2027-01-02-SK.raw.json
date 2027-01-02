@@ -1,0 +1,99 @@
+{
+  "bulletins" : [ {
+    "avalancheActivity" : {
+      "comment" : "A large avalanche is likely to be triggered even by a small additional load, and medium-sized spontaneous avalanches cannot be ruled out, especially on north-facing slopes. Due to snowfall and very strong winds, snow slabs unconnected to the hard base will form on leeward slopes. Due to cooling, a layer of critical angular-grained snow is forming beneath them. Above the tree line, an increased avalanche danger has therefore been declared for all mountain ranges.",
+      "highlights" : "Navigate through snow slabs and drifts on older, hard-packed snow."
+    },
+    "avalancheProblems" : [ {
+      "aspects" : [ "N", "NE", "NW" ],
+      "avalancheSize" : 3,
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "frequency" : "few",
+      "problemType" : "wind_slab",
+      "snowpackStability" : "very_poor",
+      "validTimePeriod" : "all_day"
+    }, {
+      "aspects" : [ "N", "NE", "E", "NW" ],
+      "avalancheSize" : 2,
+      "elevation" : {
+        "lowerBound" : "1700"
+      },
+      "frequency" : "few",
+      "problemType" : "persistent_weak_layers",
+      "snowpackStability" : "poor",
+      "validTimePeriod" : "all_day"
+    }, {
+      "aspects" : [ "N", "S", "NE", "SE", "W", "E", "NW", "SW" ],
+      "avalancheSize" : 1,
+      "elevation" : { },
+      "frequency" : "some",
+      "problemType" : "new_snow",
+      "snowpackStability" : "poor",
+      "validTimePeriod" : "all_day"
+    } ],
+    "bulletinID" : "1e6b208e-12eb-4fe6-86ed-d4b9315ece35",
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-02"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "dangerRatings" : [ {
+      "elevation" : {
+        "upperBound" : "treeline"
+      },
+      "mainValue" : "moderate",
+      "validTimePeriod" : "all_day"
+    }, {
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "mainValue" : "considerable",
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "en",
+    "publicationTime" : "2027-01-01T16:00:00Z",
+    "regions" : [ {
+      "name" : "Vysoké Tatry - východ",
+      "regionID" : "SK-01"
+    }, {
+      "name" : "Vysoké Tatry - západ",
+      "regionID" : "SK-02"
+    }, {
+      "name" : "Krivánska Malá Fatra",
+      "regionID" : "SK-07"
+    }, {
+      "name" : "Lúčianska Malá Fatra",
+      "regionID" : "SK-08"
+    }, {
+      "name" : "Západné Tatry",
+      "regionID" : "SK-03"
+    }, {
+      "name" : "Nízke Tatry - východ",
+      "regionID" : "SK-04"
+    }, {
+      "name" : "Nízke Tatry - západ",
+      "regionID" : "SK-05"
+    }, {
+      "name" : "Veľká Fatra",
+      "regionID" : "SK-06"
+    } ],
+    "snowpackStructure" : {
+      "comment" : "Most of the mountain range consists of hard snow that formed as a result of cooling following heavy rain. Above the tree line, snow slabs and pillows have formed locally—especially on north- and east-facing slopes—that are not bonded to the underlying surface. The Low Tatras have the most snow, where, following a period of snowfall above 1,700 meters above sea level, 30 centimeters or more of new snow has accumulated. This snow is deposited on north-facing slopes, where it creates significant instability."
+    },
+    "tendency" : {
+      "highlights" : "Due to strong winds and snowfall, conditions are worsening at elevations of approximately 1,000 meters above sea level and higher.",
+      "tendencyType" : "increasing"
+    },
+    "travelAdvisory" : { },
+    "validTime" : {
+      "endTime" : "2027-01-02T23:00:00Z",
+      "startTime" : "2027-01-01T23:00:00Z"
+    },
+    "wxSynopsis" : { }
+  } ]
+}
