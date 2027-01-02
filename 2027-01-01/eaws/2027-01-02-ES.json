@@ -1,0 +1,203 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Problema de placas de viento. Problema de nieve reciente.\n\nMa\u00f1ana s\u00e1bado se esperan acumulados de nieve reciente significativos, de hasta 40-50 cm por encima de 1800-2000 metros. Ser\u00e1n persistentes desde la madrugada por lo que el peligro ir\u00e1 aumentando a lo largo del d\u00eda. Las nevadas ir\u00e1n acompa\u00f1adas de vientos fuertes con rachas muy fuertes del oeste y noroeste. Se formar\u00e1n placas de viento y de nieve reciente en todas las orientaciones y por encima de 1800 metros aproximadamente. Podr\u00e1n desencadenarse f\u00e1cilmente ante una sobrecarga d\u00e9bil (un esquiador), que en zonas de acumulaci\u00f3n ser\u00e1 probable que ocasionen aludes de tama\u00f1o mediano (2, capaz de enterrar a una persona) o localmente grande (3, capaz de enterrar un veh\u00edculo).\n\nAsimismo, ser\u00e1n probables purgas de nieve h\u00fameda por debajo de unos 1800 m, en general de tama\u00f1o peque\u00f1o (1) o localmente mediano (2) en zonas de acumulaci\u00f3n."
+      },
+      "avalancheProblems": [
+        {
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "1800"
+          }
+        },
+        {
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "1800"
+          }
+        }
+      ],
+      "bulletinID": "ES-NA_2027-01-01T18:04:25+01:00",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-02"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2027-01-01T18:04:25+01:00",
+      "regions": [
+        {
+          "regionID": "ES-NA",
+          "name": "Pirineo navarro"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Durante la jornada de hoy viernes se han producido precipitaciones d\u00e9biles o localmente moderadas, en general en forma enteramente de nieve por encima de 1800 metros y acompa\u00f1adas de vientos fuertes con rachas muy fuertes del W y NW. La nieve nueva y las placas de viento se depositar\u00e1n sobre un manto con el que har\u00e1n mal contacto. El episodio continuar\u00e1 durante la noche y el d\u00eda siguiente."
+      },
+      "source": {
+        "provider": {
+          "name": "AEMET",
+          "website": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes"
+        }
+      },
+      "tendency": [
+        {
+          "comment": "Peligro en ligero ascenso con la continuaci\u00f3n de las nevadas.",
+          "validTime": {
+            "startTime": "2027-01-03T00:00:00+01:00",
+            "endTime": "2027-01-03T23:59:59+01:00"
+          }
+        }
+      ],
+      "validTime": {
+        "startTime": "2027-01-02T00:00:00+01:00",
+        "endTime": "2027-01-02T23:59:59+01:00"
+      },
+      "weatherForecast": {
+        "comment": "Muy nuboso o cubierto. Visibilidad reducida. Se esperan precipitaciones moderadas persistentes. Cota de nieve de 1800-2000 a 700-900 metros al final del d\u00eda. Temperaturas sin cambios o en ligero ascenso. Las m\u00ednimas se dar\u00e1n al final del d\u00eda. Heladas d\u00e9biles, moderadas en cotas altas. Soplar\u00e1n vientos fuertes del oeste y noroeste, con rachas muy fuertes en cotas altas y zonas expuestas.\n\nDatos en la atm\u00f3sfera libre:\n\nAltitud de la isoterma de 0 \u00baC: Altitud de la isoterma de -10 \u00baC:\n\nViento a 1500 m: Viento a 3000 m:"
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Situaci\u00f3n de nieve h\u00fameda, y de nieve venteada en cotas altas.\n\nDurante las pr\u00f3ximas 24 horas se prev\u00e9 abundante nubosidad y un ascenso de las temperaturas diurnas, con la isocero que ir\u00e1 en progresivo ascenso hasta ubicarse en torno a unos 2.400 metros en el transcurso de la tarde de este viernes, por lo que la nieve reciente depositada durante las \u00faltimas nevadas tender\u00e1 a humidificarse, excepto en las cotas de mayor altitud. Ello podr\u00e1 dar lugar a algunas salidas de nieve h\u00fameda en pendientes con suficiente inclinaci\u00f3n y sin orientaci\u00f3n preferente, que en general ser\u00e1n de tama\u00f1o peque\u00f1o, m\u00e1s raramente mediano.\n\nLos fuertes vientos del oeste y noroeste han formado placas en caras este y sur de cotas altas, con preferencia en cercan\u00edas de crestas y collados. Estas estructuras permanecer\u00e1n fr\u00e1giles, pudiendo fracturarse ante sobrecargas d\u00e9biles, como es el paso de un esquiador, y dar lugar a aludes de tama\u00f1o mediano, m\u00e1s que suficiente como para enterrar a una persona, por lo que se recomienda tomar precauciones si se va a transitar por la zona."
+      },
+      "avalancheProblems": [
+        {
+          "problemType": "wet_snow",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "upperBound": "2200"
+          }
+        },
+        {
+          "problemType": "wind_slab",
+          "aspects": [
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "1800"
+          }
+        }
+      ],
+      "bulletinID": "ES-PE_2026-12-31T16:03:25+01:00",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-01"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "low",
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-31T16:03:25+01:00",
+      "regions": [
+        {
+          "regionID": "ES-PE",
+          "name": "Picos de Europa"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Nieve continua desde cotas medias, con espesores variables y que van aumentando conforme ganamos altitud, de tal manera que se superan los 100cm por encima de 1.900 metros, cantidades que aumentan en ventisqueros y otras zonas de acumulaci\u00f3n.\n\nEl manto se encuentra, por lo general, isotermo y estabilizado, y consta de una capa externa de nieve reciente que se ha depositado durante las \u00faltimas horas sobre nieve m\u00e1s vieja en la cual se van intercalando estratos de grano redondo y costras de rehielo de espesor variable, aunque tambi\u00e9n podemos encontrar alguna fina capa de nieve granulada que no da problemas en los test de estabilidad."
+      },
+      "source": {
+        "provider": {
+          "name": "AEMET",
+          "website": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Notable, Nieve h\u00fameda, Placas de viento",
+          "tendencyType": "increasing",
+          "validTime": {
+            "startTime": "2027-01-02T00:00:00+01:00",
+            "endTime": "2027-01-02T23:59:59+01:00"
+          }
+        },
+        {
+          "highlights": "Notable, Nieve reciente, Placas de viento",
+          "tendencyType": "increasing",
+          "validTime": {
+            "startTime": "2027-01-03T00:00:00+01:00",
+            "endTime": "2027-01-03T23:59:59+01:00"
+          }
+        },
+        {
+          "comment": "Durante el fin de semana se recrudecer\u00e1n las precipitaciones, siendo m\u00e1s abundantes durante la jornada del s\u00e1bado, con cota de nieve en descenso hasta ubicarse en torno a 800 metros, aunque de cara al domingo al final del d\u00eda tender\u00e1 a subir ligeramente. En consecuencia, en cotas altas la nevada ser\u00e1 importante, pudiendo depositar durante todo el fin de semana espesores superiores a 50 cm. Son de esperar, por tanto, nuevas purgas de nieve reciente en laderas muy inclinadas, en general de tama\u00f1o peque\u00f1o o mediano, aunque no se descarta que en zonas de mayor acumulaci\u00f3n puedan llegar a ser grandes en alg\u00fan caso.\n\nContinuar\u00e1 la formaci\u00f3n de placas en orientaciones este y sur, dado que los vientos del oeste y noroeste seguir\u00e1n soplando con intensidad. Debido al ambiente fr\u00edo permanecer\u00e1n con d\u00e9bil cohesi\u00f3n, siendo susceptibles de ruptura natural o accidental y podr\u00e1n ocasionar aludes de tama\u00f1o mediano o incluso alguno grande de manera puntual.\n\nEn estas circunstancias el nivel peligro tender\u00e1 a incrementarse respecto a la jornada del viernes."
+        }
+      ],
+      "validTime": {
+        "startTime": "2027-01-01T00:00:00+01:00",
+        "endTime": "2027-01-01T23:59:59+01:00"
+      },
+      "weatherForecast": {
+        "comment": "Muy nuboso o cubierto, con nubes bajas y visibilidad localmente reducida. No se descartan algunas precipitaciones d\u00e9biles a partir de la tarde, m\u00e1s probables en el sector meridional de Picos, que ser\u00edan en forma de nieve por encima de unos 1.800 \u00f3 2.000 metros. Temperaturas m\u00ednimas sin apenas cambios, y m\u00e1ximas en moderado ascenso, localmente notable. Heladas d\u00e9biles en cotas altas, localmente moderadas. Soplar\u00e1n vientos fuertes de componente oeste, con rachas muy fuertes, que podr\u00edan ser huracanadas en crestas, collados y otras zonas expuestas.\n\nDatos en la atm\u00f3sfera libre:\n\nAltitud de la isoterma de 0 \u00baC: 2.200 m Altitud de la isoterma de -10 \u00baC: 4.300 m\n\nViento a 1500 m: W 70 km/h Viento a 3000 m: NW 100 km/h"
+      }
+    }
+  ]
+}
