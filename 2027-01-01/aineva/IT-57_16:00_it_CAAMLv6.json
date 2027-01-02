@@ -1,0 +1,58 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2027-01-01T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2027-01-01T23:00:00Z",
+      "endTime" : "2027-01-02T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Le condizioni sono invernali ad alta quota.",
+      "comment" : "Sui pendii carichi di neve ventata si prevedono isolate valanghe. Le escursioni richiedono prudenza."
+    },
+    "snowpackStructure" : {
+      "comment" : "Nelle regioni occidentali, cadrà neve al di sopra dei 2000 m circa. A livello molto isolato la neve ventata poggia su un debole manto di neve vecchia. Gli accumuli di neve ventata per lo più di piccole dimensioni sono ben individuabili."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "tendencyType" : "steady",
+      "validTime" : {
+        "startTime" : "2027-01-02T23:00:00Z",
+        "endTime" : "2027-01-03T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-02"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2000"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "fair",
+      "frequency" : "few",
+      "avalancheSize" : 1,
+      "aspects" : [ "NW", "SW", "W" ]
+    } ],
+    "bulletinID" : "53028939-4577-4970-8ab6-eeae704bd179",
+    "dangerRatings" : [ {
+      "mainValue" : "low",
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "it",
+    "regions" : [ {
+      "name" : "Monti Sibillini Ovest",
+      "regionID" : "IT-57-AP-01"
+    }, {
+      "name" : "Appennino Fabrianese",
+      "regionID" : "IT-57-MC-01"
+    } ]
+  } ]
+}
