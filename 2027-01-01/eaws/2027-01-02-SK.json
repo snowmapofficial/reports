@@ -1,0 +1,140 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "A large avalanche is likely to be triggered even by a small additional load, and medium-sized spontaneous avalanches cannot be ruled out, especially on north-facing slopes. Due to snowfall and very strong winds, snow slabs unconnected to the hard base will form on leeward slopes. Due to cooling, a layer of critical angular-grained snow is forming beneath them. Above the tree line, an increased avalanche danger has therefore been declared for all mountain ranges.",
+        "highlights": "Navigate through snow slabs and drifts on older, hard-packed snow."
+      },
+      "avalancheProblems": [
+        {
+          "problemType": "wind_slab",
+          "aspects": [
+            "N",
+            "NE",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "frequency": "few",
+          "snowpackStability": "very_poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "problemType": "persistent_weak_layers",
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "NW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "1700"
+          },
+          "frequency": "few",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "problemType": "new_snow",
+          "aspects": [
+            "N",
+            "S",
+            "NE",
+            "SE",
+            "W",
+            "E",
+            "NW",
+            "SW"
+          ],
+          "avalancheSize": 1,
+          "frequency": "some",
+          "snowpackStability": "poor",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "1e6b208e-12eb-4fe6-86ed-d4b9315ece35",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-02"
+        },
+        "LWD_Tyrol": {
+          "dangerPatterns": []
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "elevation": {
+            "upperBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        },
+        {
+          "mainValue": "considerable",
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "lang": "en",
+      "publicationTime": "2027-01-01T16:00:00+00:00",
+      "regions": [
+        {
+          "regionID": "SK-01",
+          "name": "Vysok\u00e9 Tatry - v\u00fdchod"
+        },
+        {
+          "regionID": "SK-02",
+          "name": "Vysok\u00e9 Tatry - z\u00e1pad"
+        },
+        {
+          "regionID": "SK-07",
+          "name": "Kriv\u00e1nska Mal\u00e1 Fatra"
+        },
+        {
+          "regionID": "SK-08",
+          "name": "L\u00fa\u010dianska Mal\u00e1 Fatra"
+        },
+        {
+          "regionID": "SK-03",
+          "name": "Z\u00e1padn\u00e9 Tatry"
+        },
+        {
+          "regionID": "SK-04",
+          "name": "N\u00edzke Tatry - v\u00fdchod"
+        },
+        {
+          "regionID": "SK-05",
+          "name": "N\u00edzke Tatry - z\u00e1pad"
+        },
+        {
+          "regionID": "SK-06",
+          "name": "Ve\u013ek\u00e1 Fatra"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Most of the mountain range consists of hard snow that formed as a result of cooling following heavy rain. Above the tree line, snow slabs and pillows have formed locally\u2014especially on north- and east-facing slopes\u2014that are not bonded to the underlying surface. The Low Tatras have the most snow, where, following a period of snowfall above 1,700 meters above sea level, 30 centimeters or more of new snow has accumulated. This snow is deposited on north-facing slopes, where it creates significant instability."
+      },
+      "source": {
+        "provider": {
+          "name": "SLP+HZS",
+          "website": "https://avalanches.sk/"
+        }
+      },
+      "tendency": [
+        {
+          "highlights": "Due to strong winds and snowfall, conditions are worsening at elevations of approximately 1,000 meters above sea level and higher.",
+          "tendencyType": "increasing"
+        }
+      ],
+      "validTime": {
+        "startTime": "2027-01-01T23:00:00+00:00",
+        "endTime": "2027-01-02T23:00:00+00:00"
+      }
+    }
+  ]
+}
