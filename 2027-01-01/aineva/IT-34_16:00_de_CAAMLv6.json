@@ -1,0 +1,106 @@
+{
+  "bulletins" : [ {
+    "publicationTime" : "2027-01-01T16:00:00Z",
+    "validTime" : {
+      "startTime" : "2027-01-01T23:00:00Z",
+      "endTime" : "2027-01-02T23:00:00Z"
+    },
+    "unscheduled" : false,
+    "weatherForecast" : { },
+    "avalancheActivity" : {
+      "highlights" : "Neu- und Triebschnee bilden die Hauptgefahr.",
+      "comment" : "Es fiel verbreitet Schnee oberhalb von rund 900 m. <br/> Seit Mittwoch fiel verbreitet Schnee bis auf 1300 m. Es fielen oberhalb von rund 1500 m verbreitet 10 bis 25 cm Schnee, lokal auch mehr. <br/> Ab dem Nachmittag fällt verbreitet Schnee oberhalb von rund 600 m. Es fallen oberhalb von rund 1000 m verbreitet 5 bis 20 cm Schnee, lokal auch mehr. <br/> Verbreitet starker Wind. Der Wind verfrachtet den Neuschnee. Mit Neuschnee und Wind wachsen die bereits großen Triebschneeansammlungen nochmals an. Zudem besteht eine nicht zu unterschätzende Gefahr von Schneebrettlawinen. Die Lawinen können an vielen Stellen schon von einzelnen Wintersportlern ausgelöst werden und mittlere Größe erreichen. Sie können vereinzelt in tiefen Schichten anreißen und recht groß werden. Die Gefahrenstellen liegen in Kamm- und Passlagen. Diese Stellen sind überschneit und schwer zu erkennen. <br/> <br/> Der Neuschnee kann an allen Expositionen und oberhalb der Waldgrenze spontan abgleiten. Vor allem an sehr steilen Hängen sind mit dem Neuschnee meist kleine Lawinen möglich. <br/> Besonders heikel sind vor allem Felswandfüße."
+    },
+    "snowpackStructure" : {
+      "comment" : "Der untere Teil der Schneedecke ist kantig aufgebaut und schwach, mit einer oft tragfähigen Kruste an der Oberfläche. Der Neuschnee liegt verbreitet auf einer harten Kruste. <br/> In den letzten Tagen entstanden an allen Expositionen weiche Triebschneeansammlungen. <br/> Mit tiefen Temperaturen und Schneefall und mäßigem bis starkem Wind wachsen die Triebschneeansammlungen in den nächsten Tagen an."
+    },
+    "travelAdvisory" : { },
+    "tendency" : [ {
+      "highlights" : "Bis Sonntag fällt verbreitet etwas Schnee. Gefahrenstellen und Auslösebereitschaft nehmen auch in tiefen Lagen zu.",
+      "tendencyType" : "increasing",
+      "validTime" : {
+        "startTime" : "2027-01-02T23:00:00Z",
+        "endTime" : "2027-01-03T23:00:00Z"
+      }
+    } ],
+    "customData" : {
+      "ALBINA" : {
+        "mainDate" : "2027-01-02"
+      },
+      "LWD_Tyrol" : {
+        "dangerPatterns" : [ "DP6" ]
+      }
+    },
+    "avalancheProblems" : [ {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "NE", "NW", "SE", "SW", "S", "W", "N", "E" ]
+    }, {
+      "problemType" : "wind_slab",
+      "elevation" : {
+        "lowerBound" : "2200"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "some",
+      "avalancheSize" : 2,
+      "aspects" : [ "NE", "NW", "SE", "SW", "S", "W", "N", "E" ]
+    }, {
+      "problemType" : "new_snow",
+      "elevation" : {
+        "lowerBound" : "1000"
+      },
+      "validTimePeriod" : "all_day",
+      "snowpackStability" : "very_poor",
+      "frequency" : "some",
+      "avalancheSize" : 1,
+      "aspects" : [ "NW", "NE", "SE", "SW", "S", "W", "N", "E" ]
+    } ],
+    "bulletinID" : "2206df9b-09f7-45e9-80cc-8a4fbd56499a",
+    "dangerRatings" : [ {
+      "mainValue" : "moderate",
+      "elevation" : {
+        "upperBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    }, {
+      "mainValue" : "considerable",
+      "elevation" : {
+        "lowerBound" : "treeline"
+      },
+      "validTimePeriod" : "all_day"
+    } ],
+    "lang" : "de",
+    "regions" : [ {
+      "name" : "Alpago - Cansiglio",
+      "regionID" : "IT-34-BL-05"
+    }, {
+      "name" : "Vette Feltrine, Visentin, Grappa",
+      "regionID" : "IT-34-BL-06"
+    }, {
+      "name" : "Ansiei - Comelico",
+      "regionID" : "IT-34-BL-03"
+    }, {
+      "name" : "Cadore",
+      "regionID" : "IT-34-BL-04"
+    }, {
+      "name" : "Baldo, Lessini",
+      "regionID" : "IT-34-VR-01"
+    }, {
+      "name" : "Agordino, Zoldano",
+      "regionID" : "IT-34-BL-01"
+    }, {
+      "name" : "Ampezzo - Cadore",
+      "regionID" : "IT-34-BL-02"
+    }, {
+      "name" : "Altopiano, Pasubio, Carega",
+      "regionID" : "IT-34-VI-01"
+    } ]
+  } ]
+}
